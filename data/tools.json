@@ -1,0 +1,674 @@
+[
+  {
+    "id": "merge-pdf",
+    "name": "Merge PDF",
+    "category": "Documents",
+    "description": "Combine several PDFs into one, in the order you choose."
+  },
+  {
+    "id": "split-pdf",
+    "name": "Split PDF",
+    "category": "Documents",
+    "description": "Pull selected pages or ranges out of a PDF."
+  },
+  {
+    "id": "compress-pdf",
+    "name": "Compress PDF",
+    "category": "Documents",
+    "description": "Shrink PDFs while keeping text sharp."
+  },
+  {
+    "id": "pdf-to-images",
+    "name": "PDF to Images",
+    "category": "Documents",
+    "description": "Turn PDF pages into PNG or JPEG files."
+  },
+  {
+    "id": "images-to-pdf",
+    "name": "Images to PDF",
+    "category": "Documents",
+    "description": "Bundle photos and scans into a single PDF."
+  },
+  {
+    "id": "rotate-pdf",
+    "name": "Rotate PDF",
+    "category": "Documents",
+    "description": "Turn or flip any page that scans came in sideways."
+  },
+  {
+    "id": "delete-pdf-pages",
+    "name": "Delete PDF Pages",
+    "category": "Documents",
+    "description": "Drop unwanted pages before you share."
+  },
+  {
+    "id": "pdf-watermark",
+    "name": "PDF Watermark",
+    "category": "Documents",
+    "description": "Stamp text or a logo across every page."
+  },
+  {
+    "id": "pdf-metadata",
+    "name": "PDF Metadata",
+    "category": "Documents",
+    "description": "See the title, author and software hidden in a PDF."
+  },
+  {
+    "id": "word-to-pdf",
+    "name": "Word to PDF",
+    "category": "Documents",
+    "description": "Convert DOCX files to PDF without a desktop app."
+  },
+  {
+    "id": "pdf-to-text",
+    "name": "PDF to Text",
+    "category": "Documents",
+    "description": "Extract plain text from any PDF."
+  },
+  {
+    "id": "pdf-page-numbers",
+    "name": "PDF Page Numbers",
+    "category": "Documents",
+    "description": "Add clean folios to the bottom of each page."
+  },
+  {
+    "id": "extract-pdf-images",
+    "name": "Extract PDF Images",
+    "category": "Documents",
+    "description": "Save embedded photos out of a PDF."
+  },
+  {
+    "id": "pdf-size-check",
+    "name": "PDF Size Check",
+    "category": "Documents",
+    "description": "Spot which images make a PDF heavy."
+  },
+  {
+    "id": "pdf-unlock",
+    "name": "PDF Unlock",
+    "category": "Documents",
+    "description": "Open password-protected PDFs you already have access to."
+  },
+  {
+    "id": "resize-image",
+    "name": "Resize Image",
+    "category": "Images",
+    "description": "Set width and height, with a lock for aspect ratio."
+  },
+  {
+    "id": "crop-image",
+    "name": "Crop Image",
+    "category": "Images",
+    "description": "Cut to a ratio or drag a free selection."
+  },
+  {
+    "id": "convert-image",
+    "name": "Convert Image",
+    "category": "Images",
+    "description": "Swap between PNG, JPEG, WebP and AVIF."
+  },
+  {
+    "id": "compress-image",
+    "name": "Compress Image",
+    "category": "Images",
+    "description": "Trim photo weight with a side-by-side preview."
+  },
+  {
+    "id": "batch-resize",
+    "name": "Batch Resize",
+    "category": "Images",
+    "description": "Resize a whole folder in one pass."
+  },
+  {
+    "id": "strip-exif",
+    "name": "Strip EXIF",
+    "category": "Images",
+    "description": "Remove camera, date and GPS data before posting."
+  },
+  {
+    "id": "watermark-image",
+    "name": "Watermark Image",
+    "category": "Images",
+    "description": "Cover photos in your name or logo."
+  },
+  {
+    "id": "rotate-image",
+    "name": "Rotate Image",
+    "category": "Images",
+    "description": "Straighten, flip and fix camera tilt."
+  },
+  {
+    "id": "image-base64",
+    "name": "Image to Base64",
+    "category": "Images",
+    "description": "Inline a picture in HTML or CSS."
+  },
+  {
+    "id": "palette-extractor",
+    "name": "Palette Extractor",
+    "category": "Images",
+    "description": "Grab the main colours from any photo."
+  },
+  {
+    "id": "image-dimensions",
+    "name": "Image Dimensions",
+    "category": "Images",
+    "description": "Check size, ratio and megapixels at a glance."
+  },
+  {
+    "id": "favicon-maker",
+    "name": "Favicon Maker",
+    "category": "Images",
+    "description": "Make every icon size a browser and phone asks for."
+  },
+  {
+    "id": "blur-redact",
+    "name": "Blur & Redact",
+    "category": "Images",
+    "description": "Hide faces, plates and account numbers."
+  },
+  {
+    "id": "compare-images",
+    "name": "Compare Images",
+    "category": "Images",
+    "description": "Layer two shots with a slider or a diff view."
+  },
+  {
+    "id": "collage-maker",
+    "name": "Collage Maker",
+    "category": "Images",
+    "description": "Arrange photos into a tidy grid."
+  },
+  {
+    "id": "screenshot-frame",
+    "name": "Screenshot Frame",
+    "category": "Images",
+    "description": "Drop screenshots on a gradient with soft shadows."
+  },
+  {
+    "id": "passport-photo",
+    "name": "Passport Photo",
+    "category": "Images",
+    "description": "Crop to official sizes with a print sheet."
+  },
+  {
+    "id": "meme-editor",
+    "name": "Meme Editor",
+    "category": "Images",
+    "description": "Caption images with the classic top-and-bottom text."
+  },
+  {
+    "id": "word-counter",
+    "name": "Word Counter",
+    "category": "Text",
+    "description": "Words, characters, sentences and reading time as you type."
+  },
+  {
+    "id": "case-converter",
+    "name": "Case Converter",
+    "category": "Text",
+    "description": "Switch between upper, lower, title and sentence case."
+  },
+  {
+    "id": "remove-duplicate-lines",
+    "name": "Remove Duplicate Lines",
+    "category": "Text",
+    "description": "Keep the first of each repeated line."
+  },
+  {
+    "id": "sort-lines",
+    "name": "Sort Lines",
+    "category": "Text",
+    "description": "Order lines alphabetically, numerically or by length."
+  },
+  {
+    "id": "text-diff",
+    "name": "Text Diff",
+    "category": "Text",
+    "description": "Highlight what changed between two drafts."
+  },
+  {
+    "id": "find-replace",
+    "name": "Find & Replace",
+    "category": "Text",
+    "description": "Bulk replace with plain text or patterns."
+  },
+  {
+    "id": "lorem-ipsum",
+    "name": "Filler Text Generator",
+    "category": "Text",
+    "description": "Filler copy for layouts, wireframes and mockups."
+  },
+  {
+    "id": "slugify",
+    "name": "Slugify",
+    "category": "Text",
+    "description": "Turn headlines into clean URL slugs."
+  },
+  {
+    "id": "markdown-to-html",
+    "name": "Markdown to HTML",
+    "category": "Text",
+    "description": "Preview and export Markdown as HTML."
+  },
+  {
+    "id": "html-to-markdown",
+    "name": "HTML to Markdown",
+    "category": "Text",
+    "description": "Convert pasted HTML back into Markdown."
+  },
+  {
+    "id": "strip-line-breaks",
+    "name": "Strip Line Breaks",
+    "category": "Text",
+    "description": "Join wrapped text into one clean paragraph."
+  },
+  {
+    "id": "reverse-text",
+    "name": "Reverse Text",
+    "category": "Text",
+    "description": "Flip characters, words or whole lines."
+  },
+  {
+    "id": "number-to-words",
+    "name": "Number to Words",
+    "category": "Text",
+    "description": "Write amounts out for cheques and invoices."
+  },
+  {
+    "id": "text-stats",
+    "name": "Text Stats",
+    "category": "Text",
+    "description": "Count unique words and spot the most common."
+  },
+  {
+    "id": "invisible-chars",
+    "name": "Invisible Characters",
+    "category": "Text",
+    "description": "Expose zero-width characters that break searches."
+  },
+  {
+    "id": "json-formatter",
+    "name": "JSON Formatter",
+    "category": "Developer",
+    "description": "Prettify, minify and validate JSON with clear errors."
+  },
+  {
+    "id": "base64",
+    "name": "Base64 Encode",
+    "category": "Developer",
+    "description": "Encode and decode text or files, URL-safe included."
+  },
+  {
+    "id": "url-encode",
+    "name": "URL Encode",
+    "category": "Developer",
+    "description": "Escape query strings and paths for any protocol."
+  },
+  {
+    "id": "html-entities",
+    "name": "HTML Entities",
+    "category": "Developer",
+    "description": "Turn symbols into entities and back."
+  },
+  {
+    "id": "jwt-decoder",
+    "name": "JWT Decoder",
+    "category": "Developer",
+    "description": "Read header and payload claims at a glance."
+  },
+  {
+    "id": "uuid-generator",
+    "name": "UUID Generator",
+    "category": "Developer",
+    "description": "Get v4 or v7 identifiers in bulk."
+  },
+  {
+    "id": "hash-generator",
+    "name": "Hash Generator",
+    "category": "Developer",
+    "description": "MD5, SHA-1, SHA-256 and SHA-512 in one pass."
+  },
+  {
+    "id": "regex-tester",
+    "name": "Regex Tester",
+    "category": "Developer",
+    "description": "Try patterns against sample text, match by match."
+  },
+  {
+    "id": "cron-explainer",
+    "name": "Cron Explainer",
+    "category": "Developer",
+    "description": "Read a cron line in plain English."
+  },
+  {
+    "id": "unix-timestamp",
+    "name": "Unix Timestamp",
+    "category": "Developer",
+    "description": "Convert epoch numbers to dates and back."
+  },
+  {
+    "id": "color-converter",
+    "name": "Colour Converter",
+    "category": "Developer",
+    "description": "Move between HEX, RGB, HSL and OKLCH."
+  },
+  {
+    "id": "css-minifier",
+    "name": "CSS Minifier",
+    "category": "Developer",
+    "description": "Strip CSS comments and whitespace for production."
+  },
+  {
+    "id": "js-minifier",
+    "name": "JS Minifier",
+    "category": "Developer",
+    "description": "Shrink JavaScript without changing behaviour."
+  },
+  {
+    "id": "html-formatter",
+    "name": "HTML Formatter",
+    "category": "Developer",
+    "description": "Indent messy markup into readable structure."
+  },
+  {
+    "id": "sql-formatter",
+    "name": "SQL Formatter",
+    "category": "Developer",
+    "description": "Lay out queries with consistent keywords."
+  },
+  {
+    "id": "qr-generator",
+    "name": "QR Generator",
+    "category": "Developer",
+    "description": "Make QR codes for links, Wi-Fi and text."
+  },
+  {
+    "id": "barcode-generator",
+    "name": "Barcode Generator",
+    "category": "Developer",
+    "description": "Produce EAN, UPC and Code 128 barcodes."
+  },
+  {
+    "id": "diff-checker",
+    "name": "Diff Checker",
+    "category": "Developer",
+    "description": "Compare two files line by line."
+  },
+  {
+    "id": "video-to-gif",
+    "name": "Video to GIF",
+    "category": "Media",
+    "description": "Cut a clip into a lightweight looping GIF."
+  },
+  {
+    "id": "gif-maker",
+    "name": "GIF Maker",
+    "category": "Media",
+    "description": "Stitch images into an animated GIF."
+  },
+  {
+    "id": "audio-trimmer",
+    "name": "Audio Trimmer",
+    "category": "Media",
+    "description": "Clip the start and end of an audio track."
+  },
+  {
+    "id": "audio-converter",
+    "name": "Audio Converter",
+    "category": "Media",
+    "description": "Swap between MP3, WAV, OGG and AAC."
+  },
+  {
+    "id": "mute-video",
+    "name": "Mute Video",
+    "category": "Media",
+    "description": "Remove the soundtrack from a clip."
+  },
+  {
+    "id": "extract-audio",
+    "name": "Extract Audio",
+    "category": "Media",
+    "description": "Pull audio out of a video file."
+  },
+  {
+    "id": "video-thumbnail",
+    "name": "Video Thumbnail",
+    "category": "Media",
+    "description": "Grab a still frame at any timestamp."
+  },
+  {
+    "id": "resize-video",
+    "name": "Resize Video",
+    "category": "Media",
+    "description": "Scale resolution down for chat and the web."
+  },
+  {
+    "id": "compress-video",
+    "name": "Compress Video",
+    "category": "Media",
+    "description": "Get a clip under a size limit."
+  },
+  {
+    "id": "subtitle-shift",
+    "name": "Subtitle Shift",
+    "category": "Media",
+    "description": "Nudge subtitle timings forward or back."
+  },
+  {
+    "id": "csv-to-json",
+    "name": "CSV to JSON",
+    "category": "Data",
+    "description": "Map columns to keys with type-aware output."
+  },
+  {
+    "id": "json-to-csv",
+    "name": "JSON to CSV",
+    "category": "Data",
+    "description": "Flatten nested data into a table."
+  },
+  {
+    "id": "yaml-json",
+    "name": "YAML to JSON",
+    "category": "Data",
+    "description": "Convert YAML and JSON both ways."
+  },
+  {
+    "id": "xml-to-json",
+    "name": "XML to JSON",
+    "category": "Data",
+    "description": "Translate markup trees into objects."
+  },
+  {
+    "id": "excel-to-csv",
+    "name": "Excel to CSV",
+    "category": "Data",
+    "description": "Export sheets without opening the app."
+  },
+  {
+    "id": "csv-viewer",
+    "name": "CSV Viewer",
+    "category": "Data",
+    "description": "Page through large CSVs in the browser."
+  },
+  {
+    "id": "csv-splitter",
+    "name": "CSV Splitter",
+    "category": "Data",
+    "description": "Break a big file into chunks by rows."
+  },
+  {
+    "id": "csv-dedupe",
+    "name": "CSV Dedupe",
+    "category": "Data",
+    "description": "Find and drop repeated records."
+  },
+  {
+    "id": "json-validator",
+    "name": "JSON Validator",
+    "category": "Data",
+    "description": "Point at the exact line where JSON breaks."
+  },
+  {
+    "id": "markdown-table",
+    "name": "Markdown Table",
+    "category": "Data",
+    "description": "Turn pasted rows into a Markdown table."
+  },
+  {
+    "id": "json-diff",
+    "name": "JSON Diff",
+    "category": "Data",
+    "description": "Compare two JSON files structurally."
+  },
+  {
+    "id": "csv-column-picker",
+    "name": "CSV Column Picker",
+    "category": "Data",
+    "description": "Keep or drop columns before you export."
+  },
+  {
+    "id": "password-generator",
+    "name": "Password Generator",
+    "category": "Safety",
+    "description": "Long random passwords with the rules you want."
+  },
+  {
+    "id": "passphrase-maker",
+    "name": "Passphrase Maker",
+    "category": "Safety",
+    "description": "Memorable word chains with a strength score."
+  },
+  {
+    "id": "password-check",
+    "name": "Password Check",
+    "category": "Safety",
+    "description": "Estimate crack time and spot weak patterns."
+  },
+  {
+    "id": "encrypt-text",
+    "name": "Encrypt Text",
+    "category": "Safety",
+    "description": "AES-encrypt a note with a passphrase."
+  },
+  {
+    "id": "encrypt-file",
+    "name": "Encrypt File",
+    "category": "Safety",
+    "description": "Lock any file before sending it."
+  },
+  {
+    "id": "pin-generator",
+    "name": "PIN Generator",
+    "category": "Safety",
+    "description": "Random PINs and codes with no repeats."
+  },
+  {
+    "id": "random-picker",
+    "name": "Random Picker",
+    "category": "Safety",
+    "description": "Draw names or numbers without bias."
+  },
+  {
+    "id": "hash-check",
+    "name": "Hash Check",
+    "category": "Safety",
+    "description": "Verify a download against a published checksum."
+  },
+  {
+    "id": "age-calculator",
+    "name": "Age Calculator",
+    "category": "Everyday",
+    "description": "Exact years, months and days between dates."
+  },
+  {
+    "id": "date-difference",
+    "name": "Date Difference",
+    "category": "Everyday",
+    "description": "Count days, weeks and working days between two dates."
+  },
+  {
+    "id": "add-days",
+    "name": "Add Days",
+    "category": "Everyday",
+    "description": "Shift a date forward or back by any span."
+  },
+  {
+    "id": "unit-converter",
+    "name": "Unit Converter",
+    "category": "Everyday",
+    "description": "Length, mass, volume, speed and temperature."
+  },
+  {
+    "id": "time-zone",
+    "name": "Time Zone",
+    "category": "Everyday",
+    "description": "See one moment across cities at once."
+  },
+  {
+    "id": "percentage-calculator",
+    "name": "Percentage",
+    "category": "Everyday",
+    "description": "Percent of, change between, and reverse percent."
+  },
+  {
+    "id": "tip-splitter",
+    "name": "Tip Splitter",
+    "category": "Everyday",
+    "description": "Split a bill with tax and tip between people."
+  },
+  {
+    "id": "loan-calculator",
+    "name": "Loan Calculator",
+    "category": "Everyday",
+    "description": "Monthly payments and total interest."
+  },
+  {
+    "id": "bmi-calculator",
+    "name": "BMI Calculator",
+    "category": "Everyday",
+    "description": "Body mass index with the healthy range."
+  },
+  {
+    "id": "discount-calculator",
+    "name": "Discount Calculator",
+    "category": "Everyday",
+    "description": "Sale price and savings, including stacked discounts."
+  },
+  {
+    "id": "base-converter",
+    "name": "Base Converter",
+    "category": "Everyday",
+    "description": "Binary, octal, decimal and hex, side by side."
+  },
+  {
+    "id": "roman-numerals",
+    "name": "Roman Numerals",
+    "category": "Everyday",
+    "description": "Convert numbers to and from Roman numerals."
+  },
+  {
+    "id": "vat-calculator",
+    "name": "VAT Calculator",
+    "category": "Everyday",
+    "description": "Add or remove tax at any rate."
+  },
+  {
+    "id": "countdown",
+    "name": "Countdown",
+    "category": "Everyday",
+    "description": "Time left until a date you pick."
+  },
+  {
+    "id": "random-number",
+    "name": "Random Number",
+    "category": "Everyday",
+    "description": "Whole numbers in a range, with or without repeats."
+  },
+  {
+    "id": "working-days",
+    "name": "Working Days",
+    "category": "Everyday",
+    "description": "Business days between dates, skipping holidays."
+  }
+]

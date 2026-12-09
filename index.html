@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noerror Tools — 112 utility ideas</title>
+<meta name="description" content="Noerror Tools is a curated directory of 112 everyday utilities — PDF, image, text, developer, media, data, safety and everyday tools that run in your browser.">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141310" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23171512'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f0a35e'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23fbf8f1' opacity='.55'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%23fbf8f1' opacity='.55'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23f0a35e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbf8f1; --surface:#ffffff; --text:#191712; --muted:#6d6556;
+  --accent:#a34d06; --accent-ink:#ffffff; --accent-soft:#fbe8d2;
+  --border:#e9e2d3; --radius:12px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(25,23,18,.06),0 4px 14px rgba(25,23,18,.05);
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#141310;--surface:#1c1a15;--text:#f4f0e6;--muted:#a49b87;
+    --accent:#f0a35e;--accent-ink:#1b120a;--accent-soft:#33291d;
+    --border:#2c2921;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.3);}
+}
+*{box-sizing:border-box;margin:0}
+html{color-scheme:light dark}
+body{font:16px/1.55 var(--font);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+header{max-width:66rem;margin:0 auto;padding:clamp(2rem,6vw,4rem) 1.25rem 1rem}
+.brand{display:flex;align-items:center;gap:.75rem}
+.mark{width:38px;height:38px;flex:none}
+.brand h1{font-size:clamp(1.35rem,2.6vw,1.75rem);font-weight:750;letter-spacing:-.02em}
+.brand .sub{display:block;font-size:.78rem;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:.1rem}
+.lede{max-width:38rem;margin-top:1.25rem;font-size:clamp(1.05rem,2.2vw,1.25rem);color:var(--text)}
+.lede em{font-style:normal;color:var(--accent);font-weight:600}
+.meta{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.82rem;color:var(--muted)}
+.meta span{display:inline-flex;align-items:center;gap:.4rem}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.8}
+.controls{max-width:66rem;margin:0 auto;padding:1rem 1.25rem .75rem;position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s}
+.controls.stuck{border-color:var(--border)}
+.search{position:relative}
+.search svg{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
+#q{width:100%;padding:.85rem 1rem .85rem 2.65rem;font:inherit;font-size:1rem;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+#q::placeholder{color:var(--muted);opacity:.8}
+#q:hover{border-color:var(--muted)}
+#q:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem;min-height:2rem}
+.chips button{font:inherit;font-size:.8rem;line-height:1;padding:.45rem .7rem;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:999px;cursor:pointer;transition:color .15s,border-color .15s,background .15s}
+.chips button:hover{border-color:var(--accent);color:var(--accent)}
+.chips button:active{transform:translateY(1px)}
+.chips button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+main{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.bar{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.9rem 0 .7rem;font-size:.82rem;color:var(--muted)}
+#count{font-variant-numeric:tabular-nums}
+.grid{list-style:none;padding:0;display:grid;gap:.65rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));padding-bottom:3rem}
+.grid li{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem 1.05rem;transition:transform .18s ease-out,border-color .18s ease-out}
+.grid li:hover{transform:translateY(-2px);border-color:var(--muted)}
+.grid h2{font-size:.98rem;font-weight:650;letter-spacing:-.005em;display:flex;justify-content:space-between;gap:.6rem;align-items:baseline}
+.tag{flex:none;font:500 .75rem/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--accent-soft);border-radius:5px;padding:.25rem .4rem}
+.grid p{font-size:.86rem;color:var(--muted);margin-top:.3rem}
+.empty{border:1px dashed var(--border);border-radius:var(--radius);padding:2.5rem 1.5rem;text-align:center;color:var(--muted);margin-bottom:3rem}
+.empty strong{display:block;color:var(--text);margin-bottom:.25rem}
+footer{max-width:66rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;border-top:1px solid var(--border);color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
+footer strong{color:var(--text);font-weight:600}
+@media (max-width:480px){
+  .bar{flex-direction:column;gap:.2rem}
+  .chips{gap:.35rem}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .grid li:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor" opacity=".92"/><rect x="7" y="7" width="8" height="8" rx="2" fill="#f0a35e"/><rect x="17" y="7" width="8" height="8" rx="2" fill="#fbf8f1" opacity=".55"/><rect x="7" y="17" width="8" height="8" rx="2" fill="#fbf8f1" opacity=".55"/><rect x="17" y="17" width="8" height="8" rx="2" fill="#f0a35e"/></svg>
+    <h1>Noerror Tools <span class="sub">small utilities that just work</span></h1>
+  </div>
+  <p class="lede">A curated set of <em>112 browser tools</em> for documents, images, text, code, media, data and everyday maths. Everything is designed to run on your device — files stay with you.</p>
+  <p class="note" style="margin-top:.6rem;font-size:.8rem;color:var(--muted)">Planning directory — each entry is a planned utility, not a working tool yet.</p>
+  <div class="meta">
+    <span><i class="dot" aria-hidden="true"></i>No uploads</span>
+    <span><i class="dot" aria-hidden="true"></i>No accounts</span>
+    <span><i class="dot" aria-hidden="true"></i>Free to use</span>
+  </div>
+</header>
+
+<nav class="controls" id="controls" aria-label="Filter tools">
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Search tools</label>
+    <input id="q" type="search" placeholder="Search tools — merge, resize, encode, convert…" autocomplete="off" spellcheck="false">
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+</nav>
+
+<main>
+  <div class="bar"><span id="count" role="status" aria-live="polite"></span><span id="hint">Sorted by category</span></div>
+  <ul class="grid" id="grid" aria-label="Tools"></ul>
+  <div class="empty" id="empty" hidden><strong>No tools match that search.</strong>Try a shorter word, or clear the filter.</div>
+</main>
+
+<footer>
+  <span><strong>Noerror Tools</strong> — 112 planned utilities across 8 categories.</span>
+  <span>Built to run locally. Your files never leave your browser.</span>
+</footer>
+
+<script id="tool-data" type="application/json">
+[
+  {
+    "id": "merge-pdf",
+    "name": "Merge PDF",
+    "category": "Documents",
+    "description": "Combine several PDFs into one, in the order you choose."
+  },
+  {
+    "id": "split-pdf",
+    "name": "Split PDF",
+    "category": "Documents",
+    "description": "Pull selected pages or ranges out of a PDF."
+  },
+  {
+    "id": "compress-pdf",
+    "name": "Compress PDF",
+    "category": "Documents",
+    "description": "Shrink PDFs while keeping text sharp."
+  },
+  {
+    "id": "pdf-to-images",
+    "name": "PDF to Images",
+    "category": "Documents",
+    "description": "Turn PDF pages into PNG or JPEG files."
+  },
+  {
+    "id": "images-to-pdf",
+    "name": "Images to PDF",
+    "category": "Documents",
+    "description": "Bundle photos and scans into a single PDF."
+  },
+  {
+    "id": "rotate-pdf",
+    "name": "Rotate PDF",
+    "category": "Documents",
+    "description": "Turn or flip any page that scans came in sideways."
+  },
+  {
+    "id": "delete-pdf-pages",
+    "name": "Delete PDF Pages",
+    "category": "Documents",
+    "description": "Drop unwanted pages before you share."
+  },
+  {
+    "id": "pdf-watermark",
+    "name": "PDF Watermark",
+    "category": "Documents",
+    "description": "Stamp text or a logo across every page."
+  },
+  {
+    "id": "pdf-metadata",
+    "name": "PDF Metadata",
+    "category": "Documents",
+    "description": "See the title, author and software hidden in a PDF."
+  },
+  {
+    "id": "word-to-pdf",
+    "name": "Word to PDF",
+    "category": "Documents",
+    "description": "Convert DOCX files to PDF without a desktop app."
+  },
+  {
+    "id": "pdf-to-text",
+    "name": "PDF to Text",
+    "category": "Documents",
+    "description": "Extract plain text from any PDF."
+  },
+  {
+    "id": "pdf-page-numbers",
+    "name": "PDF Page Numbers",
+    "category": "Documents",
+    "description": "Add clean folios to the bottom of each page."
+  },
+  {
+    "id": "extract-pdf-images",
+    "name": "Extract PDF Images",
+    "category": "Documents",
+    "description": "Save embedded photos out of a PDF."
+  },
+  {
+    "id": "pdf-size-check",
+    "name": "PDF Size Check",
+    "category": "Documents",
+    "description": "Spot which images make a PDF heavy."
+  },
+  {
+    "id": "pdf-unlock",
+    "name": "PDF Unlock",
+    "category": "Documents",
+    "description": "Open password-protected PDFs you already have access to."
+  },
+  {
+    "id": "resize-image",
+    "name": "Resize Image",
+    "category": "Images",
+    "description": "Set width and height, with a lock for aspect ratio."
+  },
+  {
+    "id": "crop-image",
+    "name": "Crop Image",
+    "category": "Images",
+    "description": "Cut to a ratio or drag a free selection."
+  },
+  {
+    "id": "convert-image",
+    "name": "Convert Image",
+    "category": "Images",
+    "description": "Swap between PNG, JPEG, WebP and AVIF."
+  },
+  {
+    "id": "compress-image",
+    "name": "Compress Image",
+    "category": "Images",
+    "description": "Trim photo weight with a side-by-side preview."
+  },
+  {
+    "id": "batch-resize",
+    "name": "Batch Resize",
+    "category": "Images",
+    "description": "Resize a whole folder in one pass."
+  },
+  {
+    "id": "strip-exif",
+    "name": "Strip EXIF",
+    "category": "Images",
+    "description": "Remove camera, date and GPS data before posting."
+  },
+  {
+    "id": "watermark-image",
+    "name": "Watermark Image",
+    "category": "Images",
+    "description": "Cover photos in your name or logo."
+  },
+  {
+    "id": "rotate-image",
+    "name": "Rotate Image",
+    "category": "Images",
+    "description": "Straighten, flip and fix camera tilt."
+  },
+  {
+    "id": "image-base64",
+    "name": "Image to Base64",
+    "category": "Images",
+    "description": "Inline a picture in HTML or CSS."
+  },
+  {
+    "id": "palette-extractor",
+    "name": "Palette Extractor",
+    "category": "Images",
+    "description": "Grab the main colours from any photo."
+  },
+  {
+    "id": "image-dimensions",
+    "name": "Image Dimensions",
+    "category": "Images",
+    "description": "Check size, ratio and megapixels at a glance."
+  },
+  {
+    "id": "favicon-maker",
+    "name": "Favicon Maker",
+    "category": "Images",
+    "description": "Make every icon size a browser and phone asks for."
+  },
+  {
+    "id": "blur-redact",
+    "name": "Blur & Redact",
+    "category": "Images",
+    "description": "Hide faces, plates and account numbers."
+  },
+  {
+    "id": "compare-images",
+    "name": "Compare Images",
+    "category": "Images",
+    "description": "Layer two shots with a slider or a diff view."
+  },
+  {
+    "id": "collage-maker",
+    "name": "Collage Maker",
+    "category": "Images",
+    "description": "Arrange photos into a tidy grid."
+  },
+  {
+    "id": "screenshot-frame",
+    "name": "Screenshot Frame",
+    "category": "Images",
+    "description": "Drop screenshots on a gradient with soft shadows."
+  },
+  {
+    "id": "passport-photo",
+    "name": "Passport Photo",
+    "category": "Images",
+    "description": "Crop to official sizes with a print sheet."
+  },
+  {
+    "id": "meme-editor",
+    "name": "Meme Editor",
+    "category": "Images",
+    "description": "Caption images with the classic top-and-bottom text."
+  },
+  {
+    "id": "word-counter",
+    "name": "Word Counter",
+    "category": "Text",
+    "description": "Words, characters, sentences and reading time as you type."
+  },
+  {
+    "id": "case-converter",
+    "name": "Case Converter",
+    "category": "Text",
+    "description": "Switch between upper, lower, title and sentence case."
+  },
+  {
+    "id": "remove-duplicate-lines",
+    "name": "Remove Duplicate Lines",
+    "category": "Text",
+    "description": "Keep the first of each repeated line."
+  },
+  {
+    "id": "sort-lines",
+    "name": "Sort Lines",
+    "category": "Text",
+    "description": "Order lines alphabetically, numerically or by length."
+  },
+  {
+    "id": "text-diff",
+    "name": "Text Diff",
+    "category": "Text",
+    "description": "Highlight what changed between two drafts."
+  },
+  {
+    "id": "find-replace",
+    "name": "Find & Replace",
+    "category": "Text",
+    "description": "Bulk replace with plain text or patterns."
+  },
+  {
+    "id": "lorem-ipsum",
+    "name": "Filler Text Generator",
+    "category": "Text",
+    "description": "Filler copy for layouts, wireframes and mockups."
+  },
+  {
+    "id": "slugify",
+    "name": "Slugify",
+    "category": "Text",
+    "description": "Turn headlines into clean URL slugs."
+  },
+  {
+    "id": "markdown-to-html",
+    "name": "Markdown to HTML",
+    "category": "Text",
+    "description": "Preview and export Markdown as HTML."
+  },
+  {
+    "id": "html-to-markdown",
+    "name": "HTML to Markdown",
+    "category": "Text",
+    "description": "Convert pasted HTML back into Markdown."
+  },
+  {
+    "id": "strip-line-breaks",
+    "name": "Strip Line Breaks",
+    "category": "Text",
+    "description": "Join wrapped text into one clean paragraph."
+  },
+  {
+    "id": "reverse-text",
+    "name": "Reverse Text",
+    "category": "Text",
+    "description": "Flip characters, words or whole lines."
+  },
+  {
+    "id": "number-to-words",
+    "name": "Number to Words",
+    "category": "Text",
+    "description": "Write amounts out for cheques and invoices."
+  },
+  {
+    "id": "text-stats",
+    "name": "Text Stats",
+    "category": "Text",
+    "description": "Count unique words and spot the most common."
+  },
+  {
+    "id": "invisible-chars",
+    "name": "Invisible Characters",
+    "category": "Text",
+    "description": "Expose zero-width characters that break searches."
+  },
+  {
+    "id": "json-formatter",
+    "name": "JSON Formatter",
+    "category": "Developer",
+    "description": "Prettify, minify and validate JSON with clear errors."
+  },
+  {
+    "id": "base64",
+    "name": "Base64 Encode",
+    "category": "Developer",
+    "description": "Encode and decode text or files, URL-safe included."
+  },
+  {
+    "id": "url-encode",
+    "name": "URL Encode",
+    "category": "Developer",
+    "description": "Escape query strings and paths for any protocol."
+  },
+  {
+    "id": "html-entities",
+    "name": "HTML Entities",
+    "category": "Developer",
+    "description": "Turn symbols into entities and back."
+  },
+  {
+    "id": "jwt-decoder",
+    "name": "JWT Decoder",
+    "category": "Developer",
+    "description": "Read header and payload claims at a glance."
+  },
+  {
+    "id": "uuid-generator",
+    "name": "UUID Generator",
+    "category": "Developer",
+    "description": "Get v4 or v7 identifiers in bulk."
+  },
+  {
+    "id": "hash-generator",
+    "name": "Hash Generator",
+    "category": "Developer",
+    "description": "MD5, SHA-1, SHA-256 and SHA-512 in one pass."
+  },
+  {
+    "id": "regex-tester",
+    "name": "Regex Tester",
+    "category": "Developer",
+    "description": "Try patterns against sample text, match by match."
+  },
+  {
+    "id": "cron-explainer",
+    "name": "Cron Explainer",
+    "category": "Developer",
+    "description": "Read a cron line in plain English."
+  },
+  {
+    "id": "unix-timestamp",
+    "name": "Unix Timestamp",
+    "category": "Developer",
+    "description": "Convert epoch numbers to dates and back."
+  },
+  {
+    "id": "color-converter",
+    "name": "Colour Converter",
+    "category": "Developer",
+    "description": "Move between HEX, RGB, HSL and OKLCH."
+  },
+  {
+    "id": "css-minifier",
+    "name": "CSS Minifier",
+    "category": "Developer",
+    "description": "Strip CSS comments and whitespace for production."
+  },
+  {
+    "id": "js-minifier",
+    "name": "JS Minifier",
+    "category": "Developer",
+    "description": "Shrink JavaScript without changing behaviour."
+  },
+  {
+    "id": "html-formatter",
+    "name": "HTML Formatter",
+    "category": "Developer",
+    "description": "Indent messy markup into readable structure."
+  },
+  {
+    "id": "sql-formatter",
+    "name": "SQL Formatter",
+    "category": "Developer",
+    "description": "Lay out queries with consistent keywords."
+  },
+  {
+    "id": "qr-generator",
+    "name": "QR Generator",
+    "category": "Developer",
+    "description": "Make QR codes for links, Wi-Fi and text."
+  },
+  {
+    "id": "barcode-generator",
+    "name": "Barcode Generator",
+    "category": "Developer",
+    "description": "Produce EAN, UPC and Code 128 barcodes."
+  },
+  {
+    "id": "diff-checker",
+    "name": "Diff Checker",
+    "category": "Developer",
+    "description": "Compare two files line by line."
+  },
+  {
+    "id": "video-to-gif",
+    "name": "Video to GIF",
+    "category": "Media",
+    "description": "Cut a clip into a lightweight looping GIF."
+  },
+  {
+    "id": "gif-maker",
+    "name": "GIF Maker",
+    "category": "Media",
+    "description": "Stitch images into an animated GIF."
+  },
+  {
+    "id": "audio-trimmer",
+    "name": "Audio Trimmer",
+    "category": "Media",
+    "description": "Clip the start and end of an audio track."
+  },
+  {
+    "id": "audio-converter",
+    "name": "Audio Converter",
+    "category": "Media",
+    "description": "Swap between MP3, WAV, OGG and AAC."
+  },
+  {
+    "id": "mute-video",
+    "name": "Mute Video",
+    "category": "Media",
+    "description": "Remove the soundtrack from a clip."
+  },
+  {
+    "id": "extract-audio",
+    "name": "Extract Audio",
+    "category": "Media",
+    "description": "Pull audio out of a video file."
+  },
+  {
+    "id": "video-thumbnail",
+    "name": "Video Thumbnail",
+    "category": "Media",
+    "description": "Grab a still frame at any timestamp."
+  },
+  {
+    "id": "resize-video",
+    "name": "Resize Video",
+    "category": "Media",
+    "description": "Scale resolution down for chat and the web."
+  },
+  {
+    "id": "compress-video",
+    "name": "Compress Video",
+    "category": "Media",
+    "description": "Get a clip under a size limit."
+  },
+  {
+    "id": "subtitle-shift",
+    "name": "Subtitle Shift",
+    "category": "Media",
+    "description": "Nudge subtitle timings forward or back."
+  },
+  {
+    "id": "csv-to-json",
+    "name": "CSV to JSON",
+    "category": "Data",
+    "description": "Map columns to keys with type-aware output."
+  },
+  {
+    "id": "json-to-csv",
+    "name": "JSON to CSV",
+    "category": "Data",
+    "description": "Flatten nested data into a table."
+  },
+  {
+    "id": "yaml-json",
+    "name": "YAML to JSON",
+    "category": "Data",
+    "description": "Convert YAML and JSON both ways."
+  },
+  {
+    "id": "xml-to-json",
+    "name": "XML to JSON",
+    "category": "Data",
+    "description": "Translate markup trees into objects."
+  },
+  {
+    "id": "excel-to-csv",
+    "name": "Excel to CSV",
+    "category": "Data",
+    "description": "Export sheets without opening the app."
+  },
+  {
+    "id": "csv-viewer",
+    "name": "CSV Viewer",
+    "category": "Data",
+    "description": "Page through large CSVs in the browser."
+  },
+  {
+    "id": "csv-splitter",
+    "name": "CSV Splitter",
+    "category": "Data",
+    "description": "Break a big file into chunks by rows."
+  },
+  {
+    "id": "csv-dedupe",
+    "name": "CSV Dedupe",
+    "category": "Data",
+    "description": "Find and drop repeated records."
+  },
+  {
+    "id": "json-validator",
+    "name": "JSON Validator",
+    "category": "Data",
+    "description": "Point at the exact line where JSON breaks."
+  },
+  {
+    "id": "markdown-table",
+    "name": "Markdown Table",
+    "category": "Data",
+    "description": "Turn pasted rows into a Markdown table."
+  },
+  {
+    "id": "json-diff",
+    "name": "JSON Diff",
+    "category": "Data",
+    "description": "Compare two JSON files structurally."
+  },
+  {
+    "id": "csv-column-picker",
+    "name": "CSV Column Picker",
+    "category": "Data",
+    "description": "Keep or drop columns before you export."
+  },
+  {
+    "id": "password-generator",
+    "name": "Password Generator",
+    "category": "Safety",
+    "description": "Long random passwords with the rules you want."
+  },
+  {
+    "id": "passphrase-maker",
+    "name": "Passphrase Maker",
+    "category": "Safety",
+    "description": "Memorable word chains with a strength score."
+  },
+  {
+    "id": "password-check",
+    "name": "Password Check",
+    "category": "Safety",
+    "description": "Estimate crack time and spot weak patterns."
+  },
+  {
+    "id": "encrypt-text",
+    "name": "Encrypt Text",
+    "category": "Safety",
+    "description": "AES-encrypt a note with a passphrase."
+  },
+  {
+    "id": "encrypt-file",
+    "name": "Encrypt File",
+    "category": "Safety",
+    "description": "Lock any file before sending it."
+  },
+  {
+    "id": "pin-generator",
+    "name": "PIN Generator",
+    "category": "Safety",
+    "description": "Random PINs and codes with no repeats."
+  },
+  {
+    "id": "random-picker",
+    "name": "Random Picker",
+    "category": "Safety",
+    "description": "Draw names or numbers without bias."
+  },
+  {
+    "id": "hash-check",
+    "name": "Hash Check",
+    "category": "Safety",
+    "description": "Verify a download against a published checksum."
+  },
+  {
+    "id": "age-calculator",
+    "name": "Age Calculator",
+    "category": "Everyday",
+    "description": "Exact years, months and days between dates."
+  },
+  {
+    "id": "date-difference",
+    "name": "Date Difference",
+    "category": "Everyday",
+    "description": "Count days, weeks and working days between two dates."
+  },
+  {
+    "id": "add-days",
+    "name": "Add Days",
+    "category": "Everyday",
+    "description": "Shift a date forward or back by any span."
+  },
+  {
+    "id": "unit-converter",
+    "name": "Unit Converter",
+    "category": "Everyday",
+    "description": "Length, mass, volume, speed and temperature."
+  },
+  {
+    "id": "time-zone",
+    "name": "Time Zone",
+    "category": "Everyday",
+    "description": "See one moment across cities at once."
+  },
+  {
+    "id": "percentage-calculator",
+    "name": "Percentage",
+    "category": "Everyday",
+    "description": "Percent of, change between, and reverse percent."
+  },
+  {
+    "id": "tip-splitter",
+    "name": "Tip Splitter",
+    "category": "Everyday",
+    "description": "Split a bill with tax and tip between people."
+  },
+  {
+    "id": "loan-calculator",
+    "name": "Loan Calculator",
+    "category": "Everyday",
+    "description": "Monthly payments and total interest."
+  },
+  {
+    "id": "bmi-calculator",
+    "name": "BMI Calculator",
+    "category": "Everyday",
+    "description": "Body mass index with the healthy range."
+  },
+  {
+    "id": "discount-calculator",
+    "name": "Discount Calculator",
+    "category": "Everyday",
+    "description": "Sale price and savings, including stacked discounts."
+  },
+  {
+    "id": "base-converter",
+    "name": "Base Converter",
+    "category": "Everyday",
+    "description": "Binary, octal, decimal and hex, side by side."
+  },
+  {
+    "id": "roman-numerals",
+    "name": "Roman Numerals",
+    "category": "Everyday",
+    "description": "Convert numbers to and from Roman numerals."
+  },
+  {
+    "id": "vat-calculator",
+    "name": "VAT Calculator",
+    "category": "Everyday",
+    "description": "Add or remove tax at any rate."
+  },
+  {
+    "id": "countdown",
+    "name": "Countdown",
+    "category": "Everyday",
+    "description": "Time left until a date you pick."
+  },
+  {
+    "id": "random-number",
+    "name": "Random Number",
+    "category": "Everyday",
+    "description": "Whole numbers in a range, with or without repeats."
+  },
+  {
+    "id": "working-days",
+    "name": "Working Days",
+    "category": "Everyday",
+    "description": "Business days between dates, skipping holidays."
+  }
+]
+</script>
+<script>
+let TOOLS = [];
+let active = 'All';
+const grid = document.getElementById('grid');
+const chips = document.getElementById('chips');
+const q = document.getElementById('q');
+const count = document.getElementById('count');
+const empty = document.getElementById('empty');
+const hint = document.getElementById('hint');
+const controls = document.getElementById('controls');
+
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+
+function buildChips() {
+  chips.textContent = '';
+  const cats = ['All', ...new Set(TOOLS.map(t => t.category))];
+  for (const c of cats) {
+    const b = el('button', null, c === 'All' ? `All ${TOOLS.length}` : `${c} ${TOOLS.filter(t => t.category === c).length}`);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(c === active));
+    b.addEventListener('click', () => {
+      active = c;
+      [...chips.children].forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      render();
+    });
+    chips.appendChild(b);
+  }
+}
+
+function render() {
+  const needle = q.value.trim().toLowerCase();
+  const items = TOOLS.filter(t =>
+    (active === 'All' || t.category === active) &&
+    (!needle || (t.name + ' ' + t.description + ' ' + t.category).toLowerCase().includes(needle)));
+  count.textContent = `${items.length} of ${TOOLS.length} tools`;
+  hint.textContent = needle ? `matching “${q.value.trim()}”` : 'Sorted by category';
+  empty.hidden = items.length > 0;
+  grid.textContent = '';
+  for (const t of items) {
+    const li = el('li');
+    const h = el('h2', null, t.name);
+    h.appendChild(el('span', 'tag', t.category));
+    li.appendChild(h);
+    li.appendChild(el('p', null, t.description));
+    grid.appendChild(li);
+  }
+}
+
+function init() {
+  TOOLS = JSON.parse(document.getElementById('tool-data').textContent);
+  buildChips();
+  render();
+}
+
+q.addEventListener('input', render);
+window.addEventListener('scroll', () => controls.classList.toggle('stuck', window.scrollY > 8), { passive: true });
+init();
+</script>
+</body>
+</html>

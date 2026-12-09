@@ -1,0 +1,113 @@
+id,name,category,description
+merge-pdf,Merge PDF,Documents,"Combine several PDFs into one, in the order you choose."
+split-pdf,Split PDF,Documents,Pull selected pages or ranges out of a PDF.
+compress-pdf,Compress PDF,Documents,Shrink PDFs while keeping text sharp.
+pdf-to-images,PDF to Images,Documents,Turn PDF pages into PNG or JPEG files.
+images-to-pdf,Images to PDF,Documents,Bundle photos and scans into a single PDF.
+rotate-pdf,Rotate PDF,Documents,Turn or flip any page that scans came in sideways.
+delete-pdf-pages,Delete PDF Pages,Documents,Drop unwanted pages before you share.
+pdf-watermark,PDF Watermark,Documents,Stamp text or a logo across every page.
+pdf-metadata,PDF Metadata,Documents,"See the title, author and software hidden in a PDF."
+word-to-pdf,Word to PDF,Documents,Convert DOCX files to PDF without a desktop app.
+pdf-to-text,PDF to Text,Documents,Extract plain text from any PDF.
+pdf-page-numbers,PDF Page Numbers,Documents,Add clean folios to the bottom of each page.
+extract-pdf-images,Extract PDF Images,Documents,Save embedded photos out of a PDF.
+pdf-size-check,PDF Size Check,Documents,Spot which images make a PDF heavy.
+pdf-unlock,PDF Unlock,Documents,Open password-protected PDFs you already have access to.
+resize-image,Resize Image,Images,"Set width and height, with a lock for aspect ratio."
+crop-image,Crop Image,Images,Cut to a ratio or drag a free selection.
+convert-image,Convert Image,Images,"Swap between PNG, JPEG, WebP and AVIF."
+compress-image,Compress Image,Images,Trim photo weight with a side-by-side preview.
+batch-resize,Batch Resize,Images,Resize a whole folder in one pass.
+strip-exif,Strip EXIF,Images,"Remove camera, date and GPS data before posting."
+watermark-image,Watermark Image,Images,Cover photos in your name or logo.
+rotate-image,Rotate Image,Images,"Straighten, flip and fix camera tilt."
+image-base64,Image to Base64,Images,Inline a picture in HTML or CSS.
+palette-extractor,Palette Extractor,Images,Grab the main colours from any photo.
+image-dimensions,Image Dimensions,Images,"Check size, ratio and megapixels at a glance."
+favicon-maker,Favicon Maker,Images,Make every icon size a browser and phone asks for.
+blur-redact,Blur & Redact,Images,"Hide faces, plates and account numbers."
+compare-images,Compare Images,Images,Layer two shots with a slider or a diff view.
+collage-maker,Collage Maker,Images,Arrange photos into a tidy grid.
+screenshot-frame,Screenshot Frame,Images,Drop screenshots on a gradient with soft shadows.
+passport-photo,Passport Photo,Images,Crop to official sizes with a print sheet.
+meme-editor,Meme Editor,Images,Caption images with the classic top-and-bottom text.
+word-counter,Word Counter,Text,"Words, characters, sentences and reading time as you type."
+case-converter,Case Converter,Text,"Switch between upper, lower, title and sentence case."
+remove-duplicate-lines,Remove Duplicate Lines,Text,Keep the first of each repeated line.
+sort-lines,Sort Lines,Text,"Order lines alphabetically, numerically or by length."
+text-diff,Text Diff,Text,Highlight what changed between two drafts.
+find-replace,Find & Replace,Text,Bulk replace with plain text or patterns.
+lorem-ipsum,Filler Text Generator,Text,"Filler copy for layouts, wireframes and mockups."
+slugify,Slugify,Text,Turn headlines into clean URL slugs.
+markdown-to-html,Markdown to HTML,Text,Preview and export Markdown as HTML.
+html-to-markdown,HTML to Markdown,Text,Convert pasted HTML back into Markdown.
+strip-line-breaks,Strip Line Breaks,Text,Join wrapped text into one clean paragraph.
+reverse-text,Reverse Text,Text,"Flip characters, words or whole lines."
+number-to-words,Number to Words,Text,Write amounts out for cheques and invoices.
+text-stats,Text Stats,Text,Count unique words and spot the most common.
+invisible-chars,Invisible Characters,Text,Expose zero-width characters that break searches.
+json-formatter,JSON Formatter,Developer,"Prettify, minify and validate JSON with clear errors."
+base64,Base64 Encode,Developer,"Encode and decode text or files, URL-safe included."
+url-encode,URL Encode,Developer,Escape query strings and paths for any protocol.
+html-entities,HTML Entities,Developer,Turn symbols into entities and back.
+jwt-decoder,JWT Decoder,Developer,Read header and payload claims at a glance.
+uuid-generator,UUID Generator,Developer,Get v4 or v7 identifiers in bulk.
+hash-generator,Hash Generator,Developer,"MD5, SHA-1, SHA-256 and SHA-512 in one pass."
+regex-tester,Regex Tester,Developer,"Try patterns against sample text, match by match."
+cron-explainer,Cron Explainer,Developer,Read a cron line in plain English.
+unix-timestamp,Unix Timestamp,Developer,Convert epoch numbers to dates and back.
+color-converter,Colour Converter,Developer,"Move between HEX, RGB, HSL and OKLCH."
+css-minifier,CSS Minifier,Developer,Strip CSS comments and whitespace for production.
+js-minifier,JS Minifier,Developer,Shrink JavaScript without changing behaviour.
+html-formatter,HTML Formatter,Developer,Indent messy markup into readable structure.
+sql-formatter,SQL Formatter,Developer,Lay out queries with consistent keywords.
+qr-generator,QR Generator,Developer,"Make QR codes for links, Wi-Fi and text."
+barcode-generator,Barcode Generator,Developer,"Produce EAN, UPC and Code 128 barcodes."
+diff-checker,Diff Checker,Developer,Compare two files line by line.
+video-to-gif,Video to GIF,Media,Cut a clip into a lightweight looping GIF.
+gif-maker,GIF Maker,Media,Stitch images into an animated GIF.
+audio-trimmer,Audio Trimmer,Media,Clip the start and end of an audio track.
+audio-converter,Audio Converter,Media,"Swap between MP3, WAV, OGG and AAC."
+mute-video,Mute Video,Media,Remove the soundtrack from a clip.
+extract-audio,Extract Audio,Media,Pull audio out of a video file.
+video-thumbnail,Video Thumbnail,Media,Grab a still frame at any timestamp.
+resize-video,Resize Video,Media,Scale resolution down for chat and the web.
+compress-video,Compress Video,Media,Get a clip under a size limit.
+subtitle-shift,Subtitle Shift,Media,Nudge subtitle timings forward or back.
+csv-to-json,CSV to JSON,Data,Map columns to keys with type-aware output.
+json-to-csv,JSON to CSV,Data,Flatten nested data into a table.
+yaml-json,YAML to JSON,Data,Convert YAML and JSON both ways.
+xml-to-json,XML to JSON,Data,Translate markup trees into objects.
+excel-to-csv,Excel to CSV,Data,Export sheets without opening the app.
+csv-viewer,CSV Viewer,Data,Page through large CSVs in the browser.
+csv-splitter,CSV Splitter,Data,Break a big file into chunks by rows.
+csv-dedupe,CSV Dedupe,Data,Find and drop repeated records.
+json-validator,JSON Validator,Data,Point at the exact line where JSON breaks.
+markdown-table,Markdown Table,Data,Turn pasted rows into a Markdown table.
+json-diff,JSON Diff,Data,Compare two JSON files structurally.
+csv-column-picker,CSV Column Picker,Data,Keep or drop columns before you export.
+password-generator,Password Generator,Safety,Long random passwords with the rules you want.
+passphrase-maker,Passphrase Maker,Safety,Memorable word chains with a strength score.
+password-check,Password Check,Safety,Estimate crack time and spot weak patterns.
+encrypt-text,Encrypt Text,Safety,AES-encrypt a note with a passphrase.
+encrypt-file,Encrypt File,Safety,Lock any file before sending it.
+pin-generator,PIN Generator,Safety,Random PINs and codes with no repeats.
+random-picker,Random Picker,Safety,Draw names or numbers without bias.
+hash-check,Hash Check,Safety,Verify a download against a published checksum.
+age-calculator,Age Calculator,Everyday,"Exact years, months and days between dates."
+date-difference,Date Difference,Everyday,"Count days, weeks and working days between two dates."
+add-days,Add Days,Everyday,Shift a date forward or back by any span.
+unit-converter,Unit Converter,Everyday,"Length, mass, volume, speed and temperature."
+time-zone,Time Zone,Everyday,See one moment across cities at once.
+percentage-calculator,Percentage,Everyday,"Percent of, change between, and reverse percent."
+tip-splitter,Tip Splitter,Everyday,Split a bill with tax and tip between people.
+loan-calculator,Loan Calculator,Everyday,Monthly payments and total interest.
+bmi-calculator,BMI Calculator,Everyday,Body mass index with the healthy range.
+discount-calculator,Discount Calculator,Everyday,"Sale price and savings, including stacked discounts."
+base-converter,Base Converter,Everyday,"Binary, octal, decimal and hex, side by side."
+roman-numerals,Roman Numerals,Everyday,Convert numbers to and from Roman numerals.
+vat-calculator,VAT Calculator,Everyday,Add or remove tax at any rate.
+countdown,Countdown,Everyday,Time left until a date you pick.
+random-number,Random Number,Everyday,"Whole numbers in a range, with or without repeats."
+working-days,Working Days,Everyday,"Business days between dates, skipping holidays."
