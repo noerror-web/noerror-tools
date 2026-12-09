@@ -88,22 +88,24 @@
         cur |= n << curBits; curBits += bits;
         while (curBits >= 8) { out.push(cur & 255); cur >>= 8; curBits -= 8; }
       };
-      let codeSize = minBits + 1, dict = new Map(), next = (1 << minBits) + 2;
-      const clear = () => { dict = new Map(); next = (1 << minBits) + 2; codeSize = minBits + 1; };
-      clear(); emit((1 << minBits), codeSize);
-      let w = '';
-      for (const k of codes) {
-        const s = w + k;
-        if (w === '') { w = k; continue; }
-        if (dict.has(s)) { w = s; continue; }
-        emit(dict.has(w) ? dict.get(w) : w.charCodeAt(0), codeSize);
-        dict.set(s, next++);
-        if (next === (1 << codeSize) + 1 && codeSize < 12) codeSize++;
-        else if (next >= 4096) { emit(256, codeSize); clear(); }
+      const clearCode = 1 << minBits, eoi = clearCode + 1;
+      let codeSize = minBits + 1, dict = new Map(), next = eoi + 1;
+      emit(clearCode, codeSize);
+      if (!codes.length) { emit(eoi, codeSize); if (curBits) out.push(cur & 255); return out; }
+      let w = codes[0];
+      for (let i = 1; i < codes.length; i++) {
+        const k = codes[i];
+        const key = w + ',' + k;
+        if (dict.has(key)) { w = dict.get(key); continue; }
+        emit(w, codeSize);
+        dict.set(key, next);
+        if (next === (1 << codeSize) && codeSize < 12) codeSize++;
+        next++;
+        if (next > 4095) { emit(clearCode, codeSize); dict.clear(); next = eoi + 1; codeSize = minBits + 1; }
         w = k;
       }
-      if (w !== '') emit(dict.has(w) ? dict.get(w) : w.charCodeAt(0), codeSize);
-      emit(257, codeSize);
+      emit(w, codeSize);
+      emit(eoi, codeSize);
       if (curBits) out.push(cur & 255);
       return out;
     };
@@ -118,7 +120,12 @@
         push([0x2C, 0, 0, 0, 0, w & 255, w >> 8, h & 255, h >> 8, 0]);
         const px = new Uint8Array(w * h);
         for (let i = 0, j = 0; j < px.length; i += 4, j++) px[j] = idx(frame.data[i], frame.data[i + 1], frame.data[i + 2]);
-        push(LZW([...px], 8));
+        const lzw = LZW([...px], 8);
+        push([8]); // LZW minimum code size
+        for (let i = 0; i < lzw.length; i += 255) {
+          const block = lzw.slice(i, i + 255);
+          push([block.length, ...block]);
+        }
         push([0]);
       }
       push([0x3B]);
@@ -183,7 +190,7 @@
       const frames = [];
       let h = null;
       for (const f of v.files) {
-        const bmp = createImageBitmap(await NT.readFile(f));
+        const bmp = await createImageBitmap(new Blob([await NT.readFile(f)], {type: f.type || 'image/png'}));
         const s = w / bmp.width;
         h = h || Math.round(bmp.height * s);
         const c = document.createElement('canvas');
@@ -259,7 +266,9 @@
     run: async (v, out) => {
       const f = v.file[0];
       if (!f) throw new Error('Choose a video.');
-      const buf = await decodeAudio(f);
+      let buf;
+      try { buf = await decodeAudio(f); }
+      catch { throw new Error('This file has no audio track the browser can decode. Try an MP4, WebM with AAC/Opus, or a separate audio file.'); }
       NT.download(f.name.replace(/\.\w+$/, '') + '.wav', encodeWAV(buf), 'audio/wav');
       out.innerHTML = NT.kv([
         ['Duration', fmtS(buf.duration)], ['Channels', buf.numberOfChannels],

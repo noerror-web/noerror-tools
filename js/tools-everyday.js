@@ -245,7 +245,7 @@
   T.push({ id: 'countdown', live: true, fields: [
       { key: 'target', label: 'Target date & time', type: 'text', placeholder: '2027-01-01T00:00', value: new Date(Date.now() + 864e5 * 30).toISOString().slice(0, 16) },
       { key: 'label', label: 'Event name (optional)', type: 'text', placeholder: 'Launch day' }],
-    run(v, out) {
+    run(v, out, form) {
       const go = () => {
         const t = new Date(form.querySelector('[data-key=target]').value);
         if (isNaN(t)) { out.innerHTML = '<p class="err">Pick a valid date and time.</p>'; return; }
@@ -258,7 +258,6 @@
           ['Total days', (a / 864e5).toFixed(1)],
           ['Total hours', (a / 36e5).toFixed(1)]]);
       };
-      const form = out.closest('.panel').querySelector('form');
       go(); const iv = setInterval(() => { if (!out.isConnected) { clearInterval(iv); return; } go(); }, 1000);
     }});
 

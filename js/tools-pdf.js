@@ -1,6 +1,7 @@
 /* PDF tools — the 15 ids from data/tools.json. Uses vendored pdf-lib (window.pdfLib) and pdf.js (ES module). */
 (function () {
   const T = NT.TOOL_DEFS;
+  const pdfLib = window.PDFLib;
   const btn = (label, fn) => {
     const b = document.createElement('button');
     b.className = 'ghost'; b.textContent = label; b.style.marginTop = '10px';
@@ -246,7 +247,7 @@
           const nlen = (u8[pos + 26] | (u8[pos + 27] << 8));
           const elen = (u8[pos + 28] | (u8[pos + 29] << 8));
           const name = dec.decode(u8.slice(pos + 30, pos + 30 + nlen));
-          const csize = (u8[pos + 24] | (u8[pos + 25] << 8)) || undefined;
+          const csize = u8[pos + 18] | (u8[pos + 19] << 8) | (u8[pos + 20] << 16) | (u8[pos + 21] << 24);
           if (name === 'word/document.xml') {
             const start = pos + 30 + nlen + elen;
             const comp = u8.slice(start, method === 0 ? start + csize : u8.length);
