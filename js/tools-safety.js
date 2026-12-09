@@ -207,33 +207,7 @@
       const buf = new Uint8Array(await NT.readFile(f));
       let hex;
       if (v.algo === 'MD5') {
-        // Compact MD5 implementation (public-domain algorithm), for checksums.
-        const rl = (x, c) => (x << c) | (x >>> (32 - c));
-        const ad = (x, y) => { const l = (x & 0xFFFF) + (y & 0xFFFF); return (((x >> 16) + (y >> 16) + (l >> 16)) << 16) | (l & 0xFFFF); };
-        const cm = (q, a, b, x, s, t) => ad(rl(ad(ad(a, q), ad(x, t)), s), b);
-        const inp = buf;
-        const wl = (((inp.length + 8) >> 6) + 1) * 16;
-        const w = new Uint32Array(wl);
-        for (let i = 0; i < inp.length; i++) w[i >> 2] |= inp[i] << ((i % 4) * 8);
-        w[inp.length >> 2] |= 0x80 << ((inp.length % 4) * 8);
-        w[wl - 2] = inp.length * 8;
-        let a = 0x67452301, b = 0xEFCDAB89, c = 0x98BADCFE, d = 0x10325476;
-        for (let i = 0; i < wl; i += 16) {
-          const [oa, ob, oc, od] = [a, b, c, d];
-          for (let j = 0; j < 64; j++) {
-            let q, x, g2;
-            if (j < 16) { q = (b & c) | (~b & d); g2 = j; }
-            else if (j < 32) { q = (d & b) | (~d & c); g2 = (5 * j + 1) % 16; }
-            else if (j < 48) { q = b ^ c ^ d; g2 = (3 * j + 5) % 16; }
-            else { q = c ^ (b | ~d); g2 = (7 * j) % 16; }
-            const tmp = d; d = c; c = b;
-            const K = Math.floor(Math.abs(Math.sin(j + 1)) * 4294967296);
-            b = ad(b, cm(q, a, b, w[i + g2], [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21][j], K));
-            a = tmp;
-          }
-          a = ad(a, oa); b = ad(b, ob); c = ad(c, oc); d = ad(d, od);
-        }
-        hex = [a, b, c, d].map(x2 => x2.toString(16).padStart(8, '0')).join('');
+        hex = NT.md5(buf);
       } else {
         const h = await crypto.subtle.digest(v.algo, buf);
         hex = [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');

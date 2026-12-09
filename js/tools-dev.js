@@ -135,43 +135,17 @@
       { key: 'algos', label: 'Algorithms', type: 'select', options: [['all', 'MD5 + SHA-1 + SHA-256 + SHA-512'], ['sha256', 'SHA-256 only'], ['md5', 'MD5 only']] }],
     run: async (v, out) => {
       let data;
-      if (v.file[0]) data = new Uint8Array(await NT.readFile(v.file[0]));
-      else data = new TextEncoder().encode(v.text || '');
-      if (!data.length) { out.innerHTML = '<p class="err">Enter text or choose a file.</p>'; return; }
+      if ((v.text || '').trim()) data = new TextEncoder().encode(v.text);
+      else if (v.file && v.file[0]) data = new Uint8Array(await NT.readFile(v.file[0]));
+      else data = null;
+      if (!data || !data.length) { out.innerHTML = '<p class="err">Enter text or choose a file.</p>'; return; }
       const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
       const rows = [];
       if (v.algos !== 'md5') {
         for (const a of v.algos === 'sha256' ? ['SHA-256'] : ['SHA-1', 'SHA-256', 'SHA-512'])
           rows.push([a, hex(await crypto.subtle.digest(a, data))]);
       }
-      if (v.algos !== 'sha256') {
-        // MD5 (public-domain algorithm), compact implementation.
-        const rl = (x, c) => (x << c) | (x >>> (32 - c));
-        const ad = (x, y) => { const l = (x & 0xFFFF) + (y & 0xFFFF); return (((x >> 16) + (y >> 16) + (l >> 16)) << 16) | (l & 0xFFFF); };
-        const S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
-        const wl = (((data.length + 8) >> 6) + 1) * 16;
-        const w = new Uint32Array(wl);
-        for (let i = 0; i < data.length; i++) w[i >> 2] |= data[i] << ((i % 4) * 8);
-        w[data.length >> 2] |= 0x80 << ((data.length % 4) * 8);
-        w[wl - 2] = data.length * 8;
-        let a = 0x67452301, b = 0xEFCDAB89, c = 0x98BADCFE, d = 0x10325476;
-        for (let i = 0; i < wl; i += 16) {
-          const [oa, ob, oc, od] = [a, b, c, d];
-          for (let j = 0; j < 64; j++) {
-            let q, g2;
-            if (j < 16) { q = (b & c) | (~b & d); g2 = j; }
-            else if (j < 32) { q = (d & b) | (~d & c); g2 = (5 * j + 1) % 16; }
-            else if (j < 48) { q = b ^ c ^ d; g2 = (3 * j + 5) % 16; }
-            else { q = c ^ (b | ~d); g2 = (7 * j) % 16; }
-            const tmp = d; d = c; c = b;
-            const K = Math.floor(Math.abs(Math.sin(j + 1)) * 4294967296);
-            b = ad(b, rl(ad(ad(a, q), ad(w[i + g2], K)), S[j]));
-            a = tmp;
-          }
-          a = ad(a, oa); b = ad(b, ob); c = ad(c, oc); d = ad(d, od);
-        }
-        rows.splice(v.algos === 'md5' ? 0 : rows.length, 0, ['MD5', [a, b, c, d].map(x => x.toString(16).padStart(8, '0')).join('')]);
-      }
+      if (v.algos !== 'sha256') rows.splice(v.algos === 'md5' ? 0 : rows.length, 0, ['MD5', NT.md5(data)]);
       out.innerHTML = NT.kv(rows);
       out.appendChild(btn('Copy all', () => navigator.clipboard.writeText(rows.map(r => r[1] + '  ' + r[0]).join('\n'))));
     }});
@@ -202,16 +176,21 @@
       const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
       const DOW = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
       const explain = (f, kind) => {
-        if (f === '*') return 'every ' + kind;
+        if (f === '*') return 'every ' + (kind === 'minute' ? 'minute' : kind === 'hour' ? 'hour' : kind);
         if (f.startsWith('*/')) return 'every ' + f.slice(2) + ' ' + (kind === 'minute' ? 'minutes' : kind === 'hour' ? 'hours' : kind + 's');
         const list = f.split(',');
         return list.map(p => {
           const [a, b] = p.split('-');
-          if (b !== undefined) return kind === 'month' ? MON[+a - 1] + ' through ' + MON[+b - 1] : kind === 'day of week' ? DOW[+a] + ' through ' + DOW[+b] : (kind + 's ' + a + ' to ' + b);
+          if (b !== undefined) return kind === 'month' ? MON[+a - 1] + ' through ' + MON[+b - 1] : kind === 'day of week' ? DOW[+a] + ' through ' + DOW[+b] : (kind === 'minute' ? 'minutes ' : kind === 'hour' ? 'hours ' : kind + 's ') + a + ' to ' + b;
           return kind === 'month' ? MON[+a - 1] : kind === 'day of week' ? DOW[+a] : kind + ' ' + a;
         }).join(', ');
       };
-      const fields = F.map((f, i) => [names[i], explain(f, names[i])]);
+      const fields = [
+        ['Minute', explain(F[0], 'minute')],
+        ['Hour', explain(F[1], 'hour')],
+        ['Day of month', explain(F[2], 'day of month')],
+        ['Month', explain(F[3], 'month')],
+        ['Day of week', explain(F[4], 'day of week')]];
       // Next 5 runs, computed locally.
       const parse = (f, min, max) => {
         const set = new Set();

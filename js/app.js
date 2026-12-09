@@ -49,6 +49,37 @@ window.NT = (function () {
 
   function msg(out, text, cls) { out.innerHTML = '<p class="' + (cls || '') + '">' + esc(text) + '</p>'; }
 
+  // MD5 (RFC 1321) for file/text checksums; browsers only expose SHA-* via SubtleCrypto.
+  function md5(data) {
+    const rl = (x, c) => (x << c) | (x >>> (32 - c));
+    const S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+    const K = Array.from({length: 64}, (_, i) => Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296) | 0);
+    const wl = (((data.length + 8) >> 6) + 1) * 16;
+    const M = new Int32Array(wl);
+    for (let i = 0; i < data.length; i++) M[i >> 2] |= data[i] << ((i % 4) * 8);
+    M[data.length >> 2] |= 0x80 << ((data.length % 4) * 8);
+    M[wl - 2] = data.length * 8;
+    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+    for (let i = 0; i < wl; i += 16) {
+      let A = a0, B = b0, C = c0, D = d0;
+      for (let j = 0; j < 64; j++) {
+        let F, g;
+        if (j < 16) { F = (B & C) | (~B & D); g = j; }
+        else if (j < 32) { F = (D & B) | (~D & C); g = (5 * j + 1) % 16; }
+        else if (j < 48) { F = B ^ C ^ D; g = (3 * j + 5) % 16; }
+        else { F = C ^ (B | ~D); g = (7 * j) % 16; }
+        const tmp = D;
+        D = C; C = B;
+        B = (B + rl((A + F + K[j] + M[i + g]) | 0, S[j])) | 0;
+        A = tmp;
+      }
+      a0 = (a0 + A) | 0; b0 = (b0 + B) | 0; c0 = (c0 + C) | 0; d0 = (d0 + D) | 0;
+    }
+    const bytes = [];
+    for (const x of [a0, b0, c0, d0]) for (let i = 0; i < 4; i++) bytes.push((x >>> (i * 8)) & 255);
+    return bytes.map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
   function kv(rows) {
     return '<div class="out">' + rows.map(([k, v]) =>
       '<div class="kv"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>').join('') + '</div>';
@@ -228,5 +259,5 @@ window.NT = (function () {
     }
   }
 
-  return {TOOL_DEFS, TOOLS: [], esc, download, readFile, readText, parseCSV, kv, msg, boot};
+  return {TOOL_DEFS, TOOLS: [], esc, download, readFile, readText, parseCSV, kv, msg, md5, boot};
 })();
