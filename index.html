@@ -812,6 +812,7 @@ function buildChips() {
     b.setAttribute('aria-pressed', String(c === active));
     b.addEventListener('click', () => {
       active = c;
+      if (q.value) { q.value = ''; }
       [...chips.children].forEach(x => x.setAttribute('aria-pressed', String(x === b)));
       render();
     });
