@@ -139,14 +139,17 @@
       else if (v.file && v.file[0]) data = new Uint8Array(await NT.readFile(v.file[0]));
       else data = null;
       if (!data || !data.length) { out.innerHTML = '<p class="err">Enter text or choose a file.</p>'; return; }
-      const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
       const rows = [];
       if (v.algos !== 'md5') {
-        for (const a of v.algos === 'sha256' ? ['SHA-256'] : ['SHA-1', 'SHA-256', 'SHA-512'])
-          rows.push([a, hex(await crypto.subtle.digest(a, data))]);
+        for (const a of v.algos === 'sha256' ? ['SHA-256'] : ['SHA-1', 'SHA-256', 'SHA-512']) {
+          try { rows.push([a, await NT.digestHex(a, data)]); }
+          catch (e) { rows.push([a, 'unavailable on this connection — needs https']); }
+        }
       }
       if (v.algos !== 'sha256') rows.splice(v.algos === 'md5' ? 0 : rows.length, 0, ['MD5', NT.md5(data)]);
-      out.innerHTML = NT.kv(rows);
+      if (rows.every(r => r[1].startsWith('unavailable'))) throw new Error('Hashing needs a secure (https) connection in this browser.');
+      out.innerHTML = NT.kv(rows) + (rows.some(r => r[1].startsWith('unavailable'))
+        ? '<p class="note">SHA-1/384/512 use the browser’s crypto engine, which needs https. SHA-256 and MD5 are computed locally and always work.</p>' : '');
       out.appendChild(btn('Copy all', () => navigator.clipboard.writeText(rows.map(r => r[1] + '  ' + r[0]).join('\n'))));
     }});
 

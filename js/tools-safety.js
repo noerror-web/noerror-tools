@@ -93,6 +93,7 @@
       { key: 'pw', label: 'Passphrase', type: 'text', placeholder: 'Choose a strong passphrase' },
       { key: 'mode', label: 'Mode', type: 'select', options: [['enc', 'Encrypt'], ['dec', 'Decrypt (paste a noerror:// blob)']] }],
     run: async (v, out) => {
+      if (!(window.crypto && crypto.subtle)) throw new Error('Encryption needs a secure (https) connection in this browser.');
       const pw = v.pw;
       if (!pw) { out.innerHTML = '<p class="err">Enter a passphrase.</p>'; return; }
       const enc = new TextEncoder(), dec = new TextDecoder();
@@ -126,6 +127,7 @@
       { key: 'pw', label: 'Passphrase', type: 'text' },
       { key: 'mode', label: 'Mode', type: 'select', options: [['enc', 'Encrypt'], ['dec', 'Decrypt a .noerror file']] }],
     run: async (v, out) => {
+      if (!(window.crypto && crypto.subtle)) throw new Error('Encryption needs a secure (https) connection in this browser.');
       const f = v.file[0];
       if (!f) { out.innerHTML = '<p class="err">Choose a file.</p>'; return; }
       if (!v.pw) { out.innerHTML = '<p class="err">Enter a passphrase.</p>'; return; }
@@ -209,8 +211,7 @@
       if (v.algo === 'MD5') {
         hex = NT.md5(buf);
       } else {
-        const h = await crypto.subtle.digest(v.algo, buf);
-        hex = [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
+        hex = await NT.digestHex(v.algo, buf);
       }
       const expect = (v.expect || '').trim().toLowerCase();
       const match = expect && expect === hex;
