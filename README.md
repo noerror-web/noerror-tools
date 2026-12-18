@@ -1,55 +1,62 @@
 # Noerror Tools
 
-A searchable directory of **112 utility ideas** for documents, images, text, code, media, data, safety and everyday maths.
+**112 working utilities** for documents, images, text, code, media, data, safety and everyday maths — all in the browser, with no uploads and no accounts. Every file you open stays on your device.
 
-This repository contains descriptions and a directory interface only. The individual utilities are not implemented, and cards do not open working tools.
-
-| Category | Tools |
-|---|---|
-| Documents | 15 |
-| Images | 18 |
-| Text | 15 |
-| Developer | 18 |
-| Media | 10 |
-| Data | 12 |
-| Safety | 8 |
-| Everyday | 16 |
+| Category | Tools | Examples |
+|---|---|---|
+| Documents | 15 | merge, split, watermark, number pages, PDF→text, images→PDF, Word→PDF |
+| Images | 18 | resize, crop, compress, watermark, palette, collage, favicon, meme |
+| Text | 15 | word counter, case and slug conversion, diff, Markdown↔HTML |
+| Developer | 18 | JSON formatter, JWT decoder, cron explainer, QR, Code 128/EAN-13, hash |
+| Media | 10 | video→GIF, GIF maker, audio trim → WAV, video resize/compress, subtitle shift |
+| Data | 12 | CSV↔JSON, YAML↔JSON, XML→JSON, xlsx→CSV, dedupe, JSON diff |
+| Safety | 8 | password/passphrase generators, strength check, AES-GCM encryption, PINs |
+| Everyday | 16 | percentages, unit and base conversion, dates, loans, VAT, BMI, tips |
 
 ## What's here
 
-| File | Purpose |
+| Path | Purpose |
 |---|---|
-| `index.html` | The directory page — search, category filters, responsive layout, light and dark themes; tool data embedded |
-| `data/tools.json` | The source of truth (id, name, category, description) |
-| `data/tools.csv` | The same list as a flat CSV |
-| `scripts/build.py` | Embeds `data/tools.json` into `index.html` |
+| `index.html` | The app shell: routing, search, category filters, responsive layout |
+| `js/app.js` | Engine: hash router, form builder, download/file helpers, MD5 + SHA-256 fallbacks |
+| `js/tools-*.js` | One module per category, registering each tool's fields and `run()` |
+| `data/tools.json` | Catalog (id, name, category, description) — the source of truth |
+| `data/tools.csv` | The same catalog as CSV |
+| `vendor/` | Vendored pdf-lib, pdf.js and qrcode builds (no CDN at runtime) |
+| `scripts/build.py` | Verifies every catalog id has an implementation (`npm test` runs it) |
 
 ## Running it
 
-`index.html` is self-contained — open it directly in a browser, no server needed. After editing `data/tools.json`, sync the page:
+Any static server works; there is no build step:
 
 ```bash
-python3 scripts/build.py
+python3 -m http.server 3000
+# open http://127.0.0.1:3000
 ```
 
-To publish, enable GitHub Pages on this repository (Settings → Pages → Deploy from branch `main`, root).
+Serve over **https** (or localhost) for the tools that use the Web Crypto API — SHA-1/384/512, and AES encryption. SHA-256 and MD5 have in-page fallbacks.
 
-## Data schema
+## Checks
 
-```json
-{
-  "id": "merge-pdf",
-  "name": "Merge PDF",
-  "category": "Documents",
-  "description": "Combine several PDFs into one, in the order you choose."
-}
+```bash
+npm test    # catalog ↔ implementation sync + syntax check of every module
 ```
 
-`id` is the intended URL slug for the tool's page; `category` must match one of the eight categories above.
+## Adding a tool
 
-## Design notes
+1. Add `{id, name, category, description}` to `data/tools.json` (and `tools.csv`).
+2. Register it in the matching `js/tools-<category>.js`:
 
-- One accent colour plus neutrals, all defined as CSS custom properties at the top of `index.html`; dark values follow `prefers-color-scheme`.
-- Phone-first layout: single column below 480px, auto-filling grid above it.
-- States covered: hover, focus-visible, active and pressed chip states, an empty search result, and a load error with retry.
-- Motion is limited to a 150–180ms lift and is disabled under `prefers-reduced-motion`.
+```js
+NT.TOOL_DEFS.push({
+  id: 'my-tool',
+  fields: [{key: 'text', label: 'Text', type: 'textarea'}],
+  run(v, out) { out.innerHTML = NT.kv([['Length', v.text.length]]); }
+});
+```
+
+`id` must match the catalog. Fields support `text, number, textarea, select, checkbox, file (multiple), color, date`. Helpers: `NT.esc`, `NT.download`, `NT.readFile`, `NT.readText`, `NT.parseCSV`, `NT.kv`, `NT.md5`, `NT.digestHex`.
+
+## Deployment
+
+Static hosting only. This copy is published on Cloudflare Workers assets; `wrangler deploy` with the repository root as the assets directory is enough.

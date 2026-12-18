@@ -1,0 +1,24 @@
+{
+  "name": "noerror-tools",
+  "version": "2.0.0",
+  "description": "112 working browser utilities for documents, images, text, code, media, data, safety and everyday maths. Everything runs on the device.",
+  "private": true,
+  "scripts": {
+    "test": "python3 scripts/build.py && node --check js/app.js && node --check js/tools-text.js && node --check js/tools-everyday.js && node --check js/tools-safety.js && node --check js/tools-data.js && node --check js/tools-dev.js && node --check js/tools-image.js && node --check js/tools-pdf.js && node --check js/tools-media.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/noerror-web/noerror-tools.git"
+  },
+  "keywords": ["tools", "utilities", "pdf", "images", "privacy", "client-side"],
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/noerror-web/noerror-tools/issues"
+  },
+  "homepage": "https://github.com/noerror-web/noerror-tools#readme",
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "qrcode": "^1.5.4"
+  }
+}
