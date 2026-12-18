@@ -4,6 +4,8 @@
   "description": "112 working browser utilities for documents, images, text, code, media, data, safety and everyday maths. Everything runs on the device.",
   "private": true,
   "scripts": {
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
     "test": "python3 scripts/build.py && node --check js/app.js && node --check js/tools-text.js && node --check js/tools-everyday.js && node --check js/tools-safety.js && node --check js/tools-data.js && node --check js/tools-dev.js && node --check js/tools-image.js && node --check js/tools-pdf.js && node --check js/tools-media.js"
   },
   "repository": {
