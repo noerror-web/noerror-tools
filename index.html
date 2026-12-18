@@ -7,7 +7,7 @@
 <meta name="description" content="112 free utilities for documents, images, text, code, media, data and everyday maths. Everything runs on your device — files stay with you.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#16191d;--mut:#66707a;--line:#e3e7ec;--acc:#2563eb;--ok:#0d9464;--bad:#c92a3d;--rad:12px;--sh:0 1px 2px rgba(20,30,40,.06),0 8px 24px rgba(20,30,40,.06)}
+:root{--bg:#F7F6F2;--card:#fff;--ink:#1F2933;--heading:#11242B;--mut:#5B6770;--line:#d5ddd7;--acc:#0B6B4F;--ok:var(--acc);--bad:#B42318;--rad:10px;--sh:0 1px 2px rgba(17,36,43,.04),0 8px 24px rgba(17,36,43,.04)}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
@@ -69,6 +69,24 @@ button.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);borde
 @media(max-width:640px){.row2{grid-template-columns:1fr}}
 canvas.imgout,canvas.imgout img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0 0/16px 16px}
 footer.site{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:14px}
+header.site{background:var(--bg)}
+h1,h3{color:var(--heading)}
+a{ text-decoration-color:currentColor }
+button,input,select,.brand,.dl{min-height:44px}
+.brand{display:inline-flex;align-items:center}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.field,.panel,.result,.out,.kv>*{min-width:0}
+.out .kv b{overflow-wrap:anywhere}
+.result img,.result canvas,.result video{max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+button:disabled{opacity:.6;cursor:wait}
+.card{transition:transform 160ms ease,border-color 160ms ease}
+.card:hover{border-color:var(--acc)}
+.field label{color:var(--ink)}
+@media(max-width:480px){.panel{padding:16px}.out .kv{flex-direction:column;gap:4px}.out .kv b{text-align:left}.count{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>

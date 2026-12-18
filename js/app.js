@@ -187,6 +187,7 @@ window.NT = (function () {
             '<h3>' + esc(t.name) + '</h3><p>' + esc(t.description) + '</p></a>').join('') + '</div>'
         : '<p class="empty">No tools match. <a href="#/">Show all</a></p>');
     view.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+      document.getElementById('q').value = '';
       view.dataset.cat = b.dataset.c; renderList(view);
     }));
   }
