@@ -104,7 +104,7 @@
       if (!f) throw new Error('Choose a PDF.');
       const pdfjs = await loadPdfjs();
       const pdf = await pdfjs.getDocument({data: await pdfBytes(f)}).promise;
-      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : pdf.getPageIndices();
+      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : [...Array(pdf.numPages).keys()];
       out.innerHTML = '<p>Rendering ' + pages.length + ' page' + (pages.length === 1 ? '' : 's') + '…</p>';
       for (const p of pages) {
         const page = await pdf.getPage(p + 1);
@@ -310,7 +310,7 @@
       if (!f) throw new Error('Choose a PDF.');
       const pdfjs = await loadPdfjs();
       const pdf = await pdfjs.getDocument({data: await pdfBytes(f)}).promise;
-      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : pdf.getPageIndices();
+      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : [...Array(pdf.numPages).keys()];
       const parts = [];
       for (const p of pages) {
         const page = await pdf.getPage(p + 1);
@@ -359,7 +359,7 @@
       if (!f) throw new Error('Choose a PDF.');
       const pdfjs = await loadPdfjs();
       const pdf = await pdfjs.getDocument({data: await pdfBytes(f)}).promise;
-      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : pdf.getPageIndices();
+      const pages = v.pages.trim() ? parseRanges(v.pages, pdf.numPages) : [...Array(pdf.numPages).keys()];
       let found = 0, skipped = 0;
       out.innerHTML = '<p>Scanning ' + pages.length + ' page' + (pages.length === 1 ? '' : 's') + '…</p>';
       for (const p of pages) {
