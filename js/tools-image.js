@@ -690,17 +690,19 @@
   T.push({ id: 'background-remover',
     name: 'Background Remover',
     category: 'Images',
-    description: 'Remove the background from a photo, product shot or logo and download a transparent PNG. An on-device AI model handles photos, with a colour-key mode for plain backgrounds — nothing is uploaded.',
+    description: 'Remove the background from a photo, product shot or logo and download a transparent PNG or add a solid background colour. An on-device AI model handles photos, with a colour-key mode for plain backgrounds — nothing is uploaded.',
     fields: [
       { key: 'file', label: 'Image', type: 'file', accept: 'image/*' },
       { key: 'mode', label: 'Method', type: 'select', value: 'ai',
         options: [['ai', 'AI cut-out — photos, people, products (recommended)'], ['colour', 'Colour key — plain, solid backgrounds']] },
+      { key: 'fillBg', label: 'Add a background colour instead of transparent', type: 'checkbox', value: false },
+      { key: 'bgColor', label: 'New background colour', type: 'color', value: '#ffffff' },
       { key: 'auto', label: 'Colour key: auto-detect background colour', type: 'checkbox', value: true },
-      { key: 'color', label: 'Colour key: background colour (if manual)', type: 'color', value: '#ffffff' },
+      { key: 'color', label: 'Colour key: background colour to remove (if manual)', type: 'color', value: '#ffffff' },
       { key: 'tolerance', label: 'Colour key: tolerance (0–160)', type: 'number', value: 32, min: 0, max: 160, help: 'Only used in Colour key mode. Higher removes more background; too high can eat into the subject.' },
       { key: 'feather', label: 'Colour key: edge softness (px)', type: 'number', value: 1, min: 0, max: 4 }],
     button: 'Remove background',
-    note: 'AI mode runs a small segmentation model in your browser — the first run downloads about 20 MB and takes a few seconds. Colour key mode flood-fills from the image edges and works best on plain, solid backgrounds.',
+    note: 'AI mode runs a small segmentation model in your browser — the first run downloads about 20 MB and takes a few seconds. Colour key mode flood-fills from the image edges and works best on plain, solid backgrounds. Tick “Add a background colour” to put the cut-out on a solid colour instead of transparency.',
     run: async (v, out) => {
       const f = v.file[0];
       if (!f) throw new Error('Choose an image.');
@@ -834,19 +836,28 @@
         detected = refs.map(cl => 'rgb(' + cl.join(',') + ')').join(' ');
       }
       ctx.putImageData(img, 0, 0);
+      const addBg = !!v.fillBg;
+      const bgColor = /^#[0-9a-f]{6}$/i.test(v.bgColor || '') ? v.bgColor : '#ffffff';
+      if (addBg) {
+        ctx.globalCompositeOperation = 'destination-over';
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, w, h);
+        ctx.globalCompositeOperation = 'source-over';
+      }
       const rows = [
         ['Output', w + ' × ' + h + ' px' + (scale < 1 ? ' (scaled from ' + bmp.width + ' × ' + bmp.height + ')' : '')],
         ['Method', method],
         ['Background removed', (removed / n * 100).toFixed(1) + '% of pixels']];
+      if (addBg) rows.push(['New background', bgColor]);
       if (detected) rows.push(['Detected colour' + (v.auto ? 's' : ''), detected]);
       out.innerHTML = NT.kv(rows);
       show(out, c);
       if (warning) out.appendChild(Object.assign(document.createElement('p'), {className: 'help', textContent: warning}));
       if (!removed) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: usedAi ? 'No clear subject was found — try Colour key mode.' : 'No background pixels matched — raise the tolerance or pick the background colour manually.'}));
       else if (removed > n * 0.98) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: usedAi ? 'Almost the whole image was removed — try Colour key mode or a clearer photo.' : 'Almost the whole image was removed — lower the tolerance for a cleaner cut.'}));
-      out.appendChild(btn('Download transparent PNG (' + w + '×' + h + ')', async () => {
+      out.appendChild(btn((addBg ? 'Download PNG' : 'Download transparent PNG') + ' (' + w + '×' + h + ')', async () => {
         const blob = await toBlob(c, 'png');
-        NT.download(f.name.replace(/\.\w+$/, '') + '-no-bg.png', blob, 'image/png');
+        NT.download(f.name.replace(/\.\w+$/, '') + (addBg ? '-new-bg.png' : '-no-bg.png'), blob, 'image/png');
       }));
     }});
 })();
