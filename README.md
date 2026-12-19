@@ -71,4 +71,4 @@ add('my-tool', 'My Tool', 'Short description of what the tool does.', {
 
 ## Deployment
 
-Static hosting only. The live copy is published at [https://noerror-tools.mominurislam.workers.dev/](https://noerror-tools.mominurislam.workers.dev/). To redeploy on Cloudflare Workers assets, run `wrangler deploy` with the repository root as the assets directory.
+Static hosting only. The live copy is published at [https://noerror-tools.mominurislam.workers.dev/](https://noerror-tools.mominurislam.workers.dev/). To redeploy on Cloudflare Workers assets, run `wrangler deploy --assets . --name noerror-tools`; `.assetsignore` keeps `.git`, `node_modules`, `.mlai`, `harness.html`, `scripts` and package metadata out of the uploaded assets.
