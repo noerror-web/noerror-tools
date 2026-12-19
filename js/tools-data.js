@@ -226,7 +226,8 @@
         const sheetName = sheets[idx].getAttribute('name');
         const rels = xml('xl/_rels/workbook.xml.rels');
         const relTarget = [...rels.getElementsByTagName('Relationship')].find(r => r.getAttribute('Id') === sheets[idx].getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships', 'id'))?.getAttribute('Target');
-        const sheetPath = relTarget ? 'xl/' + relTarget.replace(/^\//, '').replace(/^(?!xl\/)/, m => m.startsWith('xl/') ? '' : 'xl/') : 'xl/worksheets/sheet' + (idx + 1) + '.xml';
+        const target = relTarget ? relTarget.replace(/^\//, '') : '';
+        const sheetPath = target ? (target.startsWith('xl/') ? target : 'xl/' + target) : 'xl/worksheets/sheet' + (idx + 1) + '.xml';
         const sheet = xml(sheetPath);
         const shared = entries['xl/sharedStrings.xml']
           ? [...xml('xl/sharedStrings.xml').getElementsByTagName('si')].map(si => [...si.getElementsByTagName('t')].map(t => t.textContent).join(''))
@@ -240,6 +241,7 @@
             const t = c.getAttribute('t');
             let val = '';
             if (t === 's') val = shared[+(c.getElementsByTagName('v')[0]?.textContent || 0)] ?? '';
+            else if (t === 'inlineStr') val = [...c.getElementsByTagName('t')].map(x => x.textContent).join('');
             else if (t === 'b') val = c.getElementsByTagName('v')[0]?.textContent === '1' ? 'TRUE' : 'FALSE';
             else val = c.getElementsByTagName('v')[0]?.textContent ?? '';
             cells[colOf(ref)] = val;

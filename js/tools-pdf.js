@@ -237,34 +237,36 @@
       if (!f) throw new Error('Choose a .docx file.');
       if (!/\.docx$/i.test(f.name)) throw new Error('That is not a .docx file.');
       const u8 = new Uint8Array(await NT.readFile(f));
-      // find word/document.xml in the zip (stored or deflate)
+      // read word/document.xml through the ZIP central directory
+      let eo = -1;
+      for (let i = u8.length - 22; i >= 0; i--) if (u8[i] === 0x50 && u8[i + 1] === 0x4B && u8[i + 2] === 0x05 && u8[i + 3] === 0x06) { eo = i; break; }
+      if (eo < 0) throw new Error('Could not read word/document.xml — is this a valid .docx?');
+      const dv = new DataView(u8.buffer);
+      const count = dv.getUint16(eo + 10, true);
+      let pos = dv.getUint32(eo + 16, true);
       const dec = new TextDecoder();
       let xmlText = null;
-      let pos = 0;
-      while (pos < u8.length - 4) {
-        if (u8[pos] === 0x50 && u8[pos + 1] === 0x4B) {
-          const method = (u8[pos + 8] | (u8[pos + 9] << 8));
-          const nlen = (u8[pos + 26] | (u8[pos + 27] << 8));
-          const elen = (u8[pos + 28] | (u8[pos + 29] << 8));
-          const name = dec.decode(u8.slice(pos + 30, pos + 30 + nlen));
-          const csize = u8[pos + 18] | (u8[pos + 19] << 8) | (u8[pos + 20] << 16) | (u8[pos + 21] << 24);
-          if (name === 'word/document.xml') {
-            const start = pos + 30 + nlen + elen;
-            const comp = u8.slice(start, method === 0 ? start + csize : u8.length);
-            if (method === 0) xmlText = dec.decode(comp);
-            else {
-              const ds = new DecompressionStream('deflate-raw');
-              const ab = await new Response(new Blob([comp]).stream().pipeThrough(ds)).arrayBuffer();
-              xmlText = dec.decode(ab);
-            }
-            break;
+      for (let i = 0; i < count; i++) {
+        const method = dv.getUint16(pos + 10, true);
+        const csize = dv.getUint32(pos + 20, true);
+        const nlen = dv.getUint16(pos + 28, true);
+        const elen = dv.getUint16(pos + 30, true);
+        const clen = dv.getUint16(pos + 32, true);
+        const lho = dv.getUint32(pos + 42, true);
+        const name = dec.decode(u8.slice(pos + 46, pos + 46 + nlen));
+        if (name === 'word/document.xml') {
+          const lnlen = dv.getUint16(lho + 26, true);
+          const lelen = dv.getUint16(lho + 28, true);
+          const start = lho + 30 + lnlen + lelen;
+          const data = u8.slice(start, start + csize);
+          if (method === 0) xmlText = dec.decode(data);
+          else if (method === 8) {
+            const ds = new DecompressionStream('deflate-raw');
+            xmlText = dec.decode(await new Response(new Blob([data]).stream().pipeThrough(ds)).arrayBuffer());
           }
-          if (method === 0 && csize) pos += 30 + nlen + elen + csize;
-          else {
-            // for deflated entries use central directory skip: fall back to full scan
-            pos += 4;
-          }
-        } else pos++;
+          break;
+        }
+        pos += 46 + nlen + elen + clen;
       }
       if (!xmlText) throw new Error('Could not read word/document.xml — is this a valid .docx?');
       const docxml = new DOMParser().parseFromString(xmlText, 'text/xml');

@@ -1,37 +1,4 @@
 id,name,category,description
-merge-pdf,Merge PDF,Documents,"Combine several PDFs into one, in the order you choose."
-split-pdf,Split PDF,Documents,Pull selected pages or ranges out of a PDF.
-compress-pdf,Compress PDF,Documents,Shrink PDFs while keeping text sharp.
-pdf-to-images,PDF to Images,Documents,Turn PDF pages into PNG or JPEG files.
-images-to-pdf,Images to PDF,Documents,Bundle photos and scans into a single PDF.
-rotate-pdf,Rotate PDF,Documents,Turn or flip any page that scans came in sideways.
-delete-pdf-pages,Delete PDF Pages,Documents,Drop unwanted pages before you share.
-pdf-watermark,PDF Watermark,Documents,Stamp text or a logo across every page.
-pdf-metadata,PDF Metadata,Documents,"See the title, author and software hidden in a PDF."
-word-to-pdf,Word to PDF,Documents,Convert DOCX files to PDF without a desktop app.
-pdf-to-text,PDF to Text,Documents,Extract plain text from any PDF.
-pdf-page-numbers,PDF Page Numbers,Documents,Add clean folios to the bottom of each page.
-extract-pdf-images,Extract PDF Images,Documents,Save embedded photos out of a PDF.
-pdf-size-check,PDF Size Check,Documents,Spot which images make a PDF heavy.
-pdf-unlock,PDF Unlock,Documents,Open password-protected PDFs you already have access to.
-resize-image,Resize Image,Images,"Set width and height, with a lock for aspect ratio."
-crop-image,Crop Image,Images,Cut to a ratio or drag a free selection.
-convert-image,Convert Image,Images,"Swap between PNG, JPEG, WebP and AVIF."
-compress-image,Compress Image,Images,Trim photo weight with a side-by-side preview.
-batch-resize,Batch Resize,Images,Resize a whole folder in one pass.
-strip-exif,Strip EXIF,Images,"Remove camera, date and GPS data before posting."
-watermark-image,Watermark Image,Images,Cover photos in your name or logo.
-rotate-image,Rotate Image,Images,"Straighten, flip and fix camera tilt."
-image-base64,Image to Base64,Images,Inline a picture in HTML or CSS.
-palette-extractor,Palette Extractor,Images,Grab the main colours from any photo.
-image-dimensions,Image Dimensions,Images,"Check size, ratio and megapixels at a glance."
-favicon-maker,Favicon Maker,Images,Make every icon size a browser and phone asks for.
-blur-redact,Blur & Redact,Images,"Hide faces, plates and account numbers."
-compare-images,Compare Images,Images,Layer two shots with a slider or a diff view.
-collage-maker,Collage Maker,Images,Arrange photos into a tidy grid.
-screenshot-frame,Screenshot Frame,Images,Drop screenshots on a gradient with soft shadows.
-passport-photo,Passport Photo,Images,Crop to official sizes with a print sheet.
-meme-editor,Meme Editor,Images,Caption images with the classic top-and-bottom text.
 word-counter,Word Counter,Text,"Words, characters, sentences and reading time as you type."
 case-converter,Case Converter,Text,"Switch between upper, lower, title and sentence case."
 remove-duplicate-lines,Remove Duplicate Lines,Text,Keep the first of each repeated line.
@@ -47,6 +14,42 @@ reverse-text,Reverse Text,Text,"Flip characters, words or whole lines."
 number-to-words,Number to Words,Text,Write amounts out for cheques and invoices.
 text-stats,Text Stats,Text,Count unique words and spot the most common.
 invisible-chars,Invisible Characters,Text,Expose zero-width characters that break searches.
+age-calculator,Age Calculator,Everyday,"Exact years, months and days between dates."
+date-difference,Date Difference,Everyday,"Count days, weeks and working days between two dates."
+add-days,Add Days,Everyday,Shift a date forward or back by any span.
+unit-converter,Unit Converter,Everyday,"Length, mass, volume, speed and temperature."
+time-zone,Time Zone,Everyday,See one moment across cities at once.
+percentage-calculator,Percentage Calculator,Everyday,"Percent of, change between, and reverse percent."
+tip-splitter,Tip Splitter,Everyday,Split a bill with tax and tip between people.
+loan-calculator,Loan Calculator,Everyday,Monthly payments and total interest.
+bmi-calculator,BMI Calculator,Everyday,Body mass index with the healthy range.
+discount-calculator,Discount Calculator,Everyday,"Sale price and savings, including stacked discounts."
+base-converter,Base Converter,Everyday,"Binary, octal, decimal and hex, side by side."
+roman-numerals,Roman Numerals,Everyday,Convert numbers to and from Roman numerals.
+vat-calculator,VAT Calculator,Everyday,Add or remove tax at any rate.
+countdown,Countdown,Everyday,Time left until a date you pick.
+random-number,Random Number,Everyday,"Whole numbers in a range, with or without repeats."
+working-days,Working Days,Everyday,"Business days between dates, skipping holidays."
+password-generator,Password Generator,Safety,Long random passwords with the rules you want.
+passphrase-maker,Passphrase Maker,Safety,Memorable word chains with a strength score.
+password-check,Password Check,Safety,Estimate crack time and spot weak patterns.
+encrypt-text,Encrypt Text,Safety,AES-encrypt a note with a passphrase.
+encrypt-file,Encrypt File,Safety,Lock any file before sending it.
+pin-generator,PIN Generator,Safety,Random PINs and codes with no repeats.
+random-picker,Random Picker,Safety,Draw names or numbers without bias.
+hash-check,Hash Check,Safety,Verify a download against a published checksum.
+csv-to-json,CSV to JSON,Data,Map columns to keys with type-aware output.
+json-to-csv,JSON to CSV,Data,Flatten nested data into a table.
+yaml-json,YAML to JSON,Data,Convert YAML and JSON both ways.
+xml-to-json,XML to JSON,Data,Translate markup trees into objects.
+excel-to-csv,Excel to CSV,Data,Export sheets without opening the app.
+csv-viewer,CSV Viewer,Data,Page through large CSVs in the browser.
+csv-splitter,CSV Splitter,Data,Break a big file into chunks by rows.
+csv-dedupe,CSV Dedupe,Data,Find and drop repeated records.
+json-validator,JSON Validator,Data,Point at the exact line where JSON breaks.
+markdown-table,Markdown Table,Data,Turn pasted rows into a Markdown table.
+json-diff,JSON Diff,Data,Compare two JSON files structurally.
+csv-column-picker,CSV Column Picker,Data,Keep or drop columns before you export.
 json-formatter,JSON Formatter,Developer,"Prettify, minify and validate JSON with clear errors."
 base64,Base64 Encode,Developer,"Encode and decode text or files, URL-safe included."
 url-encode,URL Encode,Developer,Escape query strings and paths for any protocol.
@@ -65,6 +68,39 @@ sql-formatter,SQL Formatter,Developer,Lay out queries with consistent keywords.
 qr-generator,QR Generator,Developer,"Make QR codes for links, Wi-Fi and text."
 barcode-generator,Barcode Generator,Developer,"Produce EAN, UPC and Code 128 barcodes."
 diff-checker,Diff Checker,Developer,Compare two files line by line.
+resize-image,Resize Image,Images,"Set width and height, with a lock for aspect ratio."
+crop-image,Crop Image,Images,Cut to a ratio or drag a free selection.
+convert-image,Convert Image,Images,"Swap between PNG, JPEG, WebP and AVIF."
+compress-image,Compress Image,Images,Trim photo weight with a side-by-side preview.
+batch-resize,Batch Resize,Images,Resize a whole folder in one pass.
+strip-exif,Strip EXIF,Images,"Remove camera, date and GPS data before posting."
+watermark-image,Watermark Image,Images,Cover photos in your name or logo.
+rotate-image,Rotate Image,Images,"Straighten, flip and fix camera tilt."
+image-base64,Image to Base64,Images,Inline a picture in HTML or CSS.
+palette-extractor,Palette Extractor,Images,Grab the main colours from any photo.
+image-dimensions,Image Dimensions,Images,"Check size, ratio and megapixels at a glance."
+favicon-maker,Favicon Maker,Images,Make every icon size a browser and phone asks for.
+blur-redact,Blur & Redact,Images,"Hide faces, plates and account numbers."
+compare-images,Compare Images,Images,Layer two shots with a slider or a diff view.
+collage-maker,Collage Maker,Images,Arrange photos into a tidy grid.
+screenshot-frame,Screenshot Frame,Images,Drop screenshots on a gradient with soft shadows.
+passport-photo,Passport Photo,Images,Crop to official sizes with a print sheet.
+meme-editor,Meme Editor,Images,Caption images with the classic top-and-bottom text.
+merge-pdf,Merge PDF,Documents,"Combine several PDFs into one, in the order you choose."
+split-pdf,Split PDF,Documents,Pull selected pages or ranges out of a PDF.
+compress-pdf,Compress PDF,Documents,Shrink PDFs while keeping text sharp.
+pdf-to-images,PDF to Images,Documents,Turn PDF pages into PNG or JPEG files.
+images-to-pdf,Images to PDF,Documents,Bundle photos and scans into a single PDF.
+rotate-pdf,Rotate PDF,Documents,Turn or flip any page that scans came in sideways.
+delete-pdf-pages,Delete PDF Pages,Documents,Drop unwanted pages before you share.
+pdf-watermark,PDF Watermark,Documents,Stamp text or a logo across every page.
+pdf-metadata,PDF Metadata,Documents,"See the title, author and software hidden in a PDF."
+word-to-pdf,Word to PDF,Documents,Convert DOCX files to PDF without a desktop app.
+pdf-to-text,PDF to Text,Documents,Extract plain text from any PDF.
+pdf-page-numbers,PDF Page Numbers,Documents,Add clean folios to the bottom of each page.
+extract-pdf-images,Extract PDF Images,Documents,Save embedded photos out of a PDF.
+pdf-size-check,PDF Size Check,Documents,Spot which images make a PDF heavy.
+pdf-unlock,PDF Unlock,Documents,Open password-protected PDFs you already have access to.
 video-to-gif,Video to GIF,Media,Cut a clip into a lightweight looping GIF.
 gif-maker,GIF Maker,Media,Stitch images into an animated GIF.
 audio-trimmer,Audio Trimmer,Media,Clip the start and end of an audio track.
@@ -75,39 +111,407 @@ video-thumbnail,Video Thumbnail,Media,Grab a still frame at any timestamp.
 resize-video,Resize Video,Media,Scale resolution down for chat and the web.
 compress-video,Compress Video,Media,Get a clip under a size limit.
 subtitle-shift,Subtitle Shift,Media,Nudge subtitle timings forward or back.
-csv-to-json,CSV to JSON,Data,Map columns to keys with type-aware output.
-json-to-csv,JSON to CSV,Data,Flatten nested data into a table.
-yaml-json,YAML to JSON,Data,Convert YAML and JSON both ways.
-xml-to-json,XML to JSON,Data,Translate markup trees into objects.
-excel-to-csv,Excel to CSV,Data,Export sheets without opening the app.
-csv-viewer,CSV Viewer,Data,Page through large CSVs in the browser.
-csv-splitter,CSV Splitter,Data,Break a big file into chunks by rows.
-csv-dedupe,CSV Dedupe,Data,Find and drop repeated records.
-json-validator,JSON Validator,Data,Point at the exact line where JSON breaks.
-markdown-table,Markdown Table,Data,Turn pasted rows into a Markdown table.
-json-diff,JSON Diff,Data,Compare two JSON files structurally.
-csv-column-picker,CSV Column Picker,Data,Keep or drop columns before you export.
-password-generator,Password Generator,Safety,Long random passwords with the rules you want.
-passphrase-maker,Passphrase Maker,Safety,Memorable word chains with a strength score.
-password-check,Password Check,Safety,Estimate crack time and spot weak patterns.
-encrypt-text,Encrypt Text,Safety,AES-encrypt a note with a passphrase.
-encrypt-file,Encrypt File,Safety,Lock any file before sending it.
-pin-generator,PIN Generator,Safety,Random PINs and codes with no repeats.
-random-picker,Random Picker,Safety,Draw names or numbers without bias.
-hash-check,Hash Check,Safety,Verify a download against a published checksum.
-age-calculator,Age Calculator,Everyday,"Exact years, months and days between dates."
-date-difference,Date Difference,Everyday,"Count days, weeks and working days between two dates."
-add-days,Add Days,Everyday,Shift a date forward or back by any span.
-unit-converter,Unit Converter,Everyday,"Length, mass, volume, speed and temperature."
-time-zone,Time Zone,Everyday,See one moment across cities at once.
-percentage-calculator,Percentage Calculator,Everyday,"Percent of, change between, and reverse percent."
-tip-splitter,Tip Splitter,Everyday,Split a bill with tax and tip between people.
-loan-calculator,Loan Calculator,Everyday,Monthly payments and total interest.
-bmi-calculator,BMI Calculator,Everyday,Body mass index with the healthy range.
-discount-calculator,Discount Calculator,Everyday,"Sale price and savings, including stacked discounts."
-base-converter,Base Converter,Everyday,"Binary, octal, decimal and hex, side by side."
-roman-numerals,Roman Numerals,Everyday,Convert numbers to and from Roman numerals.
-vat-calculator,VAT Calculator,Everyday,Add or remove tax at any rate.
-countdown,Countdown,Everyday,Time left until a date you pick.
-random-number,Random Number,Everyday,"Whole numbers in a range, with or without repeats."
-working-days,Working Days,Everyday,"Business days between dates, skipping holidays."
+uppercase-text,Upper Case,Text,Convert every letter to UPPERCASE.
+lowercase-text,Lower Case,Text,Convert every letter to lowercase.
+title-case-text,Title Case,Text,Capitalise the first letter of every word.
+sentence-case-text,Sentence Case,Text,Capitalise the start of each sentence and lowercase the rest.
+toggle-case-text,Toggle Case,Text,Swap uppercase and lowercase for every letter.
+alternating-case-text,Alternating Case,Text,Alternate upper and lower case letters (aLtErNaTiNg).
+camel-case-text,camelCase Converter,Text,Join words into camelCase.
+pascal-case-text,PascalCase Converter,Text,Join words into PascalCase.
+snake-case-text,snake_case Converter,Text,Join words with underscores in lowercase.
+kebab-case-text,kebab-case Converter,Text,Join words with hyphens in lowercase.
+constant-case-text,CONSTANT_CASE Converter,Text,Join words with underscores in UPPERCASE.
+start-case-text,Start Case,Text,Capitalise every word and keep the spaces.
+remove-extra-spaces,Remove Extra Spaces,Text,Collapse repeated spaces and tabs while keeping line breaks.
+remove-all-spaces,Remove All Spaces,Text,"Delete every space, tab and line break."
+tabs-to-spaces,Tabs to Spaces,Text,Replace tabs with a chosen number of spaces.
+spaces-to-tabs,Spaces to Tabs,Text,Replace groups of spaces with a tab character.
+trim-lines,Trim Lines,Text,Remove leading and trailing spaces from every line.
+remove-blank-lines,Remove Blank Lines,Text,Delete empty or whitespace-only lines.
+remove-punctuation,Remove Punctuation,Text,"Strip punctuation marks but keep letters, numbers and spaces."
+remove-numbers,Remove Numbers,Text,Delete every digit from the text.
+keep-only-numbers,Keep Only Numbers,Text,"Extract every number from the text, one per line."
+remove-accents,Remove Accents,Text,Convert accented characters to plain ASCII letters.
+remove-html-tags,Remove HTML Tags,Text,Strip HTML tags and leave readable text.
+strip-markdown,Strip Markdown,Text,Remove Markdown symbols and keep the plain text.
+remove-line-numbers,Remove Line Numbers,Text,"Strip leading line numbers such as ""1. "", ""2) "" or ""[3]""."
+wrap-text,Wrap Text,Text,Wrap long lines at a chosen column width.
+unwrap-text,Unwrap Text,Text,Join wrapped lines into paragraphs while keeping blank lines.
+reverse-words,Reverse Word Order,Text,Reverse the order of words on each line.
+reverse-each-word,Reverse Each Word,Text,Spell every word backwards.
+reverse-lines,Reverse Line Order,Text,Flip the order of lines from bottom to top.
+shuffle-lines,Shuffle Lines,Text,Randomly reorder lines.
+shuffle-words,Shuffle Words,Text,Randomly reorder the words in the text.
+sort-words,Sort Words Alphabetically,Text,Sort words A to Z.
+sort-words-by-length,Sort Words by Length,Text,Order words from shortest to longest.
+sort-paragraphs,Sort Paragraphs,Text,Sort paragraphs alphabetically (separated by blank lines).
+repeat-text,Repeat Text,Text,Repeat the text a chosen number of times.
+number-lines,Number Lines,Text,Add sequential numbers to the start of every line.
+text-cleaner,Text Cleaner,Text,"Tidy messy copy: straight quotes, no zero-width characters, clean whitespace."
+whitespace-visualizer,Whitespace Visualizer,Text,"Make spaces, tabs and line breaks visible."
+character-counter,Character Counter,Text,"Count characters, letters, digits, words and lines."
+reading-time,Reading Time Calculator,Text,Estimate reading time at 200 words per minute.
+speaking-time,Speaking Time Calculator,Text,Estimate how long the text takes to read aloud.
+syllable-counter,Syllable Counter,Text,Estimate the number of syllables in your text.
+readability-score,Readability Score,Text,Calculate Flesch Reading Ease and grade level.
+palindrome-checker,Palindrome Checker,Text,Check whether text reads the same forwards and backwards.
+anagram-checker,Anagram Checker,Text,Check whether two phrases use exactly the same letters.
+vowel-counter,Vowel Counter,Text,Count vowels and show each vowel’s frequency.
+consonant-counter,Consonant Counter,Text,Count consonant letters in the text.
+sentence-counter,Sentence Counter,Text,Count sentences and average words per sentence.
+paragraph-counter,Paragraph Counter,Text,Count paragraphs and the words in each.
+longest-word,Longest Word Finder,Text,Find the longest word and how many characters it has.
+most-common-word,Most Common Word,Text,Show the words that appear most often.
+word-frequency,Word Frequency Counter,Text,Count every word and list them by frequency.
+character-frequency,Character Frequency,Text,Count how often each character appears.
+text-entropy,Text Entropy Calculator,Text,Measure character-level Shannon entropy in bits.
+extract-emails,Extract Email Addresses,Text,Pull every email address out of the text.
+extract-urls,Extract URLs,Text,Pull all web links from the text.
+extract-numbers,Extract Numbers,Text,"Pull every number out of the text, one per line."
+extract-hashtags,Extract Hashtags,Text,Find every #hashtag in the text.
+extract-mentions,Extract Mentions,Text,Find every @mention in the text.
+extract-phone-numbers,Extract Phone Numbers,Text,Find phone numbers in common formats.
+extract-unique-words,Extract Unique Words,Text,"List each distinct word once, in order of first appearance."
+extract-first-letters,Acronym Generator,Text,Take the first letter of each word to build an acronym.
+keyword-extractor,Keyword Extractor,Text,"Pick out the most useful keywords, skipping filler words."
+split-text,Split Text,Text,Split text on a delimiter and list the parts.
+join-lines,Join Lines,Text,Join multiple lines into one with a separator.
+add-affixes,Add Prefix and Suffix,Text,Add text to the start or end of every line.
+duplicate-line-finder,Duplicate Line Finder,Text,List lines that appear more than once.
+line-length-report,Line Length Report,Text,Show the length of each line and highlight the longest.
+rot13,ROT13 Cipher,Text,Encode or decode text with the ROT13 substitution.
+caesar-cipher,Caesar Cipher,Text,Shift letters by a chosen amount to encrypt or decrypt.
+atbash-cipher,Atbash Cipher,Text,"Mirror the alphabet (A↔Z, B↔Y) to encode text."
+vigenere-cipher,Vigenère Cipher,Text,Encrypt or decrypt with a keyword-based Caesar cipher.
+rail-fence-cipher,Rail Fence Cipher,Text,Encode or decode text by writing it in a zig-zag of rails.
+xor-cipher,XOR Cipher,Text,Encode text with a repeating-key XOR (outputs hex) or decode hex back to text.
+morse-code,Morse Code Translator,Text,Convert text to Morse code or Morse code back to text.
+binary-text,Binary Text Converter,Text,Convert text to binary bytes or binary back to text.
+hex-text,Text to Hex Converter,Text,Convert text to hexadecimal bytes or hex back to text.
+octal-text,Text to Octal Converter,Text,Convert text to octal bytes or octal back to text.
+a1z26-cipher,A1Z26 Cipher,Text,"Replace letters with their alphabet positions (A=1, Z=26) or decode back."
+nato-alphabet,NATO Phonetic Alphabet,Text,Spell any text using the NATO phonetic alphabet.
+leetspeak,Leetspeak Translator,Text,Turn text into 1337 speak.
+pig-latin,Pig Latin Translator,Text,Translate English words into Pig Latin.
+upside-down-text,Upside Down Text,Text,Flip text upside down using unicode characters.
+small-caps-text,Small Caps Text,Text,Render lowercase letters as small capitals.
+bold-text,Bold Text Generator,Text,Turn text into bold unicode letters.
+italic-text,Italic Text Generator,Text,Turn text into italic unicode letters.
+circled-text,Circled Text Generator,Text,Turn letters and digits into circled unicode characters.
+fullwidth-text,Fullwidth Text Generator,Text,Convert ASCII characters to wide fullwidth forms.
+zalgo-text,Zalgo Text Generator,Text,Add glitchy combining marks to text.
+braille-text,Braille Translator,Text,Convert letters and digits to Unicode braille patterns.
+emoji-text,Text to Emoji Translator,Text,Replace common words with matching emoji.
+remove-emoji,Remove Emoji,Text,Strip emoji and pictographs from text.
+emoji-counter,Emoji Counter,Text,Count the emoji in your text.
+word-scrambler,Word Scrambler,Text,Scramble the inner letters of each word.
+speak-text,Speak Text Aloud,Text,Read the text aloud using your browser’s speech synthesis.
+length-converter,Length Converter,Everyday,"Convert between metres, feet, miles and other length units."
+weight-converter,Weight Converter,Everyday,"Convert between kilograms, pounds, ounces and other mass units."
+area-converter,Area Converter,Everyday,"Convert between square metres, square feet, acres and hectares."
+volume-converter,Volume Converter,Everyday,"Convert between litres, gallons, cups and other volume units."
+speed-converter,Speed Converter,Everyday,"Convert between km/h, mph, m/s, knots and more."
+time-converter,Time Unit Converter,Everyday,"Convert between seconds, minutes, hours, days, weeks and years."
+data-converter,Data Size Converter,Everyday,"Convert between bytes, KB, MB, GB and binary KiB/MiB/GiB."
+pressure-converter,Pressure Converter,Everyday,"Convert between pascals, bars, PSI, atmospheres and more."
+energy-converter,Energy Converter,Everyday,"Convert between joules, calories, kWh, BTU and more."
+power-converter,Power Converter,Everyday,"Convert between watts, kilowatts, horsepower and more."
+angle-converter,Angle Converter,Everyday,"Convert between degrees, radians, gradians and turns."
+frequency-converter,Frequency Converter,Everyday,"Convert between hertz, kHz, MHz, GHz and RPM."
+cooking-converter,Cooking Measurement Converter,Everyday,"Convert cups, tablespoons, teaspoons, millilitres and fluid ounces."
+temperature-converter,Temperature Converter,Everyday,"Convert between Celsius, Fahrenheit and Kelvin."
+fuel-economy-converter,Fuel Economy Converter,Everyday,"Convert between L/100 km, km/L, US mpg and UK mpg."
+paper-size-reference,Paper Size Reference,Everyday,"Look up A-series, Letter and Legal paper dimensions in mm, inches and pixels."
+decimal-to-binary,Decimal to Binary,Everyday,Convert a decimal number to binary (base 2).
+binary-to-decimal,Binary to Decimal,Everyday,Convert a binary number to decimal (base 10).
+decimal-to-hex,Decimal to Hexadecimal,Everyday,Convert a decimal number to hexadecimal (base 16).
+hex-to-decimal,Hexadecimal to Decimal,Everyday,Convert a hexadecimal number to decimal (base 10).
+decimal-to-octal,Decimal to Octal,Everyday,Convert a decimal number to octal (base 8).
+octal-to-decimal,Octal to Decimal,Everyday,Convert an octal number to decimal (base 10).
+binary-to-hex,Binary to Hexadecimal,Everyday,Convert a binary number to hexadecimal.
+hex-to-binary,Hexadecimal to Binary,Everyday,Convert a hexadecimal number to binary.
+days-until,Days Until Date,Everyday,Count the days from today until a chosen date.
+add-business-days,Add Business Days,Everyday,Add working days (Monday–Friday) to a date.
+week-number,Week Number Calculator,Everyday,Find the ISO week number and ISO year for any date.
+day-of-week,Day of Week Calculator,Everyday,Show the weekday and calendar details for a date.
+leap-year-checker,Leap Year Checker,Everyday,Check whether a year is a leap year and find the next one.
+date-formatter,Date Formatter,Everyday,"Format a date in ISO, long, short, US and European styles."
+add-months-to-date,Add Months to Date,Everyday,"Add or subtract months from a date, clamping end-of-month days."
+calendar-generator,Monthly Calendar Generator,Everyday,Print a month as a clean Monday-first calendar grid.
+time-duration-calculator,Time Duration Calculator,Everyday,"Calculate hours and minutes between two clock times, minus breaks."
+zodiac-sign,Zodiac Sign Calculator,Everyday,Find the Western zodiac sign for a birth date.
+anniversary-calculator,Anniversary Calculator,Everyday,Count years together and days until the next anniversary.
+sleep-calculator,Sleep Calculator,Everyday,Find good bedtimes for a chosen wake-up time based on 90-minute sleep cycles.
+expression-calculator,Expression Calculator,Everyday,Evaluate arithmetic expressions with parentheses and common math functions.
+quadratic-solver,Quadratic Equation Solver,Everyday,Solve ax² + bx + c = 0 with real or complex roots.
+ratio-calculator,Ratio Calculator,Everyday,Solve a proportion a : b = c : x.
+fraction-to-decimal,Fraction to Decimal,Everyday,Convert a fraction to a decimal and mixed number.
+decimal-to-fraction,Decimal to Fraction,Everyday,Convert a decimal number to a simplified fraction.
+simplify-fraction,Fraction Simplifier,Everyday,Reduce a fraction to its lowest terms.
+prime-checker,Prime Number Checker,Everyday,Check whether a whole number is prime.
+prime-factorization,Prime Factorization,Everyday,Break a number down into its prime factors.
+gcd-lcm-calculator,GCD & LCM Calculator,Everyday,Find the greatest common divisor and least common multiple.
+factorial-calculator,Factorial Calculator,Everyday,Calculate n! using exact big integers.
+fibonacci-generator,Fibonacci Generator,Everyday,Generate the first N Fibonacci numbers.
+circle-calculator,Circle Calculator,Everyday,"Compute diameter, circumference and area from a radius."
+rectangle-calculator,Rectangle Calculator,Everyday,"Find the area, perimeter and diagonal of a rectangle."
+triangle-calculator,Triangle Calculator,Everyday,"Check a triangle by its sides and compute perimeter, area and angles."
+cylinder-volume-calculator,Cylinder Calculator,Everyday,"Calculate cylinder volume, surface area and base area."
+sphere-volume-calculator,Sphere Calculator,Everyday,Calculate sphere volume and surface area from the radius.
+cone-volume-calculator,Cone Calculator,Everyday,"Calculate cone volume, slant height and surface area."
+pythagorean-calculator,Pythagorean Theorem Calculator,Everyday,Find the hypotenuse of a right triangle from two legs.
+slope-calculator,Slope & Line Calculator,Everyday,"Find slope, angle, distance, midpoint and equation of a line through two points."
+bmr-calculator,BMR Calculator,Everyday,Estimate daily calories burned at rest with the Mifflin–St Jeor formula.
+calorie-calculator,Daily Calorie Needs (TDEE),Everyday,Estimate maintenance calories from BMR and activity level.
+ideal-weight-calculator,Ideal Weight Calculator,Everyday,Estimate ideal body weight with four common clinical formulas.
+body-fat-calculator,Body Fat Calculator (US Navy),Everyday,Estimate body fat percentage from tape measurements.
+water-intake-calculator,Daily Water Intake Calculator,Everyday,Estimate how much water to drink based on weight and activity.
+heart-rate-zones-calculator,Heart Rate Zones Calculator,Everyday,Estimate training heart-rate zones from age (220 − age).
+pregnancy-due-date-calculator,Pregnancy Due Date Calculator,Everyday,Estimate a due date from the first day of the last menstrual period.
+pace-calculator,Running Pace Calculator,Everyday,Calculate pace per kilometre and per mile from distance and time.
+speed-distance-time-calculator,"Speed, Distance & Time",Everyday,Find average speed from a distance and time.
+fuel-cost-calculator,Fuel Cost Calculator,Everyday,"Estimate fuel needed and trip cost from distance, consumption and price."
+totp-generator,TOTP Authenticator Codes,Safety,Generate a 6- or 8-digit time-based one-time password from a Base32 secret.
+totp-secret-generator,TOTP Secret Generator,Safety,Generate a random Base32 secret for two-factor authentication apps.
+totp-checker,TOTP Code Checker,Safety,Check a one-time code against a Base32 secret with a ±1 step window.
+hmac-generator,HMAC Generator,Safety,Create an HMAC signature for a message with a secret key.
+pbkdf2-key-derivation,PBKDF2 Key Derivation,Safety,Derive a password-based key with PBKDF2 for storage or encryption.
+random-token-generator,Random Token Generator,Safety,"Create cryptographically random tokens for keys, sessions and IDs."
+secure-shuffle,Secure List Shuffle,Safety,Shuffle lines using a cryptographically random Fisher–Yates shuffle.
+recovery-codes-generator,Recovery Codes Generator,Safety,Generate a set of one-time backup codes for account recovery.
+aes-key-generator,Encryption Key Generator,Safety,Generate a random AES key and matching IV with Hex and Base64 output.
+secure-random-number,Secure Random Number,Safety,Pick an unbiased random whole number in a chosen range.
+luhn-validator,Card Number Validator (Luhn),Safety,Validate a card-like number with the Luhn checksum and identify the brand.
+luhn-generator,Luhn Check Digit Generator,Safety,Append the correct Luhn check digit to a partial card number.
+iban-validator,IBAN Validator,Safety,Check an International Bank Account Number with the ISO 13616 mod-97 test.
+imei-validator,IMEI Validator,Safety,Check a 15-digit mobile device IMEI using the Luhn algorithm.
+ean-check-digit,EAN / UPC Check Digit,Safety,"Calculate or verify the check digit of an EAN-8, UPC-A, EAN-13 or GTIN-14 number."
+isbn-validator,ISBN Validator,Safety,Validate ISBN-10 and ISBN-13 numbers and show their parts.
+data-masker,Personal Data Masker,Safety,"Hide emails, phone numbers and card numbers before sharing text."
+obfuscate-email,Email Obfuscator,Safety,Encode an email address as HTML entities to make scraping harder.
+suspicious-link-checker,Suspicious Link Checker,Safety,"Flag common phishing warning signs in a URL (heuristic, not a live blocklist)."
+phishing-message-checker,Phishing Message Checker,Safety,Spot common social-engineering phrases and risky links in a suspicious message.
+url-tracking-stripper,URL Tracking Parameter Stripper,Safety,Remove utm_* and other tracking parameters from a link before sharing it.
+file-signature-inspector,File Signature Inspector,Safety,"Identify a file’s real type from its magic bytes, regardless of the extension."
+filename-sanitizer,Filename Sanitizer,Safety,Make a filename safe for any operating system and remove path tricks.
+mac-generator,MAC Address Generator,Safety,Generate random locally administered MAC addresses for testing.
+csv-to-tsv,CSV to TSV,Data,Convert comma-separated data to tab-separated values.
+tsv-to-csv,TSV to CSV,Data,Convert tab-separated values to CSV.
+csv-to-sql,CSV to SQL INSERT,Data,Turn CSV rows into SQL INSERT statements.
+csv-sort,CSV Sorter,Data,"Sort CSV rows by any column, numerically when possible."
+csv-filter,CSV Filter,Data,Keep only rows where a column matches a value.
+csv-transpose,CSV Transposer,Data,Swap rows and columns of a CSV table.
+csv-add-column,CSV Add Column,Data,Append a new column with a fixed value to every row.
+csv-find-replace,CSV Find & Replace,Data,Find and replace text across every cell of a CSV.
+csv-stats,CSV Column Statistics,Data,"Summarise each column: filled cells, unique values, min and max."
+csv-sum-column,CSV Column Sum & Average,Data,"Sum, average, min and max of a numeric CSV column."
+csv-sample,CSV Sample Rows,Data,Take the first N rows of a CSV table.
+csv-to-html-table,CSV to HTML Table,Data,Convert CSV data into a clean HTML table.
+csv-to-jsonl,CSV to JSON Lines,Data,Convert each CSV row into a JSON object on its own line.
+jsonl-to-json,JSON Lines to JSON Array,Data,Convert newline-delimited JSON objects into a JSON array.
+json-to-jsonl,JSON Array to JSON Lines,Data,Convert a JSON array into newline-delimited JSON.
+jsonl-validator,JSON Lines Validator,Data,Check each line of a JSON Lines file and report errors.
+csv-join-columns,CSV Merge Columns,Data,Join several columns into one combined column.
+csv-split-column,CSV Split Column,Data,Split one column into several by a delimiter.
+csv-row-number,CSV Add Row Numbers,Data,Add a numbered column to every row.
+csv-rename-columns,CSV Rename Columns,Data,Rename CSV headers using old:new pairs.
+csv-validate,CSV Validator,Data,"Check a CSV for ragged rows, blank headers and duplicate column names."
+csv-duplicate-finder,CSV Duplicate Finder,Data,"Find rows that repeat in a CSV, optionally by one column."
+html-table-to-csv,HTML Table to CSV,Data,Extract the rows of an HTML table into CSV.
+markdown-table-to-csv,Markdown Table to CSV,Data,Convert a Markdown table into CSV.
+markdown-table-to-json,Markdown Table to JSON,Data,Convert a Markdown table into a JSON array of objects.
+csv-to-xml,CSV to XML,Data,Convert CSV rows into simple XML records.
+xml-to-csv,XML to CSV,Data,Convert repeated XML record elements into a CSV table.
+ini-to-json,INI to JSON,Data,Convert INI or config sections into JSON.
+json-to-ini,JSON to INI,Data,Convert a JSON object into INI sections and keys.
+properties-to-json,Properties to JSON,Data,Convert key=value .properties lines into a JSON object.
+json-to-properties,JSON to Properties,Data,Flatten JSON into key=value properties lines.
+sql-to-json,SQL INSERT to JSON,Data,Extract rows from SQL INSERT statements into JSON.
+json-to-yaml,JSON to YAML,Data,Convert JSON into readable YAML.
+delimited-to-csv,Delimited Text to CSV,Data,"Convert semicolon, pipe or tab-separated text into proper CSV."
+statistics-calculator,Statistics Calculator,Data,"Calculate mean, median, mode, range, variance and standard deviation."
+percentile-calculator,Percentile Calculator,Data,Find the value at a chosen percentile in a data set.
+frequency-table,Frequency Table,Data,Count how often each value appears in a list.
+moving-average-calculator,Moving Average Calculator,Data,Calculate a simple moving average for a number series.
+linear-regression,Linear Regression Calculator,Data,Fit y = mx + b to paired x and y values.
+correlation-calculator,Correlation Calculator,Data,Measure the Pearson correlation between two lists of numbers.
+z-score-calculator,Z-Score Calculator,Data,Measure how many standard deviations a value is from the mean.
+number-list-sorter,Number List Sorter,Data,"Sort a list of numbers ascending or descending, optionally removing duplicates."
+histogram-generator,Histogram Generator,Data,Build a text histogram and bin counts from a list of numbers.
+sample-data-generator,Sample Data Generator,Data,Generate realistic placeholder rows as CSV for testing.
+base64-decode,Base64 Decoder,Developer,Decode a Base64 string back to readable text.
+base64url-encode,Base64URL Encoder,Developer,Encode text using URL-safe Base64 without padding.
+base64url-decode,Base64URL Decoder,Developer,Decode URL-safe Base64 text.
+base32-converter,Base32 Encoder & Decoder,Developer,Convert text to RFC 4648 Base32 or decode Base32 back to text.
+base58-converter,Base58 Encoder & Decoder,Developer,Encode text with Base58 (Bitcoin alphabet) or decode it back.
+url-decode,URL Decoder,Developer,Decode percent-encoded URL components.
+html-entity-decode,HTML Entity Decoder,Developer,Convert HTML entities such as &amp; and &#233; back to characters.
+query-string-parser,Query String Parser,Developer,Break a URL query string into a readable key/value table.
+query-string-builder,Query String Builder,Developer,Build an encoded query string from key=value lines.
+unicode-escape,Unicode Escape Converter,Developer,Escape non-ASCII characters as \uXXXX codes or decode them back.
+string-escape,String Escape & Unescape,Developer,Escape text as a JSON/JavaScript string literal or unescape it.
+csv-escape-field,CSV Field Escaper,Developer,"Quote a single field for CSV, or unquote an escaped CSV field."
+shell-escape,Shell Argument Escaper,Developer,Quote text safely for a POSIX shell command.
+sql-escape,SQL String Escaper,Developer,Escape single quotes and backslashes for SQL string literals.
+regex-escape,Regex Escaper,Developer,Escape special characters so text can be matched literally.
+regex-extractor,Regex Match Extractor,Developer,Extract every regex match and capture group from text.
+regex-replacer,Regex Replace,Developer,Find and replace using a regular expression.
+glob-to-regex,Glob to Regex Converter,Developer,Turn a glob pattern such as src/**/*.js into a regular expression.
+glob-tester,Glob Pattern Tester,Developer,Check whether a path matches a glob pattern.
+mime-type-lookup,MIME Type Lookup,Developer,Find the MIME type for a file extension or filename.
+http-status-lookup,HTTP Status Code Lookup,Developer,Explain any HTTP status code and its category.
+ascii-table,ASCII Code Table,Developer,"Browse ASCII decimal, hex, binary and character values."
+unicode-lookup,Unicode Character Lookup,Developer,"Inspect the code point, UTF-8 bytes and HTML entity for characters."
+utf8-byte-counter,UTF-8 Byte Counter,Developer,Count UTF-8 bytes and see how each character is stored.
+line-ending-converter,Line Ending Converter,Developer,"Convert between LF, CRLF and CR line endings."
+remove-bom,Remove BOM & Invisible Characters,Developer,"Strip byte-order marks, zero-width spaces and other invisible formatting characters."
+html-boilerplate-generator,HTML Boilerplate Generator,Developer,"Generate a clean, responsive HTML5 starter page."
+meta-tags-generator,Meta Tags Generator,Developer,Generate standard HTML meta tags for SEO and social sharing.
+open-graph-generator,Open Graph Tags Generator,Developer,Create Open Graph and Twitter card meta tags for link previews.
+structured-data-generator,JSON-LD Structured Data Generator,Developer,Build schema.org JSON-LD markup for common page types.
+web-manifest-generator,Web App Manifest Generator,Developer,Generate a manifest.webmanifest file for installable web apps.
+robots-txt-generator,robots.txt Generator,Developer,"Build a robots.txt file with allow, disallow and sitemap rules."
+sitemap-generator,XML Sitemap Generator,Developer,Create an XML sitemap from a list of URLs.
+htaccess-redirect-generator,Apache Redirect Generator,Developer,Generate .htaccess 301 redirect rules.
+gitignore-generator,Gitignore Generator,Developer,Create a starter .gitignore for a common project type.
+env-example-generator,Environment Example Generator,Developer,Turn a list of environment keys into an .env.example template.
+readme-generator,README Generator,Developer,Write a clean project README from a few details.
+mit-license-generator,MIT License Generator,Developer,Fill in a standard MIT license with author and year.
+changelog-generator,Changelog Generator,Developer,Format release notes as a Markdown changelog entry.
+dockerfile-generator,Dockerfile Generator,Developer,Produce a compact production Dockerfile for a common runtime.
+cron-generator,Cron Expression Generator,Developer,Assemble a 5-field cron expression from its parts.
+json-minifier,JSON Minifier,Developer,Strip whitespace from JSON to make it as small as possible.
+json-sort-keys,JSON Key Sorter,Developer,Sort JSON object keys alphabetically at every level.
+json-flatten,JSON Flattener,Developer,Flatten nested JSON into dot-path keys.
+json-unflatten,JSON Unflattener,Developer,Expand dot-path keys back into nested JSON.
+json-path-query,JSON Path Query,Developer,Read a value from JSON using a simple dot and bracket path.
+json-merge,JSON Deep Merge,Developer,Merge two JSON objects; values from the second win.
+json-pick-keys,JSON Key Picker,Developer,Keep only the chosen top-level JSON keys.
+json-remove-keys,JSON Key Remover,Developer,Drop chosen top-level JSON keys.
+json-to-typescript,JSON to TypeScript,Developer,Generate TypeScript interfaces from a JSON sample.
+json-schema-generator,JSON Schema Generator,Developer,Generate a JSON Schema from a sample JSON document.
+json-to-sql,JSON to SQL INSERT,Developer,Convert a JSON array of objects into SQL INSERT statements.
+json-to-xml,JSON to XML Converter,Developer,Convert a JSON object or array into XML markup.
+json-to-markdown-table,JSON to Markdown Table,Developer,Turn a JSON array of objects into a Markdown table.
+xml-formatter,XML Formatter,Developer,Validate and pretty-print XML with consistent indentation.
+xml-minifier,XML Minifier,Developer,Remove unnecessary whitespace from XML.
+xml-validator,XML Validator,Developer,Check whether XML is well-formed and report the error if not.
+css-beautifier,CSS Beautifier,Developer,Format minified CSS with readable indentation.
+basic-auth-generator,Basic Auth Header Generator,Developer,Build an HTTP Basic Authorization header from a username and password.
+crc32-checksum,CRC32 Checksum,Developer,Compute the CRC32 checksum of text.
+random-id-generator,Random ID Generator,Developer,Generate random identifiers with the character set and length you choose.
+ulid-generator,ULID Generator,Developer,Generate a sortable Universally Unique Lexicographically Sortable Identifier.
+curl-to-fetch,cURL to JavaScript Fetch,Developer,Convert a simple cURL command into JavaScript fetch code.
+html-tag-reference,HTML Tag Reference,Developer,Look up common HTML elements and what they are for.
+subnet-calculator,IPv4 Subnet Calculator,Developer,"Calculate network, broadcast, mask and usable host range from CIDR."
+ip-validator,IP Address Validator,Developer,Validate IPv4 or IPv6 addresses and show basic details.
+mac-address-formatter,MAC Address Formatter,Developer,Normalise a MAC address into common formats.
+email-validator,Email Address Validator,Developer,Check an email address for common syntax problems.
+url-parser,URL Parser,Developer,"Break a URL into protocol, host, path, query parameters and hash."
+url-builder,URL Builder,Developer,Assemble a valid URL from its parts.
+user-agent-parser,User Agent Parser,Developer,"Guess the browser, operating system and device from a User-Agent string."
+number-formatter,Number Formatter,Developer,Format a number with thousands separators and chosen decimal places.
+html-table-generator,HTML Table Generator,Developer,Turn comma-separated rows into an HTML table.
+html-list-generator,HTML List Generator,Developer,Turn lines into an HTML ordered or unordered list.
+sql-create-table-generator,SQL CREATE TABLE Generator,Developer,Build a CREATE TABLE statement from column definitions.
+uuid-validator,UUID Validator,Developer,Check whether text is a valid UUID and show its version.
+markdown-table-formatter,Markdown Table Formatter,Developer,Align Markdown table columns neatly.
+sql-minifier,SQL Minifier,Developer,Collapse SQL comments and whitespace into a compact query.
+css-specificity-calculator,CSS Specificity Calculator,Developer,"Calculate the specificity of a CSS selector as (a, b, c)."
+code-line-counter,Code Line Counter,Developer,"Count lines, code lines, comments, characters and bytes."
+file-size-formatter,File Size Formatter,Developer,Convert bytes into readable decimal and binary file sizes.
+css-reset-generator,CSS Reset Generator,Developer,Copy a small modern CSS reset to start a project cleanly.
+jwt-encoder,JWT Encoder (HS256),Developer,Create a signed HS256 JSON Web Token from a payload and secret.
+mailto-link-generator,Mailto Link Generator,Developer,Build a pre-filled mailto link and HTML button.
+color-shades,Colour Shades Generator,Design,Create a 50–900 scale of tints and shades from any hex colour.
+color-complementary,Complementary Colour Finder,Design,"Find the complement, split-complementary and inverted partners of a colour."
+color-analogous,Analogous Colour Palette,Design,Build an analogous palette from neighbouring hues on the colour wheel.
+color-triadic,Triadic Palette Generator,Design,Get three evenly spaced colours from a base hue.
+color-tetradic,Tetradic Palette Generator,Design,Create a four-colour rectangle or square harmony scheme.
+color-mixer,Colour Mixer,Design,Blend two colours by weight and generate steps between them.
+color-contrast-checker,Colour Contrast Checker,Design,Check WCAG contrast ratio and AA/AAA pass status for text and background colours.
+color-inverter,Colour Inverter,Design,Invert a hex colour (negative) and show its RGB values.
+hex-to-rgba,HEX to RGBA Converter,Design,Convert a hex colour and opacity into an rgba() value.
+rgba-to-hex,RGBA to HEX Converter,Design,"Convert rgba() or rgb() values into a hex colour, optionally compositing alpha on white."
+tailwind-colors,Tailwind Palette Generator,Design,Generate a Tailwind-style 50–950 colour scale as CSS variables.
+random-palette-generator,Random Palette Generator,Design,Generate a deterministic harmonious palette from a seed phrase.
+color-name-finder,Closest Colour Name,Design,Find the nearest CSS named colour to any hex value.
+css-gradient-generator,CSS Gradient Generator,Design,"Build linear, radial or conic CSS gradients with a live preview."
+css-pattern-generator,CSS Pattern Generator,Design,"Generate repeating CSS background patterns: stripes, dots, checks and grids."
+box-shadow-generator,Box Shadow Generator,Design,Design a layered CSS box-shadow with an instant preview.
+text-shadow-generator,Text Shadow Generator,Design,"Create a CSS text-shadow with offset, blur and colour."
+border-radius-generator,Border Radius Generator,Design,Build rounded or elliptical corner radii and copy the CSS.
+glassmorphism-generator,Glassmorphism CSS Generator,Design,"Generate frosted-glass card CSS with blur, tint and border."
+neumorphism-generator,Neumorphism CSS Generator,Design,Create soft extruded or inset UI surfaces with dual shadows.
+css-button-generator,CSS Button Generator,Design,"Style a button with padding, radius, colours, shadow and hover states."
+css-filter-generator,CSS Filter Generator,Design,"Combine brightness, contrast, saturation, blur and hue-rotate into a filter rule."
+css-animation-generator,CSS Animation Generator,Design,Generate ready-to-use @keyframes and animation CSS presets.
+px-to-rem-converter,PX to REM Converter,Design,Convert CSS pixel values to rem units using a root font size.
+rem-to-px-converter,REM to PX Converter,Design,Convert rem values to pixels using a root font size.
+modular-scale-generator,Modular Type Scale Generator,Design,Create a typographic scale from a base size and ratio.
+aspect-ratio-calculator,Aspect Ratio Calculator,Design,Solve width or height from a ratio such as 16:9 and preview the box.
+golden-ratio-calculator,Golden Ratio Calculator,Design,Split a length into golden-ratio segments or extend it by phi.
+layout-grid-calculator,Layout Grid Calculator,Design,"Work out column width, content width and gutters for a responsive grid."
+spacing-scale-generator,Spacing Scale Generator,Design,Generate a consistent spacing scale in pixels and rem.
+line-height-calculator,Line Height Calculator,Design,Find the unitless line-height or pixel line-height for readable body text.
+fluid-type-calculator,Fluid Typography Calculator,Design,Generate a clamp() font-size that scales smoothly between two viewports.
+css-grid-generator,CSS Grid Generator,Design,"Write CSS grid layout rules from column, row and gap settings."
+css-flexbox-generator,CSS Flexbox Generator,Design,"Create flex container CSS with direction, alignment, wrap and gap."
+svg-placeholder-generator,SVG Placeholder Generator,Design,"Create a labelled SVG placeholder image with custom size, colours and text."
+svg-blob-generator,SVG Blob Generator,Design,Generate an organic smooth SVG blob from a seed and point count.
+svg-wave-generator,SVG Wave Generator,Design,Create layered wave divider SVGs for website sections.
+svg-grid-generator,SVG Grid Pattern Generator,Design,Generate a tiled SVG grid pattern useful for charts and backgrounds.
+svg-star-generator,SVG Star Generator,Design,Draw a star rating or decorative SVG star with custom points and colours.
+svg-arrow-generator,SVG Arrow Generator,Design,Generate a clean line arrow SVG pointing in any direction.
+css-triangle-generator,CSS Triangle Generator,Design,Generate pure-CSS triangles with border shorthand.
+svg-minifier,SVG Minifier,Design,Strip comments and redundant whitespace from SVG markup.
+svg-to-data-uri,SVG to Data URI,Design,Turn SVG markup into a CSS background data URI (URL-encoded or base64).
+favicon-link-generator,Favicon Link Tag Generator,Design,Generate HTML link tags for favicons and touch icons at any base path.
+css-clip-path-generator,CSS Clip-Path Generator,Design,Generate polygon or shape clip-path CSS presets with a live preview.
+css-toggle-generator,CSS Toggle Switch Generator,Design,Generate an accessible-looking CSS toggle switch with custom size and colour.
+invoice-generator,Invoice Generator,Business,"Build a clean printable invoice with line items, tax and totals."
+receipt-generator,Receipt Generator,Business,Create a simple itemised receipt ready to print or save as HTML.
+purchase-order-generator,Purchase Order Generator,Business,"Generate a purchase order with supplier details, items and terms."
+quote-generator,Quote Generator,Business,Create a client-ready price quote with validity and scope notes.
+email-signature-generator,Email Signature Generator,Business,Create a clean HTML email signature with contact details.
+vcard-generator,vCard Generator,Business,Generate a vCard 3.0 contact card for import into phones and address books.
+meeting-agenda-generator,Meeting Agenda Generator,Business,Turn a list of topics and times into a structured meeting agenda.
+business-card-generator,Business Card Generator,Business,Preview a compact digital business card and copy its HTML/CSS.
+business-letter-generator,Business Letter Generator,Business,Fill a standard formal business letter template and copy the plain text.
+profit-margin-calculator,Profit Margin Calculator,Business,"Find gross profit, margin percentage and markup from cost and selling price."
+markup-calculator,Markup Calculator,Business,Calculate selling price and margin from cost plus a markup percentage.
+break-even-calculator,Break-Even Calculator,Business,Find the units and revenue needed to cover fixed costs and variable costs.
+roi-calculator,ROI Calculator,Business,Calculate return on investment and annualised ROI over a holding period.
+cagr-calculator,CAGR Calculator,Business,Compute compound annual growth rate between a starting and ending value.
+compound-interest-calculator,Compound Interest Calculator,Business,Project investment growth with compounding frequency and regular contributions.
+simple-interest-calculator,Simple Interest Calculator,Business,Calculate simple interest and total repayment on a principal.
+savings-goal-calculator,Savings Goal Calculator,Business,Work out the monthly saving needed to hit a future goal with returns.
+inflation-calculator,Inflation Calculator,Business,See how inflation changes the future cost and purchasing power of money.
+salary-to-hourly,Salary to Hourly Converter,Business,"Convert an annual salary into hourly, weekly and monthly pay."
+hourly-to-salary,Hourly to Salary Converter,Business,"Convert an hourly rate into weekly, monthly and annual income."
+freelance-rate-calculator,Freelance Rate Calculator,Business,"Set an hourly freelance rate from target income, billable hours and business costs."
+meeting-cost-calculator,Meeting Cost Calculator,Business,Estimate what a meeting costs in staff time.
+unit-price-comparator,Unit Price Comparator,Business,Compare two products by price per unit to see which is better value.
+commission-calculator,Commission Calculator,Business,Calculate sales commission and total payout from a sale amount and rate.
+sales-goal-calculator,Sales Goal Calculator,Business,"Find the deals, opportunities and pipeline you need to hit a revenue target."
+cac-calculator,Customer Acquisition Cost Calculator,Business,Work out how much it costs to acquire each new customer.
+ltv-calculator,Customer Lifetime Value Calculator,Business,"Estimate LTV from monthly revenue, margin, churn and compare it with CAC."
+churn-rate-calculator,Churn Rate Calculator,Business,Calculate customer churn and retention over a period.
+conversion-rate-calculator,Conversion Rate Calculator,Business,Measure conversion rate and optional cost per conversion.
+salary-raise-calculator,Salary Raise Calculator,Business,See the new salary and extra take-home after a percentage raise.
+rent-affordability-calculator,Rent Affordability Calculator,Business,Estimate a sensible maximum rent from gross income and a rent-to-income rule.
+billable-hours-calculator,Billable Hours Calculator,Business,Estimate billable hours and revenue from your working pattern.
+employee-cost-calculator,Employee Cost Calculator,Business,"Estimate the true annual cost of an employee including benefits, tax and overhead."
+runway-calculator,Startup Runway Calculator,Business,Calculate how many months of cash remain given burn and revenue.
+down-payment-calculator,Down Payment & Mortgage Calculator,Business,"Calculate a home down payment, loan amount, monthly payment and total interest."
+amount-in-words,Amount in Words Converter,Business,"Write a money amount out in words for cheques, invoices and contracts."
+roas-calculator,ROAS Calculator,Business,Measure return on ad spend and advertising profit.
+cpm-calculator,CPM Calculator,Business,Calculate cost per thousand impressions for ad campaigns.
+cpc-calculator,CPC Calculator,Business,Calculate average cost per click and clicks per budget unit.
+nps-calculator,NPS Calculator,Business,"Calculate Net Promoter Score from promoter, passive and detractor counts."
+coupon-code-generator,Coupon Code Generator,Business,Generate random discount or promo codes in bulk.
+order-number-generator,Order Number Generator,Business,"Create sequential order numbers with a prefix, year and zero padding."
+sku-generator,SKU Generator,Business,Generate tidy stock keeping unit codes from product names.
+invoice-number-generator,Invoice Number Generator,Business,Generate a sequential list of invoice numbers by prefix and year.
+whatsapp-link-generator,WhatsApp Link Generator,Business,Turn a phone number and message into a click-to-chat WhatsApp link.

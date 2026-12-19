@@ -1,203 +1,5 @@
 [
   {
-    "id": "merge-pdf",
-    "name": "Merge PDF",
-    "category": "Documents",
-    "description": "Combine several PDFs into one, in the order you choose."
-  },
-  {
-    "id": "split-pdf",
-    "name": "Split PDF",
-    "category": "Documents",
-    "description": "Pull selected pages or ranges out of a PDF."
-  },
-  {
-    "id": "compress-pdf",
-    "name": "Compress PDF",
-    "category": "Documents",
-    "description": "Shrink PDFs while keeping text sharp."
-  },
-  {
-    "id": "pdf-to-images",
-    "name": "PDF to Images",
-    "category": "Documents",
-    "description": "Turn PDF pages into PNG or JPEG files."
-  },
-  {
-    "id": "images-to-pdf",
-    "name": "Images to PDF",
-    "category": "Documents",
-    "description": "Bundle photos and scans into a single PDF."
-  },
-  {
-    "id": "rotate-pdf",
-    "name": "Rotate PDF",
-    "category": "Documents",
-    "description": "Turn or flip any page that scans came in sideways."
-  },
-  {
-    "id": "delete-pdf-pages",
-    "name": "Delete PDF Pages",
-    "category": "Documents",
-    "description": "Drop unwanted pages before you share."
-  },
-  {
-    "id": "pdf-watermark",
-    "name": "PDF Watermark",
-    "category": "Documents",
-    "description": "Stamp text or a logo across every page."
-  },
-  {
-    "id": "pdf-metadata",
-    "name": "PDF Metadata",
-    "category": "Documents",
-    "description": "See the title, author and software hidden in a PDF."
-  },
-  {
-    "id": "word-to-pdf",
-    "name": "Word to PDF",
-    "category": "Documents",
-    "description": "Convert DOCX files to PDF without a desktop app."
-  },
-  {
-    "id": "pdf-to-text",
-    "name": "PDF to Text",
-    "category": "Documents",
-    "description": "Extract plain text from any PDF."
-  },
-  {
-    "id": "pdf-page-numbers",
-    "name": "PDF Page Numbers",
-    "category": "Documents",
-    "description": "Add clean folios to the bottom of each page."
-  },
-  {
-    "id": "extract-pdf-images",
-    "name": "Extract PDF Images",
-    "category": "Documents",
-    "description": "Save embedded photos out of a PDF."
-  },
-  {
-    "id": "pdf-size-check",
-    "name": "PDF Size Check",
-    "category": "Documents",
-    "description": "Spot which images make a PDF heavy."
-  },
-  {
-    "id": "pdf-unlock",
-    "name": "PDF Unlock",
-    "category": "Documents",
-    "description": "Open password-protected PDFs you already have access to."
-  },
-  {
-    "id": "resize-image",
-    "name": "Resize Image",
-    "category": "Images",
-    "description": "Set width and height, with a lock for aspect ratio."
-  },
-  {
-    "id": "crop-image",
-    "name": "Crop Image",
-    "category": "Images",
-    "description": "Cut to a ratio or drag a free selection."
-  },
-  {
-    "id": "convert-image",
-    "name": "Convert Image",
-    "category": "Images",
-    "description": "Swap between PNG, JPEG, WebP and AVIF."
-  },
-  {
-    "id": "compress-image",
-    "name": "Compress Image",
-    "category": "Images",
-    "description": "Trim photo weight with a side-by-side preview."
-  },
-  {
-    "id": "batch-resize",
-    "name": "Batch Resize",
-    "category": "Images",
-    "description": "Resize a whole folder in one pass."
-  },
-  {
-    "id": "strip-exif",
-    "name": "Strip EXIF",
-    "category": "Images",
-    "description": "Remove camera, date and GPS data before posting."
-  },
-  {
-    "id": "watermark-image",
-    "name": "Watermark Image",
-    "category": "Images",
-    "description": "Cover photos in your name or logo."
-  },
-  {
-    "id": "rotate-image",
-    "name": "Rotate Image",
-    "category": "Images",
-    "description": "Straighten, flip and fix camera tilt."
-  },
-  {
-    "id": "image-base64",
-    "name": "Image to Base64",
-    "category": "Images",
-    "description": "Inline a picture in HTML or CSS."
-  },
-  {
-    "id": "palette-extractor",
-    "name": "Palette Extractor",
-    "category": "Images",
-    "description": "Grab the main colours from any photo."
-  },
-  {
-    "id": "image-dimensions",
-    "name": "Image Dimensions",
-    "category": "Images",
-    "description": "Check size, ratio and megapixels at a glance."
-  },
-  {
-    "id": "favicon-maker",
-    "name": "Favicon Maker",
-    "category": "Images",
-    "description": "Make every icon size a browser and phone asks for."
-  },
-  {
-    "id": "blur-redact",
-    "name": "Blur & Redact",
-    "category": "Images",
-    "description": "Hide faces, plates and account numbers."
-  },
-  {
-    "id": "compare-images",
-    "name": "Compare Images",
-    "category": "Images",
-    "description": "Layer two shots with a slider or a diff view."
-  },
-  {
-    "id": "collage-maker",
-    "name": "Collage Maker",
-    "category": "Images",
-    "description": "Arrange photos into a tidy grid."
-  },
-  {
-    "id": "screenshot-frame",
-    "name": "Screenshot Frame",
-    "category": "Images",
-    "description": "Drop screenshots on a gradient with soft shadows."
-  },
-  {
-    "id": "passport-photo",
-    "name": "Passport Photo",
-    "category": "Images",
-    "description": "Crop to official sizes with a print sheet."
-  },
-  {
-    "id": "meme-editor",
-    "name": "Meme Editor",
-    "category": "Images",
-    "description": "Caption images with the classic top-and-bottom text."
-  },
-  {
     "id": "word-counter",
     "name": "Word Counter",
     "category": "Text",
@@ -286,6 +88,222 @@
     "name": "Invisible Characters",
     "category": "Text",
     "description": "Expose zero-width characters that break searches."
+  },
+  {
+    "id": "age-calculator",
+    "name": "Age Calculator",
+    "category": "Everyday",
+    "description": "Exact years, months and days between dates."
+  },
+  {
+    "id": "date-difference",
+    "name": "Date Difference",
+    "category": "Everyday",
+    "description": "Count days, weeks and working days between two dates."
+  },
+  {
+    "id": "add-days",
+    "name": "Add Days",
+    "category": "Everyday",
+    "description": "Shift a date forward or back by any span."
+  },
+  {
+    "id": "unit-converter",
+    "name": "Unit Converter",
+    "category": "Everyday",
+    "description": "Length, mass, volume, speed and temperature."
+  },
+  {
+    "id": "time-zone",
+    "name": "Time Zone",
+    "category": "Everyday",
+    "description": "See one moment across cities at once."
+  },
+  {
+    "id": "percentage-calculator",
+    "name": "Percentage Calculator",
+    "category": "Everyday",
+    "description": "Percent of, change between, and reverse percent."
+  },
+  {
+    "id": "tip-splitter",
+    "name": "Tip Splitter",
+    "category": "Everyday",
+    "description": "Split a bill with tax and tip between people."
+  },
+  {
+    "id": "loan-calculator",
+    "name": "Loan Calculator",
+    "category": "Everyday",
+    "description": "Monthly payments and total interest."
+  },
+  {
+    "id": "bmi-calculator",
+    "name": "BMI Calculator",
+    "category": "Everyday",
+    "description": "Body mass index with the healthy range."
+  },
+  {
+    "id": "discount-calculator",
+    "name": "Discount Calculator",
+    "category": "Everyday",
+    "description": "Sale price and savings, including stacked discounts."
+  },
+  {
+    "id": "base-converter",
+    "name": "Base Converter",
+    "category": "Everyday",
+    "description": "Binary, octal, decimal and hex, side by side."
+  },
+  {
+    "id": "roman-numerals",
+    "name": "Roman Numerals",
+    "category": "Everyday",
+    "description": "Convert numbers to and from Roman numerals."
+  },
+  {
+    "id": "vat-calculator",
+    "name": "VAT Calculator",
+    "category": "Everyday",
+    "description": "Add or remove tax at any rate."
+  },
+  {
+    "id": "countdown",
+    "name": "Countdown",
+    "category": "Everyday",
+    "description": "Time left until a date you pick."
+  },
+  {
+    "id": "random-number",
+    "name": "Random Number",
+    "category": "Everyday",
+    "description": "Whole numbers in a range, with or without repeats."
+  },
+  {
+    "id": "working-days",
+    "name": "Working Days",
+    "category": "Everyday",
+    "description": "Business days between dates, skipping holidays."
+  },
+  {
+    "id": "password-generator",
+    "name": "Password Generator",
+    "category": "Safety",
+    "description": "Long random passwords with the rules you want."
+  },
+  {
+    "id": "passphrase-maker",
+    "name": "Passphrase Maker",
+    "category": "Safety",
+    "description": "Memorable word chains with a strength score."
+  },
+  {
+    "id": "password-check",
+    "name": "Password Check",
+    "category": "Safety",
+    "description": "Estimate crack time and spot weak patterns."
+  },
+  {
+    "id": "encrypt-text",
+    "name": "Encrypt Text",
+    "category": "Safety",
+    "description": "AES-encrypt a note with a passphrase."
+  },
+  {
+    "id": "encrypt-file",
+    "name": "Encrypt File",
+    "category": "Safety",
+    "description": "Lock any file before sending it."
+  },
+  {
+    "id": "pin-generator",
+    "name": "PIN Generator",
+    "category": "Safety",
+    "description": "Random PINs and codes with no repeats."
+  },
+  {
+    "id": "random-picker",
+    "name": "Random Picker",
+    "category": "Safety",
+    "description": "Draw names or numbers without bias."
+  },
+  {
+    "id": "hash-check",
+    "name": "Hash Check",
+    "category": "Safety",
+    "description": "Verify a download against a published checksum."
+  },
+  {
+    "id": "csv-to-json",
+    "name": "CSV to JSON",
+    "category": "Data",
+    "description": "Map columns to keys with type-aware output."
+  },
+  {
+    "id": "json-to-csv",
+    "name": "JSON to CSV",
+    "category": "Data",
+    "description": "Flatten nested data into a table."
+  },
+  {
+    "id": "yaml-json",
+    "name": "YAML to JSON",
+    "category": "Data",
+    "description": "Convert YAML and JSON both ways."
+  },
+  {
+    "id": "xml-to-json",
+    "name": "XML to JSON",
+    "category": "Data",
+    "description": "Translate markup trees into objects."
+  },
+  {
+    "id": "excel-to-csv",
+    "name": "Excel to CSV",
+    "category": "Data",
+    "description": "Export sheets without opening the app."
+  },
+  {
+    "id": "csv-viewer",
+    "name": "CSV Viewer",
+    "category": "Data",
+    "description": "Page through large CSVs in the browser."
+  },
+  {
+    "id": "csv-splitter",
+    "name": "CSV Splitter",
+    "category": "Data",
+    "description": "Break a big file into chunks by rows."
+  },
+  {
+    "id": "csv-dedupe",
+    "name": "CSV Dedupe",
+    "category": "Data",
+    "description": "Find and drop repeated records."
+  },
+  {
+    "id": "json-validator",
+    "name": "JSON Validator",
+    "category": "Data",
+    "description": "Point at the exact line where JSON breaks."
+  },
+  {
+    "id": "markdown-table",
+    "name": "Markdown Table",
+    "category": "Data",
+    "description": "Turn pasted rows into a Markdown table."
+  },
+  {
+    "id": "json-diff",
+    "name": "JSON Diff",
+    "category": "Data",
+    "description": "Compare two JSON files structurally."
+  },
+  {
+    "id": "csv-column-picker",
+    "name": "CSV Column Picker",
+    "category": "Data",
+    "description": "Keep or drop columns before you export."
   },
   {
     "id": "json-formatter",
@@ -396,6 +414,204 @@
     "description": "Compare two files line by line."
   },
   {
+    "id": "resize-image",
+    "name": "Resize Image",
+    "category": "Images",
+    "description": "Set width and height, with a lock for aspect ratio."
+  },
+  {
+    "id": "crop-image",
+    "name": "Crop Image",
+    "category": "Images",
+    "description": "Cut to a ratio or drag a free selection."
+  },
+  {
+    "id": "convert-image",
+    "name": "Convert Image",
+    "category": "Images",
+    "description": "Swap between PNG, JPEG, WebP and AVIF."
+  },
+  {
+    "id": "compress-image",
+    "name": "Compress Image",
+    "category": "Images",
+    "description": "Trim photo weight with a side-by-side preview."
+  },
+  {
+    "id": "batch-resize",
+    "name": "Batch Resize",
+    "category": "Images",
+    "description": "Resize a whole folder in one pass."
+  },
+  {
+    "id": "strip-exif",
+    "name": "Strip EXIF",
+    "category": "Images",
+    "description": "Remove camera, date and GPS data before posting."
+  },
+  {
+    "id": "watermark-image",
+    "name": "Watermark Image",
+    "category": "Images",
+    "description": "Cover photos in your name or logo."
+  },
+  {
+    "id": "rotate-image",
+    "name": "Rotate Image",
+    "category": "Images",
+    "description": "Straighten, flip and fix camera tilt."
+  },
+  {
+    "id": "image-base64",
+    "name": "Image to Base64",
+    "category": "Images",
+    "description": "Inline a picture in HTML or CSS."
+  },
+  {
+    "id": "palette-extractor",
+    "name": "Palette Extractor",
+    "category": "Images",
+    "description": "Grab the main colours from any photo."
+  },
+  {
+    "id": "image-dimensions",
+    "name": "Image Dimensions",
+    "category": "Images",
+    "description": "Check size, ratio and megapixels at a glance."
+  },
+  {
+    "id": "favicon-maker",
+    "name": "Favicon Maker",
+    "category": "Images",
+    "description": "Make every icon size a browser and phone asks for."
+  },
+  {
+    "id": "blur-redact",
+    "name": "Blur & Redact",
+    "category": "Images",
+    "description": "Hide faces, plates and account numbers."
+  },
+  {
+    "id": "compare-images",
+    "name": "Compare Images",
+    "category": "Images",
+    "description": "Layer two shots with a slider or a diff view."
+  },
+  {
+    "id": "collage-maker",
+    "name": "Collage Maker",
+    "category": "Images",
+    "description": "Arrange photos into a tidy grid."
+  },
+  {
+    "id": "screenshot-frame",
+    "name": "Screenshot Frame",
+    "category": "Images",
+    "description": "Drop screenshots on a gradient with soft shadows."
+  },
+  {
+    "id": "passport-photo",
+    "name": "Passport Photo",
+    "category": "Images",
+    "description": "Crop to official sizes with a print sheet."
+  },
+  {
+    "id": "meme-editor",
+    "name": "Meme Editor",
+    "category": "Images",
+    "description": "Caption images with the classic top-and-bottom text."
+  },
+  {
+    "id": "merge-pdf",
+    "name": "Merge PDF",
+    "category": "Documents",
+    "description": "Combine several PDFs into one, in the order you choose."
+  },
+  {
+    "id": "split-pdf",
+    "name": "Split PDF",
+    "category": "Documents",
+    "description": "Pull selected pages or ranges out of a PDF."
+  },
+  {
+    "id": "compress-pdf",
+    "name": "Compress PDF",
+    "category": "Documents",
+    "description": "Shrink PDFs while keeping text sharp."
+  },
+  {
+    "id": "pdf-to-images",
+    "name": "PDF to Images",
+    "category": "Documents",
+    "description": "Turn PDF pages into PNG or JPEG files."
+  },
+  {
+    "id": "images-to-pdf",
+    "name": "Images to PDF",
+    "category": "Documents",
+    "description": "Bundle photos and scans into a single PDF."
+  },
+  {
+    "id": "rotate-pdf",
+    "name": "Rotate PDF",
+    "category": "Documents",
+    "description": "Turn or flip any page that scans came in sideways."
+  },
+  {
+    "id": "delete-pdf-pages",
+    "name": "Delete PDF Pages",
+    "category": "Documents",
+    "description": "Drop unwanted pages before you share."
+  },
+  {
+    "id": "pdf-watermark",
+    "name": "PDF Watermark",
+    "category": "Documents",
+    "description": "Stamp text or a logo across every page."
+  },
+  {
+    "id": "pdf-metadata",
+    "name": "PDF Metadata",
+    "category": "Documents",
+    "description": "See the title, author and software hidden in a PDF."
+  },
+  {
+    "id": "word-to-pdf",
+    "name": "Word to PDF",
+    "category": "Documents",
+    "description": "Convert DOCX files to PDF without a desktop app."
+  },
+  {
+    "id": "pdf-to-text",
+    "name": "PDF to Text",
+    "category": "Documents",
+    "description": "Extract plain text from any PDF."
+  },
+  {
+    "id": "pdf-page-numbers",
+    "name": "PDF Page Numbers",
+    "category": "Documents",
+    "description": "Add clean folios to the bottom of each page."
+  },
+  {
+    "id": "extract-pdf-images",
+    "name": "Extract PDF Images",
+    "category": "Documents",
+    "description": "Save embedded photos out of a PDF."
+  },
+  {
+    "id": "pdf-size-check",
+    "name": "PDF Size Check",
+    "category": "Documents",
+    "description": "Spot which images make a PDF heavy."
+  },
+  {
+    "id": "pdf-unlock",
+    "name": "PDF Unlock",
+    "category": "Documents",
+    "description": "Open password-protected PDFs you already have access to."
+  },
+  {
     "id": "video-to-gif",
     "name": "Video to GIF",
     "category": "Media",
@@ -456,219 +672,2427 @@
     "description": "Nudge subtitle timings forward or back."
   },
   {
-    "id": "csv-to-json",
-    "name": "CSV to JSON",
-    "category": "Data",
-    "description": "Map columns to keys with type-aware output."
+    "id": "uppercase-text",
+    "name": "Upper Case",
+    "category": "Text",
+    "description": "Convert every letter to UPPERCASE."
   },
   {
-    "id": "json-to-csv",
-    "name": "JSON to CSV",
-    "category": "Data",
-    "description": "Flatten nested data into a table."
+    "id": "lowercase-text",
+    "name": "Lower Case",
+    "category": "Text",
+    "description": "Convert every letter to lowercase."
   },
   {
-    "id": "yaml-json",
-    "name": "YAML to JSON",
-    "category": "Data",
-    "description": "Convert YAML and JSON both ways."
+    "id": "title-case-text",
+    "name": "Title Case",
+    "category": "Text",
+    "description": "Capitalise the first letter of every word."
   },
   {
-    "id": "xml-to-json",
-    "name": "XML to JSON",
-    "category": "Data",
-    "description": "Translate markup trees into objects."
+    "id": "sentence-case-text",
+    "name": "Sentence Case",
+    "category": "Text",
+    "description": "Capitalise the start of each sentence and lowercase the rest."
   },
   {
-    "id": "excel-to-csv",
-    "name": "Excel to CSV",
-    "category": "Data",
-    "description": "Export sheets without opening the app."
+    "id": "toggle-case-text",
+    "name": "Toggle Case",
+    "category": "Text",
+    "description": "Swap uppercase and lowercase for every letter."
   },
   {
-    "id": "csv-viewer",
-    "name": "CSV Viewer",
-    "category": "Data",
-    "description": "Page through large CSVs in the browser."
+    "id": "alternating-case-text",
+    "name": "Alternating Case",
+    "category": "Text",
+    "description": "Alternate upper and lower case letters (aLtErNaTiNg)."
   },
   {
-    "id": "csv-splitter",
-    "name": "CSV Splitter",
-    "category": "Data",
-    "description": "Break a big file into chunks by rows."
+    "id": "camel-case-text",
+    "name": "camelCase Converter",
+    "category": "Text",
+    "description": "Join words into camelCase."
   },
   {
-    "id": "csv-dedupe",
-    "name": "CSV Dedupe",
-    "category": "Data",
-    "description": "Find and drop repeated records."
+    "id": "pascal-case-text",
+    "name": "PascalCase Converter",
+    "category": "Text",
+    "description": "Join words into PascalCase."
   },
   {
-    "id": "json-validator",
-    "name": "JSON Validator",
-    "category": "Data",
-    "description": "Point at the exact line where JSON breaks."
+    "id": "snake-case-text",
+    "name": "snake_case Converter",
+    "category": "Text",
+    "description": "Join words with underscores in lowercase."
   },
   {
-    "id": "markdown-table",
-    "name": "Markdown Table",
-    "category": "Data",
-    "description": "Turn pasted rows into a Markdown table."
+    "id": "kebab-case-text",
+    "name": "kebab-case Converter",
+    "category": "Text",
+    "description": "Join words with hyphens in lowercase."
   },
   {
-    "id": "json-diff",
-    "name": "JSON Diff",
-    "category": "Data",
-    "description": "Compare two JSON files structurally."
+    "id": "constant-case-text",
+    "name": "CONSTANT_CASE Converter",
+    "category": "Text",
+    "description": "Join words with underscores in UPPERCASE."
   },
   {
-    "id": "csv-column-picker",
-    "name": "CSV Column Picker",
-    "category": "Data",
-    "description": "Keep or drop columns before you export."
+    "id": "start-case-text",
+    "name": "Start Case",
+    "category": "Text",
+    "description": "Capitalise every word and keep the spaces."
   },
   {
-    "id": "password-generator",
-    "name": "Password Generator",
+    "id": "remove-extra-spaces",
+    "name": "Remove Extra Spaces",
+    "category": "Text",
+    "description": "Collapse repeated spaces and tabs while keeping line breaks."
+  },
+  {
+    "id": "remove-all-spaces",
+    "name": "Remove All Spaces",
+    "category": "Text",
+    "description": "Delete every space, tab and line break."
+  },
+  {
+    "id": "tabs-to-spaces",
+    "name": "Tabs to Spaces",
+    "category": "Text",
+    "description": "Replace tabs with a chosen number of spaces."
+  },
+  {
+    "id": "spaces-to-tabs",
+    "name": "Spaces to Tabs",
+    "category": "Text",
+    "description": "Replace groups of spaces with a tab character."
+  },
+  {
+    "id": "trim-lines",
+    "name": "Trim Lines",
+    "category": "Text",
+    "description": "Remove leading and trailing spaces from every line."
+  },
+  {
+    "id": "remove-blank-lines",
+    "name": "Remove Blank Lines",
+    "category": "Text",
+    "description": "Delete empty or whitespace-only lines."
+  },
+  {
+    "id": "remove-punctuation",
+    "name": "Remove Punctuation",
+    "category": "Text",
+    "description": "Strip punctuation marks but keep letters, numbers and spaces."
+  },
+  {
+    "id": "remove-numbers",
+    "name": "Remove Numbers",
+    "category": "Text",
+    "description": "Delete every digit from the text."
+  },
+  {
+    "id": "keep-only-numbers",
+    "name": "Keep Only Numbers",
+    "category": "Text",
+    "description": "Extract every number from the text, one per line."
+  },
+  {
+    "id": "remove-accents",
+    "name": "Remove Accents",
+    "category": "Text",
+    "description": "Convert accented characters to plain ASCII letters."
+  },
+  {
+    "id": "remove-html-tags",
+    "name": "Remove HTML Tags",
+    "category": "Text",
+    "description": "Strip HTML tags and leave readable text."
+  },
+  {
+    "id": "strip-markdown",
+    "name": "Strip Markdown",
+    "category": "Text",
+    "description": "Remove Markdown symbols and keep the plain text."
+  },
+  {
+    "id": "remove-line-numbers",
+    "name": "Remove Line Numbers",
+    "category": "Text",
+    "description": "Strip leading line numbers such as \"1. \", \"2) \" or \"[3]\"."
+  },
+  {
+    "id": "wrap-text",
+    "name": "Wrap Text",
+    "category": "Text",
+    "description": "Wrap long lines at a chosen column width."
+  },
+  {
+    "id": "unwrap-text",
+    "name": "Unwrap Text",
+    "category": "Text",
+    "description": "Join wrapped lines into paragraphs while keeping blank lines."
+  },
+  {
+    "id": "reverse-words",
+    "name": "Reverse Word Order",
+    "category": "Text",
+    "description": "Reverse the order of words on each line."
+  },
+  {
+    "id": "reverse-each-word",
+    "name": "Reverse Each Word",
+    "category": "Text",
+    "description": "Spell every word backwards."
+  },
+  {
+    "id": "reverse-lines",
+    "name": "Reverse Line Order",
+    "category": "Text",
+    "description": "Flip the order of lines from bottom to top."
+  },
+  {
+    "id": "shuffle-lines",
+    "name": "Shuffle Lines",
+    "category": "Text",
+    "description": "Randomly reorder lines."
+  },
+  {
+    "id": "shuffle-words",
+    "name": "Shuffle Words",
+    "category": "Text",
+    "description": "Randomly reorder the words in the text."
+  },
+  {
+    "id": "sort-words",
+    "name": "Sort Words Alphabetically",
+    "category": "Text",
+    "description": "Sort words A to Z."
+  },
+  {
+    "id": "sort-words-by-length",
+    "name": "Sort Words by Length",
+    "category": "Text",
+    "description": "Order words from shortest to longest."
+  },
+  {
+    "id": "sort-paragraphs",
+    "name": "Sort Paragraphs",
+    "category": "Text",
+    "description": "Sort paragraphs alphabetically (separated by blank lines)."
+  },
+  {
+    "id": "repeat-text",
+    "name": "Repeat Text",
+    "category": "Text",
+    "description": "Repeat the text a chosen number of times."
+  },
+  {
+    "id": "number-lines",
+    "name": "Number Lines",
+    "category": "Text",
+    "description": "Add sequential numbers to the start of every line."
+  },
+  {
+    "id": "text-cleaner",
+    "name": "Text Cleaner",
+    "category": "Text",
+    "description": "Tidy messy copy: straight quotes, no zero-width characters, clean whitespace."
+  },
+  {
+    "id": "whitespace-visualizer",
+    "name": "Whitespace Visualizer",
+    "category": "Text",
+    "description": "Make spaces, tabs and line breaks visible."
+  },
+  {
+    "id": "character-counter",
+    "name": "Character Counter",
+    "category": "Text",
+    "description": "Count characters, letters, digits, words and lines."
+  },
+  {
+    "id": "reading-time",
+    "name": "Reading Time Calculator",
+    "category": "Text",
+    "description": "Estimate reading time at 200 words per minute."
+  },
+  {
+    "id": "speaking-time",
+    "name": "Speaking Time Calculator",
+    "category": "Text",
+    "description": "Estimate how long the text takes to read aloud."
+  },
+  {
+    "id": "syllable-counter",
+    "name": "Syllable Counter",
+    "category": "Text",
+    "description": "Estimate the number of syllables in your text."
+  },
+  {
+    "id": "readability-score",
+    "name": "Readability Score",
+    "category": "Text",
+    "description": "Calculate Flesch Reading Ease and grade level."
+  },
+  {
+    "id": "palindrome-checker",
+    "name": "Palindrome Checker",
+    "category": "Text",
+    "description": "Check whether text reads the same forwards and backwards."
+  },
+  {
+    "id": "anagram-checker",
+    "name": "Anagram Checker",
+    "category": "Text",
+    "description": "Check whether two phrases use exactly the same letters."
+  },
+  {
+    "id": "vowel-counter",
+    "name": "Vowel Counter",
+    "category": "Text",
+    "description": "Count vowels and show each vowel’s frequency."
+  },
+  {
+    "id": "consonant-counter",
+    "name": "Consonant Counter",
+    "category": "Text",
+    "description": "Count consonant letters in the text."
+  },
+  {
+    "id": "sentence-counter",
+    "name": "Sentence Counter",
+    "category": "Text",
+    "description": "Count sentences and average words per sentence."
+  },
+  {
+    "id": "paragraph-counter",
+    "name": "Paragraph Counter",
+    "category": "Text",
+    "description": "Count paragraphs and the words in each."
+  },
+  {
+    "id": "longest-word",
+    "name": "Longest Word Finder",
+    "category": "Text",
+    "description": "Find the longest word and how many characters it has."
+  },
+  {
+    "id": "most-common-word",
+    "name": "Most Common Word",
+    "category": "Text",
+    "description": "Show the words that appear most often."
+  },
+  {
+    "id": "word-frequency",
+    "name": "Word Frequency Counter",
+    "category": "Text",
+    "description": "Count every word and list them by frequency."
+  },
+  {
+    "id": "character-frequency",
+    "name": "Character Frequency",
+    "category": "Text",
+    "description": "Count how often each character appears."
+  },
+  {
+    "id": "text-entropy",
+    "name": "Text Entropy Calculator",
+    "category": "Text",
+    "description": "Measure character-level Shannon entropy in bits."
+  },
+  {
+    "id": "extract-emails",
+    "name": "Extract Email Addresses",
+    "category": "Text",
+    "description": "Pull every email address out of the text."
+  },
+  {
+    "id": "extract-urls",
+    "name": "Extract URLs",
+    "category": "Text",
+    "description": "Pull all web links from the text."
+  },
+  {
+    "id": "extract-numbers",
+    "name": "Extract Numbers",
+    "category": "Text",
+    "description": "Pull every number out of the text, one per line."
+  },
+  {
+    "id": "extract-hashtags",
+    "name": "Extract Hashtags",
+    "category": "Text",
+    "description": "Find every #hashtag in the text."
+  },
+  {
+    "id": "extract-mentions",
+    "name": "Extract Mentions",
+    "category": "Text",
+    "description": "Find every @mention in the text."
+  },
+  {
+    "id": "extract-phone-numbers",
+    "name": "Extract Phone Numbers",
+    "category": "Text",
+    "description": "Find phone numbers in common formats."
+  },
+  {
+    "id": "extract-unique-words",
+    "name": "Extract Unique Words",
+    "category": "Text",
+    "description": "List each distinct word once, in order of first appearance."
+  },
+  {
+    "id": "extract-first-letters",
+    "name": "Acronym Generator",
+    "category": "Text",
+    "description": "Take the first letter of each word to build an acronym."
+  },
+  {
+    "id": "keyword-extractor",
+    "name": "Keyword Extractor",
+    "category": "Text",
+    "description": "Pick out the most useful keywords, skipping filler words."
+  },
+  {
+    "id": "split-text",
+    "name": "Split Text",
+    "category": "Text",
+    "description": "Split text on a delimiter and list the parts."
+  },
+  {
+    "id": "join-lines",
+    "name": "Join Lines",
+    "category": "Text",
+    "description": "Join multiple lines into one with a separator."
+  },
+  {
+    "id": "add-affixes",
+    "name": "Add Prefix and Suffix",
+    "category": "Text",
+    "description": "Add text to the start or end of every line."
+  },
+  {
+    "id": "duplicate-line-finder",
+    "name": "Duplicate Line Finder",
+    "category": "Text",
+    "description": "List lines that appear more than once."
+  },
+  {
+    "id": "line-length-report",
+    "name": "Line Length Report",
+    "category": "Text",
+    "description": "Show the length of each line and highlight the longest."
+  },
+  {
+    "id": "rot13",
+    "name": "ROT13 Cipher",
+    "category": "Text",
+    "description": "Encode or decode text with the ROT13 substitution."
+  },
+  {
+    "id": "caesar-cipher",
+    "name": "Caesar Cipher",
+    "category": "Text",
+    "description": "Shift letters by a chosen amount to encrypt or decrypt."
+  },
+  {
+    "id": "atbash-cipher",
+    "name": "Atbash Cipher",
+    "category": "Text",
+    "description": "Mirror the alphabet (A↔Z, B↔Y) to encode text."
+  },
+  {
+    "id": "vigenere-cipher",
+    "name": "Vigenère Cipher",
+    "category": "Text",
+    "description": "Encrypt or decrypt with a keyword-based Caesar cipher."
+  },
+  {
+    "id": "rail-fence-cipher",
+    "name": "Rail Fence Cipher",
+    "category": "Text",
+    "description": "Encode or decode text by writing it in a zig-zag of rails."
+  },
+  {
+    "id": "xor-cipher",
+    "name": "XOR Cipher",
+    "category": "Text",
+    "description": "Encode text with a repeating-key XOR (outputs hex) or decode hex back to text."
+  },
+  {
+    "id": "morse-code",
+    "name": "Morse Code Translator",
+    "category": "Text",
+    "description": "Convert text to Morse code or Morse code back to text."
+  },
+  {
+    "id": "binary-text",
+    "name": "Binary Text Converter",
+    "category": "Text",
+    "description": "Convert text to binary bytes or binary back to text."
+  },
+  {
+    "id": "hex-text",
+    "name": "Text to Hex Converter",
+    "category": "Text",
+    "description": "Convert text to hexadecimal bytes or hex back to text."
+  },
+  {
+    "id": "octal-text",
+    "name": "Text to Octal Converter",
+    "category": "Text",
+    "description": "Convert text to octal bytes or octal back to text."
+  },
+  {
+    "id": "a1z26-cipher",
+    "name": "A1Z26 Cipher",
+    "category": "Text",
+    "description": "Replace letters with their alphabet positions (A=1, Z=26) or decode back."
+  },
+  {
+    "id": "nato-alphabet",
+    "name": "NATO Phonetic Alphabet",
+    "category": "Text",
+    "description": "Spell any text using the NATO phonetic alphabet."
+  },
+  {
+    "id": "leetspeak",
+    "name": "Leetspeak Translator",
+    "category": "Text",
+    "description": "Turn text into 1337 speak."
+  },
+  {
+    "id": "pig-latin",
+    "name": "Pig Latin Translator",
+    "category": "Text",
+    "description": "Translate English words into Pig Latin."
+  },
+  {
+    "id": "upside-down-text",
+    "name": "Upside Down Text",
+    "category": "Text",
+    "description": "Flip text upside down using unicode characters."
+  },
+  {
+    "id": "small-caps-text",
+    "name": "Small Caps Text",
+    "category": "Text",
+    "description": "Render lowercase letters as small capitals."
+  },
+  {
+    "id": "bold-text",
+    "name": "Bold Text Generator",
+    "category": "Text",
+    "description": "Turn text into bold unicode letters."
+  },
+  {
+    "id": "italic-text",
+    "name": "Italic Text Generator",
+    "category": "Text",
+    "description": "Turn text into italic unicode letters."
+  },
+  {
+    "id": "circled-text",
+    "name": "Circled Text Generator",
+    "category": "Text",
+    "description": "Turn letters and digits into circled unicode characters."
+  },
+  {
+    "id": "fullwidth-text",
+    "name": "Fullwidth Text Generator",
+    "category": "Text",
+    "description": "Convert ASCII characters to wide fullwidth forms."
+  },
+  {
+    "id": "zalgo-text",
+    "name": "Zalgo Text Generator",
+    "category": "Text",
+    "description": "Add glitchy combining marks to text."
+  },
+  {
+    "id": "braille-text",
+    "name": "Braille Translator",
+    "category": "Text",
+    "description": "Convert letters and digits to Unicode braille patterns."
+  },
+  {
+    "id": "emoji-text",
+    "name": "Text to Emoji Translator",
+    "category": "Text",
+    "description": "Replace common words with matching emoji."
+  },
+  {
+    "id": "remove-emoji",
+    "name": "Remove Emoji",
+    "category": "Text",
+    "description": "Strip emoji and pictographs from text."
+  },
+  {
+    "id": "emoji-counter",
+    "name": "Emoji Counter",
+    "category": "Text",
+    "description": "Count the emoji in your text."
+  },
+  {
+    "id": "word-scrambler",
+    "name": "Word Scrambler",
+    "category": "Text",
+    "description": "Scramble the inner letters of each word."
+  },
+  {
+    "id": "speak-text",
+    "name": "Speak Text Aloud",
+    "category": "Text",
+    "description": "Read the text aloud using your browser’s speech synthesis."
+  },
+  {
+    "id": "length-converter",
+    "name": "Length Converter",
+    "category": "Everyday",
+    "description": "Convert between metres, feet, miles and other length units."
+  },
+  {
+    "id": "weight-converter",
+    "name": "Weight Converter",
+    "category": "Everyday",
+    "description": "Convert between kilograms, pounds, ounces and other mass units."
+  },
+  {
+    "id": "area-converter",
+    "name": "Area Converter",
+    "category": "Everyday",
+    "description": "Convert between square metres, square feet, acres and hectares."
+  },
+  {
+    "id": "volume-converter",
+    "name": "Volume Converter",
+    "category": "Everyday",
+    "description": "Convert between litres, gallons, cups and other volume units."
+  },
+  {
+    "id": "speed-converter",
+    "name": "Speed Converter",
+    "category": "Everyday",
+    "description": "Convert between km/h, mph, m/s, knots and more."
+  },
+  {
+    "id": "time-converter",
+    "name": "Time Unit Converter",
+    "category": "Everyday",
+    "description": "Convert between seconds, minutes, hours, days, weeks and years."
+  },
+  {
+    "id": "data-converter",
+    "name": "Data Size Converter",
+    "category": "Everyday",
+    "description": "Convert between bytes, KB, MB, GB and binary KiB/MiB/GiB."
+  },
+  {
+    "id": "pressure-converter",
+    "name": "Pressure Converter",
+    "category": "Everyday",
+    "description": "Convert between pascals, bars, PSI, atmospheres and more."
+  },
+  {
+    "id": "energy-converter",
+    "name": "Energy Converter",
+    "category": "Everyday",
+    "description": "Convert between joules, calories, kWh, BTU and more."
+  },
+  {
+    "id": "power-converter",
+    "name": "Power Converter",
+    "category": "Everyday",
+    "description": "Convert between watts, kilowatts, horsepower and more."
+  },
+  {
+    "id": "angle-converter",
+    "name": "Angle Converter",
+    "category": "Everyday",
+    "description": "Convert between degrees, radians, gradians and turns."
+  },
+  {
+    "id": "frequency-converter",
+    "name": "Frequency Converter",
+    "category": "Everyday",
+    "description": "Convert between hertz, kHz, MHz, GHz and RPM."
+  },
+  {
+    "id": "cooking-converter",
+    "name": "Cooking Measurement Converter",
+    "category": "Everyday",
+    "description": "Convert cups, tablespoons, teaspoons, millilitres and fluid ounces."
+  },
+  {
+    "id": "temperature-converter",
+    "name": "Temperature Converter",
+    "category": "Everyday",
+    "description": "Convert between Celsius, Fahrenheit and Kelvin."
+  },
+  {
+    "id": "fuel-economy-converter",
+    "name": "Fuel Economy Converter",
+    "category": "Everyday",
+    "description": "Convert between L/100 km, km/L, US mpg and UK mpg."
+  },
+  {
+    "id": "paper-size-reference",
+    "name": "Paper Size Reference",
+    "category": "Everyday",
+    "description": "Look up A-series, Letter and Legal paper dimensions in mm, inches and pixels."
+  },
+  {
+    "id": "decimal-to-binary",
+    "name": "Decimal to Binary",
+    "category": "Everyday",
+    "description": "Convert a decimal number to binary (base 2)."
+  },
+  {
+    "id": "binary-to-decimal",
+    "name": "Binary to Decimal",
+    "category": "Everyday",
+    "description": "Convert a binary number to decimal (base 10)."
+  },
+  {
+    "id": "decimal-to-hex",
+    "name": "Decimal to Hexadecimal",
+    "category": "Everyday",
+    "description": "Convert a decimal number to hexadecimal (base 16)."
+  },
+  {
+    "id": "hex-to-decimal",
+    "name": "Hexadecimal to Decimal",
+    "category": "Everyday",
+    "description": "Convert a hexadecimal number to decimal (base 10)."
+  },
+  {
+    "id": "decimal-to-octal",
+    "name": "Decimal to Octal",
+    "category": "Everyday",
+    "description": "Convert a decimal number to octal (base 8)."
+  },
+  {
+    "id": "octal-to-decimal",
+    "name": "Octal to Decimal",
+    "category": "Everyday",
+    "description": "Convert an octal number to decimal (base 10)."
+  },
+  {
+    "id": "binary-to-hex",
+    "name": "Binary to Hexadecimal",
+    "category": "Everyday",
+    "description": "Convert a binary number to hexadecimal."
+  },
+  {
+    "id": "hex-to-binary",
+    "name": "Hexadecimal to Binary",
+    "category": "Everyday",
+    "description": "Convert a hexadecimal number to binary."
+  },
+  {
+    "id": "days-until",
+    "name": "Days Until Date",
+    "category": "Everyday",
+    "description": "Count the days from today until a chosen date."
+  },
+  {
+    "id": "add-business-days",
+    "name": "Add Business Days",
+    "category": "Everyday",
+    "description": "Add working days (Monday–Friday) to a date."
+  },
+  {
+    "id": "week-number",
+    "name": "Week Number Calculator",
+    "category": "Everyday",
+    "description": "Find the ISO week number and ISO year for any date."
+  },
+  {
+    "id": "day-of-week",
+    "name": "Day of Week Calculator",
+    "category": "Everyday",
+    "description": "Show the weekday and calendar details for a date."
+  },
+  {
+    "id": "leap-year-checker",
+    "name": "Leap Year Checker",
+    "category": "Everyday",
+    "description": "Check whether a year is a leap year and find the next one."
+  },
+  {
+    "id": "date-formatter",
+    "name": "Date Formatter",
+    "category": "Everyday",
+    "description": "Format a date in ISO, long, short, US and European styles."
+  },
+  {
+    "id": "add-months-to-date",
+    "name": "Add Months to Date",
+    "category": "Everyday",
+    "description": "Add or subtract months from a date, clamping end-of-month days."
+  },
+  {
+    "id": "calendar-generator",
+    "name": "Monthly Calendar Generator",
+    "category": "Everyday",
+    "description": "Print a month as a clean Monday-first calendar grid."
+  },
+  {
+    "id": "time-duration-calculator",
+    "name": "Time Duration Calculator",
+    "category": "Everyday",
+    "description": "Calculate hours and minutes between two clock times, minus breaks."
+  },
+  {
+    "id": "zodiac-sign",
+    "name": "Zodiac Sign Calculator",
+    "category": "Everyday",
+    "description": "Find the Western zodiac sign for a birth date."
+  },
+  {
+    "id": "anniversary-calculator",
+    "name": "Anniversary Calculator",
+    "category": "Everyday",
+    "description": "Count years together and days until the next anniversary."
+  },
+  {
+    "id": "sleep-calculator",
+    "name": "Sleep Calculator",
+    "category": "Everyday",
+    "description": "Find good bedtimes for a chosen wake-up time based on 90-minute sleep cycles."
+  },
+  {
+    "id": "expression-calculator",
+    "name": "Expression Calculator",
+    "category": "Everyday",
+    "description": "Evaluate arithmetic expressions with parentheses and common math functions."
+  },
+  {
+    "id": "quadratic-solver",
+    "name": "Quadratic Equation Solver",
+    "category": "Everyday",
+    "description": "Solve ax² + bx + c = 0 with real or complex roots."
+  },
+  {
+    "id": "ratio-calculator",
+    "name": "Ratio Calculator",
+    "category": "Everyday",
+    "description": "Solve a proportion a : b = c : x."
+  },
+  {
+    "id": "fraction-to-decimal",
+    "name": "Fraction to Decimal",
+    "category": "Everyday",
+    "description": "Convert a fraction to a decimal and mixed number."
+  },
+  {
+    "id": "decimal-to-fraction",
+    "name": "Decimal to Fraction",
+    "category": "Everyday",
+    "description": "Convert a decimal number to a simplified fraction."
+  },
+  {
+    "id": "simplify-fraction",
+    "name": "Fraction Simplifier",
+    "category": "Everyday",
+    "description": "Reduce a fraction to its lowest terms."
+  },
+  {
+    "id": "prime-checker",
+    "name": "Prime Number Checker",
+    "category": "Everyday",
+    "description": "Check whether a whole number is prime."
+  },
+  {
+    "id": "prime-factorization",
+    "name": "Prime Factorization",
+    "category": "Everyday",
+    "description": "Break a number down into its prime factors."
+  },
+  {
+    "id": "gcd-lcm-calculator",
+    "name": "GCD & LCM Calculator",
+    "category": "Everyday",
+    "description": "Find the greatest common divisor and least common multiple."
+  },
+  {
+    "id": "factorial-calculator",
+    "name": "Factorial Calculator",
+    "category": "Everyday",
+    "description": "Calculate n! using exact big integers."
+  },
+  {
+    "id": "fibonacci-generator",
+    "name": "Fibonacci Generator",
+    "category": "Everyday",
+    "description": "Generate the first N Fibonacci numbers."
+  },
+  {
+    "id": "circle-calculator",
+    "name": "Circle Calculator",
+    "category": "Everyday",
+    "description": "Compute diameter, circumference and area from a radius."
+  },
+  {
+    "id": "rectangle-calculator",
+    "name": "Rectangle Calculator",
+    "category": "Everyday",
+    "description": "Find the area, perimeter and diagonal of a rectangle."
+  },
+  {
+    "id": "triangle-calculator",
+    "name": "Triangle Calculator",
+    "category": "Everyday",
+    "description": "Check a triangle by its sides and compute perimeter, area and angles."
+  },
+  {
+    "id": "cylinder-volume-calculator",
+    "name": "Cylinder Calculator",
+    "category": "Everyday",
+    "description": "Calculate cylinder volume, surface area and base area."
+  },
+  {
+    "id": "sphere-volume-calculator",
+    "name": "Sphere Calculator",
+    "category": "Everyday",
+    "description": "Calculate sphere volume and surface area from the radius."
+  },
+  {
+    "id": "cone-volume-calculator",
+    "name": "Cone Calculator",
+    "category": "Everyday",
+    "description": "Calculate cone volume, slant height and surface area."
+  },
+  {
+    "id": "pythagorean-calculator",
+    "name": "Pythagorean Theorem Calculator",
+    "category": "Everyday",
+    "description": "Find the hypotenuse of a right triangle from two legs."
+  },
+  {
+    "id": "slope-calculator",
+    "name": "Slope & Line Calculator",
+    "category": "Everyday",
+    "description": "Find slope, angle, distance, midpoint and equation of a line through two points."
+  },
+  {
+    "id": "bmr-calculator",
+    "name": "BMR Calculator",
+    "category": "Everyday",
+    "description": "Estimate daily calories burned at rest with the Mifflin–St Jeor formula."
+  },
+  {
+    "id": "calorie-calculator",
+    "name": "Daily Calorie Needs (TDEE)",
+    "category": "Everyday",
+    "description": "Estimate maintenance calories from BMR and activity level."
+  },
+  {
+    "id": "ideal-weight-calculator",
+    "name": "Ideal Weight Calculator",
+    "category": "Everyday",
+    "description": "Estimate ideal body weight with four common clinical formulas."
+  },
+  {
+    "id": "body-fat-calculator",
+    "name": "Body Fat Calculator (US Navy)",
+    "category": "Everyday",
+    "description": "Estimate body fat percentage from tape measurements."
+  },
+  {
+    "id": "water-intake-calculator",
+    "name": "Daily Water Intake Calculator",
+    "category": "Everyday",
+    "description": "Estimate how much water to drink based on weight and activity."
+  },
+  {
+    "id": "heart-rate-zones-calculator",
+    "name": "Heart Rate Zones Calculator",
+    "category": "Everyday",
+    "description": "Estimate training heart-rate zones from age (220 − age)."
+  },
+  {
+    "id": "pregnancy-due-date-calculator",
+    "name": "Pregnancy Due Date Calculator",
+    "category": "Everyday",
+    "description": "Estimate a due date from the first day of the last menstrual period."
+  },
+  {
+    "id": "pace-calculator",
+    "name": "Running Pace Calculator",
+    "category": "Everyday",
+    "description": "Calculate pace per kilometre and per mile from distance and time."
+  },
+  {
+    "id": "speed-distance-time-calculator",
+    "name": "Speed, Distance & Time",
+    "category": "Everyday",
+    "description": "Find average speed from a distance and time."
+  },
+  {
+    "id": "fuel-cost-calculator",
+    "name": "Fuel Cost Calculator",
+    "category": "Everyday",
+    "description": "Estimate fuel needed and trip cost from distance, consumption and price."
+  },
+  {
+    "id": "totp-generator",
+    "name": "TOTP Authenticator Codes",
     "category": "Safety",
-    "description": "Long random passwords with the rules you want."
+    "description": "Generate a 6- or 8-digit time-based one-time password from a Base32 secret."
   },
   {
-    "id": "passphrase-maker",
-    "name": "Passphrase Maker",
+    "id": "totp-secret-generator",
+    "name": "TOTP Secret Generator",
     "category": "Safety",
-    "description": "Memorable word chains with a strength score."
+    "description": "Generate a random Base32 secret for two-factor authentication apps."
   },
   {
-    "id": "password-check",
-    "name": "Password Check",
+    "id": "totp-checker",
+    "name": "TOTP Code Checker",
     "category": "Safety",
-    "description": "Estimate crack time and spot weak patterns."
+    "description": "Check a one-time code against a Base32 secret with a ±1 step window."
   },
   {
-    "id": "encrypt-text",
-    "name": "Encrypt Text",
+    "id": "hmac-generator",
+    "name": "HMAC Generator",
     "category": "Safety",
-    "description": "AES-encrypt a note with a passphrase."
+    "description": "Create an HMAC signature for a message with a secret key."
   },
   {
-    "id": "encrypt-file",
-    "name": "Encrypt File",
+    "id": "pbkdf2-key-derivation",
+    "name": "PBKDF2 Key Derivation",
     "category": "Safety",
-    "description": "Lock any file before sending it."
+    "description": "Derive a password-based key with PBKDF2 for storage or encryption."
   },
   {
-    "id": "pin-generator",
-    "name": "PIN Generator",
+    "id": "random-token-generator",
+    "name": "Random Token Generator",
     "category": "Safety",
-    "description": "Random PINs and codes with no repeats."
+    "description": "Create cryptographically random tokens for keys, sessions and IDs."
   },
   {
-    "id": "random-picker",
-    "name": "Random Picker",
+    "id": "secure-shuffle",
+    "name": "Secure List Shuffle",
     "category": "Safety",
-    "description": "Draw names or numbers without bias."
+    "description": "Shuffle lines using a cryptographically random Fisher–Yates shuffle."
   },
   {
-    "id": "hash-check",
-    "name": "Hash Check",
+    "id": "recovery-codes-generator",
+    "name": "Recovery Codes Generator",
     "category": "Safety",
-    "description": "Verify a download against a published checksum."
+    "description": "Generate a set of one-time backup codes for account recovery."
   },
   {
-    "id": "age-calculator",
-    "name": "Age Calculator",
-    "category": "Everyday",
-    "description": "Exact years, months and days between dates."
+    "id": "aes-key-generator",
+    "name": "Encryption Key Generator",
+    "category": "Safety",
+    "description": "Generate a random AES key and matching IV with Hex and Base64 output."
   },
   {
-    "id": "date-difference",
-    "name": "Date Difference",
-    "category": "Everyday",
-    "description": "Count days, weeks and working days between two dates."
+    "id": "secure-random-number",
+    "name": "Secure Random Number",
+    "category": "Safety",
+    "description": "Pick an unbiased random whole number in a chosen range."
   },
   {
-    "id": "add-days",
-    "name": "Add Days",
-    "category": "Everyday",
-    "description": "Shift a date forward or back by any span."
+    "id": "luhn-validator",
+    "name": "Card Number Validator (Luhn)",
+    "category": "Safety",
+    "description": "Validate a card-like number with the Luhn checksum and identify the brand."
   },
   {
-    "id": "unit-converter",
-    "name": "Unit Converter",
-    "category": "Everyday",
-    "description": "Length, mass, volume, speed and temperature."
+    "id": "luhn-generator",
+    "name": "Luhn Check Digit Generator",
+    "category": "Safety",
+    "description": "Append the correct Luhn check digit to a partial card number."
   },
   {
-    "id": "time-zone",
-    "name": "Time Zone",
-    "category": "Everyday",
-    "description": "See one moment across cities at once."
+    "id": "iban-validator",
+    "name": "IBAN Validator",
+    "category": "Safety",
+    "description": "Check an International Bank Account Number with the ISO 13616 mod-97 test."
   },
   {
-    "id": "percentage-calculator",
-    "name": "Percentage Calculator",
-    "category": "Everyday",
-    "description": "Percent of, change between, and reverse percent."
+    "id": "imei-validator",
+    "name": "IMEI Validator",
+    "category": "Safety",
+    "description": "Check a 15-digit mobile device IMEI using the Luhn algorithm."
   },
   {
-    "id": "tip-splitter",
-    "name": "Tip Splitter",
-    "category": "Everyday",
-    "description": "Split a bill with tax and tip between people."
+    "id": "ean-check-digit",
+    "name": "EAN / UPC Check Digit",
+    "category": "Safety",
+    "description": "Calculate or verify the check digit of an EAN-8, UPC-A, EAN-13 or GTIN-14 number."
   },
   {
-    "id": "loan-calculator",
-    "name": "Loan Calculator",
-    "category": "Everyday",
-    "description": "Monthly payments and total interest."
+    "id": "isbn-validator",
+    "name": "ISBN Validator",
+    "category": "Safety",
+    "description": "Validate ISBN-10 and ISBN-13 numbers and show their parts."
   },
   {
-    "id": "bmi-calculator",
-    "name": "BMI Calculator",
-    "category": "Everyday",
-    "description": "Body mass index with the healthy range."
+    "id": "data-masker",
+    "name": "Personal Data Masker",
+    "category": "Safety",
+    "description": "Hide emails, phone numbers and card numbers before sharing text."
   },
   {
-    "id": "discount-calculator",
-    "name": "Discount Calculator",
-    "category": "Everyday",
-    "description": "Sale price and savings, including stacked discounts."
+    "id": "obfuscate-email",
+    "name": "Email Obfuscator",
+    "category": "Safety",
+    "description": "Encode an email address as HTML entities to make scraping harder."
   },
   {
-    "id": "base-converter",
-    "name": "Base Converter",
-    "category": "Everyday",
-    "description": "Binary, octal, decimal and hex, side by side."
+    "id": "suspicious-link-checker",
+    "name": "Suspicious Link Checker",
+    "category": "Safety",
+    "description": "Flag common phishing warning signs in a URL (heuristic, not a live blocklist)."
   },
   {
-    "id": "roman-numerals",
-    "name": "Roman Numerals",
-    "category": "Everyday",
-    "description": "Convert numbers to and from Roman numerals."
+    "id": "phishing-message-checker",
+    "name": "Phishing Message Checker",
+    "category": "Safety",
+    "description": "Spot common social-engineering phrases and risky links in a suspicious message."
   },
   {
-    "id": "vat-calculator",
-    "name": "VAT Calculator",
-    "category": "Everyday",
-    "description": "Add or remove tax at any rate."
+    "id": "url-tracking-stripper",
+    "name": "URL Tracking Parameter Stripper",
+    "category": "Safety",
+    "description": "Remove utm_* and other tracking parameters from a link before sharing it."
   },
   {
-    "id": "countdown",
-    "name": "Countdown",
-    "category": "Everyday",
-    "description": "Time left until a date you pick."
+    "id": "file-signature-inspector",
+    "name": "File Signature Inspector",
+    "category": "Safety",
+    "description": "Identify a file’s real type from its magic bytes, regardless of the extension."
   },
   {
-    "id": "random-number",
-    "name": "Random Number",
-    "category": "Everyday",
-    "description": "Whole numbers in a range, with or without repeats."
+    "id": "filename-sanitizer",
+    "name": "Filename Sanitizer",
+    "category": "Safety",
+    "description": "Make a filename safe for any operating system and remove path tricks."
   },
   {
-    "id": "working-days",
-    "name": "Working Days",
-    "category": "Everyday",
-    "description": "Business days between dates, skipping holidays."
+    "id": "mac-generator",
+    "name": "MAC Address Generator",
+    "category": "Safety",
+    "description": "Generate random locally administered MAC addresses for testing."
+  },
+  {
+    "id": "csv-to-tsv",
+    "name": "CSV to TSV",
+    "category": "Data",
+    "description": "Convert comma-separated data to tab-separated values."
+  },
+  {
+    "id": "tsv-to-csv",
+    "name": "TSV to CSV",
+    "category": "Data",
+    "description": "Convert tab-separated values to CSV."
+  },
+  {
+    "id": "csv-to-sql",
+    "name": "CSV to SQL INSERT",
+    "category": "Data",
+    "description": "Turn CSV rows into SQL INSERT statements."
+  },
+  {
+    "id": "csv-sort",
+    "name": "CSV Sorter",
+    "category": "Data",
+    "description": "Sort CSV rows by any column, numerically when possible."
+  },
+  {
+    "id": "csv-filter",
+    "name": "CSV Filter",
+    "category": "Data",
+    "description": "Keep only rows where a column matches a value."
+  },
+  {
+    "id": "csv-transpose",
+    "name": "CSV Transposer",
+    "category": "Data",
+    "description": "Swap rows and columns of a CSV table."
+  },
+  {
+    "id": "csv-add-column",
+    "name": "CSV Add Column",
+    "category": "Data",
+    "description": "Append a new column with a fixed value to every row."
+  },
+  {
+    "id": "csv-find-replace",
+    "name": "CSV Find & Replace",
+    "category": "Data",
+    "description": "Find and replace text across every cell of a CSV."
+  },
+  {
+    "id": "csv-stats",
+    "name": "CSV Column Statistics",
+    "category": "Data",
+    "description": "Summarise each column: filled cells, unique values, min and max."
+  },
+  {
+    "id": "csv-sum-column",
+    "name": "CSV Column Sum & Average",
+    "category": "Data",
+    "description": "Sum, average, min and max of a numeric CSV column."
+  },
+  {
+    "id": "csv-sample",
+    "name": "CSV Sample Rows",
+    "category": "Data",
+    "description": "Take the first N rows of a CSV table."
+  },
+  {
+    "id": "csv-to-html-table",
+    "name": "CSV to HTML Table",
+    "category": "Data",
+    "description": "Convert CSV data into a clean HTML table."
+  },
+  {
+    "id": "csv-to-jsonl",
+    "name": "CSV to JSON Lines",
+    "category": "Data",
+    "description": "Convert each CSV row into a JSON object on its own line."
+  },
+  {
+    "id": "jsonl-to-json",
+    "name": "JSON Lines to JSON Array",
+    "category": "Data",
+    "description": "Convert newline-delimited JSON objects into a JSON array."
+  },
+  {
+    "id": "json-to-jsonl",
+    "name": "JSON Array to JSON Lines",
+    "category": "Data",
+    "description": "Convert a JSON array into newline-delimited JSON."
+  },
+  {
+    "id": "jsonl-validator",
+    "name": "JSON Lines Validator",
+    "category": "Data",
+    "description": "Check each line of a JSON Lines file and report errors."
+  },
+  {
+    "id": "csv-join-columns",
+    "name": "CSV Merge Columns",
+    "category": "Data",
+    "description": "Join several columns into one combined column."
+  },
+  {
+    "id": "csv-split-column",
+    "name": "CSV Split Column",
+    "category": "Data",
+    "description": "Split one column into several by a delimiter."
+  },
+  {
+    "id": "csv-row-number",
+    "name": "CSV Add Row Numbers",
+    "category": "Data",
+    "description": "Add a numbered column to every row."
+  },
+  {
+    "id": "csv-rename-columns",
+    "name": "CSV Rename Columns",
+    "category": "Data",
+    "description": "Rename CSV headers using old:new pairs."
+  },
+  {
+    "id": "csv-validate",
+    "name": "CSV Validator",
+    "category": "Data",
+    "description": "Check a CSV for ragged rows, blank headers and duplicate column names."
+  },
+  {
+    "id": "csv-duplicate-finder",
+    "name": "CSV Duplicate Finder",
+    "category": "Data",
+    "description": "Find rows that repeat in a CSV, optionally by one column."
+  },
+  {
+    "id": "html-table-to-csv",
+    "name": "HTML Table to CSV",
+    "category": "Data",
+    "description": "Extract the rows of an HTML table into CSV."
+  },
+  {
+    "id": "markdown-table-to-csv",
+    "name": "Markdown Table to CSV",
+    "category": "Data",
+    "description": "Convert a Markdown table into CSV."
+  },
+  {
+    "id": "markdown-table-to-json",
+    "name": "Markdown Table to JSON",
+    "category": "Data",
+    "description": "Convert a Markdown table into a JSON array of objects."
+  },
+  {
+    "id": "csv-to-xml",
+    "name": "CSV to XML",
+    "category": "Data",
+    "description": "Convert CSV rows into simple XML records."
+  },
+  {
+    "id": "xml-to-csv",
+    "name": "XML to CSV",
+    "category": "Data",
+    "description": "Convert repeated XML record elements into a CSV table."
+  },
+  {
+    "id": "ini-to-json",
+    "name": "INI to JSON",
+    "category": "Data",
+    "description": "Convert INI or config sections into JSON."
+  },
+  {
+    "id": "json-to-ini",
+    "name": "JSON to INI",
+    "category": "Data",
+    "description": "Convert a JSON object into INI sections and keys."
+  },
+  {
+    "id": "properties-to-json",
+    "name": "Properties to JSON",
+    "category": "Data",
+    "description": "Convert key=value .properties lines into a JSON object."
+  },
+  {
+    "id": "json-to-properties",
+    "name": "JSON to Properties",
+    "category": "Data",
+    "description": "Flatten JSON into key=value properties lines."
+  },
+  {
+    "id": "sql-to-json",
+    "name": "SQL INSERT to JSON",
+    "category": "Data",
+    "description": "Extract rows from SQL INSERT statements into JSON."
+  },
+  {
+    "id": "json-to-yaml",
+    "name": "JSON to YAML",
+    "category": "Data",
+    "description": "Convert JSON into readable YAML."
+  },
+  {
+    "id": "delimited-to-csv",
+    "name": "Delimited Text to CSV",
+    "category": "Data",
+    "description": "Convert semicolon, pipe or tab-separated text into proper CSV."
+  },
+  {
+    "id": "statistics-calculator",
+    "name": "Statistics Calculator",
+    "category": "Data",
+    "description": "Calculate mean, median, mode, range, variance and standard deviation."
+  },
+  {
+    "id": "percentile-calculator",
+    "name": "Percentile Calculator",
+    "category": "Data",
+    "description": "Find the value at a chosen percentile in a data set."
+  },
+  {
+    "id": "frequency-table",
+    "name": "Frequency Table",
+    "category": "Data",
+    "description": "Count how often each value appears in a list."
+  },
+  {
+    "id": "moving-average-calculator",
+    "name": "Moving Average Calculator",
+    "category": "Data",
+    "description": "Calculate a simple moving average for a number series."
+  },
+  {
+    "id": "linear-regression",
+    "name": "Linear Regression Calculator",
+    "category": "Data",
+    "description": "Fit y = mx + b to paired x and y values."
+  },
+  {
+    "id": "correlation-calculator",
+    "name": "Correlation Calculator",
+    "category": "Data",
+    "description": "Measure the Pearson correlation between two lists of numbers."
+  },
+  {
+    "id": "z-score-calculator",
+    "name": "Z-Score Calculator",
+    "category": "Data",
+    "description": "Measure how many standard deviations a value is from the mean."
+  },
+  {
+    "id": "number-list-sorter",
+    "name": "Number List Sorter",
+    "category": "Data",
+    "description": "Sort a list of numbers ascending or descending, optionally removing duplicates."
+  },
+  {
+    "id": "histogram-generator",
+    "name": "Histogram Generator",
+    "category": "Data",
+    "description": "Build a text histogram and bin counts from a list of numbers."
+  },
+  {
+    "id": "sample-data-generator",
+    "name": "Sample Data Generator",
+    "category": "Data",
+    "description": "Generate realistic placeholder rows as CSV for testing."
+  },
+  {
+    "id": "base64-decode",
+    "name": "Base64 Decoder",
+    "category": "Developer",
+    "description": "Decode a Base64 string back to readable text."
+  },
+  {
+    "id": "base64url-encode",
+    "name": "Base64URL Encoder",
+    "category": "Developer",
+    "description": "Encode text using URL-safe Base64 without padding."
+  },
+  {
+    "id": "base64url-decode",
+    "name": "Base64URL Decoder",
+    "category": "Developer",
+    "description": "Decode URL-safe Base64 text."
+  },
+  {
+    "id": "base32-converter",
+    "name": "Base32 Encoder & Decoder",
+    "category": "Developer",
+    "description": "Convert text to RFC 4648 Base32 or decode Base32 back to text."
+  },
+  {
+    "id": "base58-converter",
+    "name": "Base58 Encoder & Decoder",
+    "category": "Developer",
+    "description": "Encode text with Base58 (Bitcoin alphabet) or decode it back."
+  },
+  {
+    "id": "url-decode",
+    "name": "URL Decoder",
+    "category": "Developer",
+    "description": "Decode percent-encoded URL components."
+  },
+  {
+    "id": "html-entity-decode",
+    "name": "HTML Entity Decoder",
+    "category": "Developer",
+    "description": "Convert HTML entities such as &amp; and &#233; back to characters."
+  },
+  {
+    "id": "query-string-parser",
+    "name": "Query String Parser",
+    "category": "Developer",
+    "description": "Break a URL query string into a readable key/value table."
+  },
+  {
+    "id": "query-string-builder",
+    "name": "Query String Builder",
+    "category": "Developer",
+    "description": "Build an encoded query string from key=value lines."
+  },
+  {
+    "id": "unicode-escape",
+    "name": "Unicode Escape Converter",
+    "category": "Developer",
+    "description": "Escape non-ASCII characters as \\uXXXX codes or decode them back."
+  },
+  {
+    "id": "string-escape",
+    "name": "String Escape & Unescape",
+    "category": "Developer",
+    "description": "Escape text as a JSON/JavaScript string literal or unescape it."
+  },
+  {
+    "id": "csv-escape-field",
+    "name": "CSV Field Escaper",
+    "category": "Developer",
+    "description": "Quote a single field for CSV, or unquote an escaped CSV field."
+  },
+  {
+    "id": "shell-escape",
+    "name": "Shell Argument Escaper",
+    "category": "Developer",
+    "description": "Quote text safely for a POSIX shell command."
+  },
+  {
+    "id": "sql-escape",
+    "name": "SQL String Escaper",
+    "category": "Developer",
+    "description": "Escape single quotes and backslashes for SQL string literals."
+  },
+  {
+    "id": "regex-escape",
+    "name": "Regex Escaper",
+    "category": "Developer",
+    "description": "Escape special characters so text can be matched literally."
+  },
+  {
+    "id": "regex-extractor",
+    "name": "Regex Match Extractor",
+    "category": "Developer",
+    "description": "Extract every regex match and capture group from text."
+  },
+  {
+    "id": "regex-replacer",
+    "name": "Regex Replace",
+    "category": "Developer",
+    "description": "Find and replace using a regular expression."
+  },
+  {
+    "id": "glob-to-regex",
+    "name": "Glob to Regex Converter",
+    "category": "Developer",
+    "description": "Turn a glob pattern such as src/**/*.js into a regular expression."
+  },
+  {
+    "id": "glob-tester",
+    "name": "Glob Pattern Tester",
+    "category": "Developer",
+    "description": "Check whether a path matches a glob pattern."
+  },
+  {
+    "id": "mime-type-lookup",
+    "name": "MIME Type Lookup",
+    "category": "Developer",
+    "description": "Find the MIME type for a file extension or filename."
+  },
+  {
+    "id": "http-status-lookup",
+    "name": "HTTP Status Code Lookup",
+    "category": "Developer",
+    "description": "Explain any HTTP status code and its category."
+  },
+  {
+    "id": "ascii-table",
+    "name": "ASCII Code Table",
+    "category": "Developer",
+    "description": "Browse ASCII decimal, hex, binary and character values."
+  },
+  {
+    "id": "unicode-lookup",
+    "name": "Unicode Character Lookup",
+    "category": "Developer",
+    "description": "Inspect the code point, UTF-8 bytes and HTML entity for characters."
+  },
+  {
+    "id": "utf8-byte-counter",
+    "name": "UTF-8 Byte Counter",
+    "category": "Developer",
+    "description": "Count UTF-8 bytes and see how each character is stored."
+  },
+  {
+    "id": "line-ending-converter",
+    "name": "Line Ending Converter",
+    "category": "Developer",
+    "description": "Convert between LF, CRLF and CR line endings."
+  },
+  {
+    "id": "remove-bom",
+    "name": "Remove BOM & Invisible Characters",
+    "category": "Developer",
+    "description": "Strip byte-order marks, zero-width spaces and other invisible formatting characters."
+  },
+  {
+    "id": "html-boilerplate-generator",
+    "name": "HTML Boilerplate Generator",
+    "category": "Developer",
+    "description": "Generate a clean, responsive HTML5 starter page."
+  },
+  {
+    "id": "meta-tags-generator",
+    "name": "Meta Tags Generator",
+    "category": "Developer",
+    "description": "Generate standard HTML meta tags for SEO and social sharing."
+  },
+  {
+    "id": "open-graph-generator",
+    "name": "Open Graph Tags Generator",
+    "category": "Developer",
+    "description": "Create Open Graph and Twitter card meta tags for link previews."
+  },
+  {
+    "id": "structured-data-generator",
+    "name": "JSON-LD Structured Data Generator",
+    "category": "Developer",
+    "description": "Build schema.org JSON-LD markup for common page types."
+  },
+  {
+    "id": "web-manifest-generator",
+    "name": "Web App Manifest Generator",
+    "category": "Developer",
+    "description": "Generate a manifest.webmanifest file for installable web apps."
+  },
+  {
+    "id": "robots-txt-generator",
+    "name": "robots.txt Generator",
+    "category": "Developer",
+    "description": "Build a robots.txt file with allow, disallow and sitemap rules."
+  },
+  {
+    "id": "sitemap-generator",
+    "name": "XML Sitemap Generator",
+    "category": "Developer",
+    "description": "Create an XML sitemap from a list of URLs."
+  },
+  {
+    "id": "htaccess-redirect-generator",
+    "name": "Apache Redirect Generator",
+    "category": "Developer",
+    "description": "Generate .htaccess 301 redirect rules."
+  },
+  {
+    "id": "gitignore-generator",
+    "name": "Gitignore Generator",
+    "category": "Developer",
+    "description": "Create a starter .gitignore for a common project type."
+  },
+  {
+    "id": "env-example-generator",
+    "name": "Environment Example Generator",
+    "category": "Developer",
+    "description": "Turn a list of environment keys into an .env.example template."
+  },
+  {
+    "id": "readme-generator",
+    "name": "README Generator",
+    "category": "Developer",
+    "description": "Write a clean project README from a few details."
+  },
+  {
+    "id": "mit-license-generator",
+    "name": "MIT License Generator",
+    "category": "Developer",
+    "description": "Fill in a standard MIT license with author and year."
+  },
+  {
+    "id": "changelog-generator",
+    "name": "Changelog Generator",
+    "category": "Developer",
+    "description": "Format release notes as a Markdown changelog entry."
+  },
+  {
+    "id": "dockerfile-generator",
+    "name": "Dockerfile Generator",
+    "category": "Developer",
+    "description": "Produce a compact production Dockerfile for a common runtime."
+  },
+  {
+    "id": "cron-generator",
+    "name": "Cron Expression Generator",
+    "category": "Developer",
+    "description": "Assemble a 5-field cron expression from its parts."
+  },
+  {
+    "id": "json-minifier",
+    "name": "JSON Minifier",
+    "category": "Developer",
+    "description": "Strip whitespace from JSON to make it as small as possible."
+  },
+  {
+    "id": "json-sort-keys",
+    "name": "JSON Key Sorter",
+    "category": "Developer",
+    "description": "Sort JSON object keys alphabetically at every level."
+  },
+  {
+    "id": "json-flatten",
+    "name": "JSON Flattener",
+    "category": "Developer",
+    "description": "Flatten nested JSON into dot-path keys."
+  },
+  {
+    "id": "json-unflatten",
+    "name": "JSON Unflattener",
+    "category": "Developer",
+    "description": "Expand dot-path keys back into nested JSON."
+  },
+  {
+    "id": "json-path-query",
+    "name": "JSON Path Query",
+    "category": "Developer",
+    "description": "Read a value from JSON using a simple dot and bracket path."
+  },
+  {
+    "id": "json-merge",
+    "name": "JSON Deep Merge",
+    "category": "Developer",
+    "description": "Merge two JSON objects; values from the second win."
+  },
+  {
+    "id": "json-pick-keys",
+    "name": "JSON Key Picker",
+    "category": "Developer",
+    "description": "Keep only the chosen top-level JSON keys."
+  },
+  {
+    "id": "json-remove-keys",
+    "name": "JSON Key Remover",
+    "category": "Developer",
+    "description": "Drop chosen top-level JSON keys."
+  },
+  {
+    "id": "json-to-typescript",
+    "name": "JSON to TypeScript",
+    "category": "Developer",
+    "description": "Generate TypeScript interfaces from a JSON sample."
+  },
+  {
+    "id": "json-schema-generator",
+    "name": "JSON Schema Generator",
+    "category": "Developer",
+    "description": "Generate a JSON Schema from a sample JSON document."
+  },
+  {
+    "id": "json-to-sql",
+    "name": "JSON to SQL INSERT",
+    "category": "Developer",
+    "description": "Convert a JSON array of objects into SQL INSERT statements."
+  },
+  {
+    "id": "json-to-xml",
+    "name": "JSON to XML Converter",
+    "category": "Developer",
+    "description": "Convert a JSON object or array into XML markup."
+  },
+  {
+    "id": "json-to-markdown-table",
+    "name": "JSON to Markdown Table",
+    "category": "Developer",
+    "description": "Turn a JSON array of objects into a Markdown table."
+  },
+  {
+    "id": "xml-formatter",
+    "name": "XML Formatter",
+    "category": "Developer",
+    "description": "Validate and pretty-print XML with consistent indentation."
+  },
+  {
+    "id": "xml-minifier",
+    "name": "XML Minifier",
+    "category": "Developer",
+    "description": "Remove unnecessary whitespace from XML."
+  },
+  {
+    "id": "xml-validator",
+    "name": "XML Validator",
+    "category": "Developer",
+    "description": "Check whether XML is well-formed and report the error if not."
+  },
+  {
+    "id": "css-beautifier",
+    "name": "CSS Beautifier",
+    "category": "Developer",
+    "description": "Format minified CSS with readable indentation."
+  },
+  {
+    "id": "basic-auth-generator",
+    "name": "Basic Auth Header Generator",
+    "category": "Developer",
+    "description": "Build an HTTP Basic Authorization header from a username and password."
+  },
+  {
+    "id": "crc32-checksum",
+    "name": "CRC32 Checksum",
+    "category": "Developer",
+    "description": "Compute the CRC32 checksum of text."
+  },
+  {
+    "id": "random-id-generator",
+    "name": "Random ID Generator",
+    "category": "Developer",
+    "description": "Generate random identifiers with the character set and length you choose."
+  },
+  {
+    "id": "ulid-generator",
+    "name": "ULID Generator",
+    "category": "Developer",
+    "description": "Generate a sortable Universally Unique Lexicographically Sortable Identifier."
+  },
+  {
+    "id": "curl-to-fetch",
+    "name": "cURL to JavaScript Fetch",
+    "category": "Developer",
+    "description": "Convert a simple cURL command into JavaScript fetch code."
+  },
+  {
+    "id": "html-tag-reference",
+    "name": "HTML Tag Reference",
+    "category": "Developer",
+    "description": "Look up common HTML elements and what they are for."
+  },
+  {
+    "id": "subnet-calculator",
+    "name": "IPv4 Subnet Calculator",
+    "category": "Developer",
+    "description": "Calculate network, broadcast, mask and usable host range from CIDR."
+  },
+  {
+    "id": "ip-validator",
+    "name": "IP Address Validator",
+    "category": "Developer",
+    "description": "Validate IPv4 or IPv6 addresses and show basic details."
+  },
+  {
+    "id": "mac-address-formatter",
+    "name": "MAC Address Formatter",
+    "category": "Developer",
+    "description": "Normalise a MAC address into common formats."
+  },
+  {
+    "id": "email-validator",
+    "name": "Email Address Validator",
+    "category": "Developer",
+    "description": "Check an email address for common syntax problems."
+  },
+  {
+    "id": "url-parser",
+    "name": "URL Parser",
+    "category": "Developer",
+    "description": "Break a URL into protocol, host, path, query parameters and hash."
+  },
+  {
+    "id": "url-builder",
+    "name": "URL Builder",
+    "category": "Developer",
+    "description": "Assemble a valid URL from its parts."
+  },
+  {
+    "id": "user-agent-parser",
+    "name": "User Agent Parser",
+    "category": "Developer",
+    "description": "Guess the browser, operating system and device from a User-Agent string."
+  },
+  {
+    "id": "number-formatter",
+    "name": "Number Formatter",
+    "category": "Developer",
+    "description": "Format a number with thousands separators and chosen decimal places."
+  },
+  {
+    "id": "html-table-generator",
+    "name": "HTML Table Generator",
+    "category": "Developer",
+    "description": "Turn comma-separated rows into an HTML table."
+  },
+  {
+    "id": "html-list-generator",
+    "name": "HTML List Generator",
+    "category": "Developer",
+    "description": "Turn lines into an HTML ordered or unordered list."
+  },
+  {
+    "id": "sql-create-table-generator",
+    "name": "SQL CREATE TABLE Generator",
+    "category": "Developer",
+    "description": "Build a CREATE TABLE statement from column definitions."
+  },
+  {
+    "id": "uuid-validator",
+    "name": "UUID Validator",
+    "category": "Developer",
+    "description": "Check whether text is a valid UUID and show its version."
+  },
+  {
+    "id": "markdown-table-formatter",
+    "name": "Markdown Table Formatter",
+    "category": "Developer",
+    "description": "Align Markdown table columns neatly."
+  },
+  {
+    "id": "sql-minifier",
+    "name": "SQL Minifier",
+    "category": "Developer",
+    "description": "Collapse SQL comments and whitespace into a compact query."
+  },
+  {
+    "id": "css-specificity-calculator",
+    "name": "CSS Specificity Calculator",
+    "category": "Developer",
+    "description": "Calculate the specificity of a CSS selector as (a, b, c)."
+  },
+  {
+    "id": "code-line-counter",
+    "name": "Code Line Counter",
+    "category": "Developer",
+    "description": "Count lines, code lines, comments, characters and bytes."
+  },
+  {
+    "id": "file-size-formatter",
+    "name": "File Size Formatter",
+    "category": "Developer",
+    "description": "Convert bytes into readable decimal and binary file sizes."
+  },
+  {
+    "id": "css-reset-generator",
+    "name": "CSS Reset Generator",
+    "category": "Developer",
+    "description": "Copy a small modern CSS reset to start a project cleanly."
+  },
+  {
+    "id": "jwt-encoder",
+    "name": "JWT Encoder (HS256)",
+    "category": "Developer",
+    "description": "Create a signed HS256 JSON Web Token from a payload and secret."
+  },
+  {
+    "id": "mailto-link-generator",
+    "name": "Mailto Link Generator",
+    "category": "Developer",
+    "description": "Build a pre-filled mailto link and HTML button."
+  },
+  {
+    "id": "color-shades",
+    "name": "Colour Shades Generator",
+    "category": "Design",
+    "description": "Create a 50–900 scale of tints and shades from any hex colour."
+  },
+  {
+    "id": "color-complementary",
+    "name": "Complementary Colour Finder",
+    "category": "Design",
+    "description": "Find the complement, split-complementary and inverted partners of a colour."
+  },
+  {
+    "id": "color-analogous",
+    "name": "Analogous Colour Palette",
+    "category": "Design",
+    "description": "Build an analogous palette from neighbouring hues on the colour wheel."
+  },
+  {
+    "id": "color-triadic",
+    "name": "Triadic Palette Generator",
+    "category": "Design",
+    "description": "Get three evenly spaced colours from a base hue."
+  },
+  {
+    "id": "color-tetradic",
+    "name": "Tetradic Palette Generator",
+    "category": "Design",
+    "description": "Create a four-colour rectangle or square harmony scheme."
+  },
+  {
+    "id": "color-mixer",
+    "name": "Colour Mixer",
+    "category": "Design",
+    "description": "Blend two colours by weight and generate steps between them."
+  },
+  {
+    "id": "color-contrast-checker",
+    "name": "Colour Contrast Checker",
+    "category": "Design",
+    "description": "Check WCAG contrast ratio and AA/AAA pass status for text and background colours."
+  },
+  {
+    "id": "color-inverter",
+    "name": "Colour Inverter",
+    "category": "Design",
+    "description": "Invert a hex colour (negative) and show its RGB values."
+  },
+  {
+    "id": "hex-to-rgba",
+    "name": "HEX to RGBA Converter",
+    "category": "Design",
+    "description": "Convert a hex colour and opacity into an rgba() value."
+  },
+  {
+    "id": "rgba-to-hex",
+    "name": "RGBA to HEX Converter",
+    "category": "Design",
+    "description": "Convert rgba() or rgb() values into a hex colour, optionally compositing alpha on white."
+  },
+  {
+    "id": "tailwind-colors",
+    "name": "Tailwind Palette Generator",
+    "category": "Design",
+    "description": "Generate a Tailwind-style 50–950 colour scale as CSS variables."
+  },
+  {
+    "id": "random-palette-generator",
+    "name": "Random Palette Generator",
+    "category": "Design",
+    "description": "Generate a deterministic harmonious palette from a seed phrase."
+  },
+  {
+    "id": "color-name-finder",
+    "name": "Closest Colour Name",
+    "category": "Design",
+    "description": "Find the nearest CSS named colour to any hex value."
+  },
+  {
+    "id": "css-gradient-generator",
+    "name": "CSS Gradient Generator",
+    "category": "Design",
+    "description": "Build linear, radial or conic CSS gradients with a live preview."
+  },
+  {
+    "id": "css-pattern-generator",
+    "name": "CSS Pattern Generator",
+    "category": "Design",
+    "description": "Generate repeating CSS background patterns: stripes, dots, checks and grids."
+  },
+  {
+    "id": "box-shadow-generator",
+    "name": "Box Shadow Generator",
+    "category": "Design",
+    "description": "Design a layered CSS box-shadow with an instant preview."
+  },
+  {
+    "id": "text-shadow-generator",
+    "name": "Text Shadow Generator",
+    "category": "Design",
+    "description": "Create a CSS text-shadow with offset, blur and colour."
+  },
+  {
+    "id": "border-radius-generator",
+    "name": "Border Radius Generator",
+    "category": "Design",
+    "description": "Build rounded or elliptical corner radii and copy the CSS."
+  },
+  {
+    "id": "glassmorphism-generator",
+    "name": "Glassmorphism CSS Generator",
+    "category": "Design",
+    "description": "Generate frosted-glass card CSS with blur, tint and border."
+  },
+  {
+    "id": "neumorphism-generator",
+    "name": "Neumorphism CSS Generator",
+    "category": "Design",
+    "description": "Create soft extruded or inset UI surfaces with dual shadows."
+  },
+  {
+    "id": "css-button-generator",
+    "name": "CSS Button Generator",
+    "category": "Design",
+    "description": "Style a button with padding, radius, colours, shadow and hover states."
+  },
+  {
+    "id": "css-filter-generator",
+    "name": "CSS Filter Generator",
+    "category": "Design",
+    "description": "Combine brightness, contrast, saturation, blur and hue-rotate into a filter rule."
+  },
+  {
+    "id": "css-animation-generator",
+    "name": "CSS Animation Generator",
+    "category": "Design",
+    "description": "Generate ready-to-use @keyframes and animation CSS presets."
+  },
+  {
+    "id": "px-to-rem-converter",
+    "name": "PX to REM Converter",
+    "category": "Design",
+    "description": "Convert CSS pixel values to rem units using a root font size."
+  },
+  {
+    "id": "rem-to-px-converter",
+    "name": "REM to PX Converter",
+    "category": "Design",
+    "description": "Convert rem values to pixels using a root font size."
+  },
+  {
+    "id": "modular-scale-generator",
+    "name": "Modular Type Scale Generator",
+    "category": "Design",
+    "description": "Create a typographic scale from a base size and ratio."
+  },
+  {
+    "id": "aspect-ratio-calculator",
+    "name": "Aspect Ratio Calculator",
+    "category": "Design",
+    "description": "Solve width or height from a ratio such as 16:9 and preview the box."
+  },
+  {
+    "id": "golden-ratio-calculator",
+    "name": "Golden Ratio Calculator",
+    "category": "Design",
+    "description": "Split a length into golden-ratio segments or extend it by phi."
+  },
+  {
+    "id": "layout-grid-calculator",
+    "name": "Layout Grid Calculator",
+    "category": "Design",
+    "description": "Work out column width, content width and gutters for a responsive grid."
+  },
+  {
+    "id": "spacing-scale-generator",
+    "name": "Spacing Scale Generator",
+    "category": "Design",
+    "description": "Generate a consistent spacing scale in pixels and rem."
+  },
+  {
+    "id": "line-height-calculator",
+    "name": "Line Height Calculator",
+    "category": "Design",
+    "description": "Find the unitless line-height or pixel line-height for readable body text."
+  },
+  {
+    "id": "fluid-type-calculator",
+    "name": "Fluid Typography Calculator",
+    "category": "Design",
+    "description": "Generate a clamp() font-size that scales smoothly between two viewports."
+  },
+  {
+    "id": "css-grid-generator",
+    "name": "CSS Grid Generator",
+    "category": "Design",
+    "description": "Write CSS grid layout rules from column, row and gap settings."
+  },
+  {
+    "id": "css-flexbox-generator",
+    "name": "CSS Flexbox Generator",
+    "category": "Design",
+    "description": "Create flex container CSS with direction, alignment, wrap and gap."
+  },
+  {
+    "id": "svg-placeholder-generator",
+    "name": "SVG Placeholder Generator",
+    "category": "Design",
+    "description": "Create a labelled SVG placeholder image with custom size, colours and text."
+  },
+  {
+    "id": "svg-blob-generator",
+    "name": "SVG Blob Generator",
+    "category": "Design",
+    "description": "Generate an organic smooth SVG blob from a seed and point count."
+  },
+  {
+    "id": "svg-wave-generator",
+    "name": "SVG Wave Generator",
+    "category": "Design",
+    "description": "Create layered wave divider SVGs for website sections."
+  },
+  {
+    "id": "svg-grid-generator",
+    "name": "SVG Grid Pattern Generator",
+    "category": "Design",
+    "description": "Generate a tiled SVG grid pattern useful for charts and backgrounds."
+  },
+  {
+    "id": "svg-star-generator",
+    "name": "SVG Star Generator",
+    "category": "Design",
+    "description": "Draw a star rating or decorative SVG star with custom points and colours."
+  },
+  {
+    "id": "svg-arrow-generator",
+    "name": "SVG Arrow Generator",
+    "category": "Design",
+    "description": "Generate a clean line arrow SVG pointing in any direction."
+  },
+  {
+    "id": "css-triangle-generator",
+    "name": "CSS Triangle Generator",
+    "category": "Design",
+    "description": "Generate pure-CSS triangles with border shorthand."
+  },
+  {
+    "id": "svg-minifier",
+    "name": "SVG Minifier",
+    "category": "Design",
+    "description": "Strip comments and redundant whitespace from SVG markup."
+  },
+  {
+    "id": "svg-to-data-uri",
+    "name": "SVG to Data URI",
+    "category": "Design",
+    "description": "Turn SVG markup into a CSS background data URI (URL-encoded or base64)."
+  },
+  {
+    "id": "favicon-link-generator",
+    "name": "Favicon Link Tag Generator",
+    "category": "Design",
+    "description": "Generate HTML link tags for favicons and touch icons at any base path."
+  },
+  {
+    "id": "css-clip-path-generator",
+    "name": "CSS Clip-Path Generator",
+    "category": "Design",
+    "description": "Generate polygon or shape clip-path CSS presets with a live preview."
+  },
+  {
+    "id": "css-toggle-generator",
+    "name": "CSS Toggle Switch Generator",
+    "category": "Design",
+    "description": "Generate an accessible-looking CSS toggle switch with custom size and colour."
+  },
+  {
+    "id": "invoice-generator",
+    "name": "Invoice Generator",
+    "category": "Business",
+    "description": "Build a clean printable invoice with line items, tax and totals."
+  },
+  {
+    "id": "receipt-generator",
+    "name": "Receipt Generator",
+    "category": "Business",
+    "description": "Create a simple itemised receipt ready to print or save as HTML."
+  },
+  {
+    "id": "purchase-order-generator",
+    "name": "Purchase Order Generator",
+    "category": "Business",
+    "description": "Generate a purchase order with supplier details, items and terms."
+  },
+  {
+    "id": "quote-generator",
+    "name": "Quote Generator",
+    "category": "Business",
+    "description": "Create a client-ready price quote with validity and scope notes."
+  },
+  {
+    "id": "email-signature-generator",
+    "name": "Email Signature Generator",
+    "category": "Business",
+    "description": "Create a clean HTML email signature with contact details."
+  },
+  {
+    "id": "vcard-generator",
+    "name": "vCard Generator",
+    "category": "Business",
+    "description": "Generate a vCard 3.0 contact card for import into phones and address books."
+  },
+  {
+    "id": "meeting-agenda-generator",
+    "name": "Meeting Agenda Generator",
+    "category": "Business",
+    "description": "Turn a list of topics and times into a structured meeting agenda."
+  },
+  {
+    "id": "business-card-generator",
+    "name": "Business Card Generator",
+    "category": "Business",
+    "description": "Preview a compact digital business card and copy its HTML/CSS."
+  },
+  {
+    "id": "business-letter-generator",
+    "name": "Business Letter Generator",
+    "category": "Business",
+    "description": "Fill a standard formal business letter template and copy the plain text."
+  },
+  {
+    "id": "profit-margin-calculator",
+    "name": "Profit Margin Calculator",
+    "category": "Business",
+    "description": "Find gross profit, margin percentage and markup from cost and selling price."
+  },
+  {
+    "id": "markup-calculator",
+    "name": "Markup Calculator",
+    "category": "Business",
+    "description": "Calculate selling price and margin from cost plus a markup percentage."
+  },
+  {
+    "id": "break-even-calculator",
+    "name": "Break-Even Calculator",
+    "category": "Business",
+    "description": "Find the units and revenue needed to cover fixed costs and variable costs."
+  },
+  {
+    "id": "roi-calculator",
+    "name": "ROI Calculator",
+    "category": "Business",
+    "description": "Calculate return on investment and annualised ROI over a holding period."
+  },
+  {
+    "id": "cagr-calculator",
+    "name": "CAGR Calculator",
+    "category": "Business",
+    "description": "Compute compound annual growth rate between a starting and ending value."
+  },
+  {
+    "id": "compound-interest-calculator",
+    "name": "Compound Interest Calculator",
+    "category": "Business",
+    "description": "Project investment growth with compounding frequency and regular contributions."
+  },
+  {
+    "id": "simple-interest-calculator",
+    "name": "Simple Interest Calculator",
+    "category": "Business",
+    "description": "Calculate simple interest and total repayment on a principal."
+  },
+  {
+    "id": "savings-goal-calculator",
+    "name": "Savings Goal Calculator",
+    "category": "Business",
+    "description": "Work out the monthly saving needed to hit a future goal with returns."
+  },
+  {
+    "id": "inflation-calculator",
+    "name": "Inflation Calculator",
+    "category": "Business",
+    "description": "See how inflation changes the future cost and purchasing power of money."
+  },
+  {
+    "id": "salary-to-hourly",
+    "name": "Salary to Hourly Converter",
+    "category": "Business",
+    "description": "Convert an annual salary into hourly, weekly and monthly pay."
+  },
+  {
+    "id": "hourly-to-salary",
+    "name": "Hourly to Salary Converter",
+    "category": "Business",
+    "description": "Convert an hourly rate into weekly, monthly and annual income."
+  },
+  {
+    "id": "freelance-rate-calculator",
+    "name": "Freelance Rate Calculator",
+    "category": "Business",
+    "description": "Set an hourly freelance rate from target income, billable hours and business costs."
+  },
+  {
+    "id": "meeting-cost-calculator",
+    "name": "Meeting Cost Calculator",
+    "category": "Business",
+    "description": "Estimate what a meeting costs in staff time."
+  },
+  {
+    "id": "unit-price-comparator",
+    "name": "Unit Price Comparator",
+    "category": "Business",
+    "description": "Compare two products by price per unit to see which is better value."
+  },
+  {
+    "id": "commission-calculator",
+    "name": "Commission Calculator",
+    "category": "Business",
+    "description": "Calculate sales commission and total payout from a sale amount and rate."
+  },
+  {
+    "id": "sales-goal-calculator",
+    "name": "Sales Goal Calculator",
+    "category": "Business",
+    "description": "Find the deals, opportunities and pipeline you need to hit a revenue target."
+  },
+  {
+    "id": "cac-calculator",
+    "name": "Customer Acquisition Cost Calculator",
+    "category": "Business",
+    "description": "Work out how much it costs to acquire each new customer."
+  },
+  {
+    "id": "ltv-calculator",
+    "name": "Customer Lifetime Value Calculator",
+    "category": "Business",
+    "description": "Estimate LTV from monthly revenue, margin, churn and compare it with CAC."
+  },
+  {
+    "id": "churn-rate-calculator",
+    "name": "Churn Rate Calculator",
+    "category": "Business",
+    "description": "Calculate customer churn and retention over a period."
+  },
+  {
+    "id": "conversion-rate-calculator",
+    "name": "Conversion Rate Calculator",
+    "category": "Business",
+    "description": "Measure conversion rate and optional cost per conversion."
+  },
+  {
+    "id": "salary-raise-calculator",
+    "name": "Salary Raise Calculator",
+    "category": "Business",
+    "description": "See the new salary and extra take-home after a percentage raise."
+  },
+  {
+    "id": "rent-affordability-calculator",
+    "name": "Rent Affordability Calculator",
+    "category": "Business",
+    "description": "Estimate a sensible maximum rent from gross income and a rent-to-income rule."
+  },
+  {
+    "id": "billable-hours-calculator",
+    "name": "Billable Hours Calculator",
+    "category": "Business",
+    "description": "Estimate billable hours and revenue from your working pattern."
+  },
+  {
+    "id": "employee-cost-calculator",
+    "name": "Employee Cost Calculator",
+    "category": "Business",
+    "description": "Estimate the true annual cost of an employee including benefits, tax and overhead."
+  },
+  {
+    "id": "runway-calculator",
+    "name": "Startup Runway Calculator",
+    "category": "Business",
+    "description": "Calculate how many months of cash remain given burn and revenue."
+  },
+  {
+    "id": "down-payment-calculator",
+    "name": "Down Payment & Mortgage Calculator",
+    "category": "Business",
+    "description": "Calculate a home down payment, loan amount, monthly payment and total interest."
+  },
+  {
+    "id": "amount-in-words",
+    "name": "Amount in Words Converter",
+    "category": "Business",
+    "description": "Write a money amount out in words for cheques, invoices and contracts."
+  },
+  {
+    "id": "roas-calculator",
+    "name": "ROAS Calculator",
+    "category": "Business",
+    "description": "Measure return on ad spend and advertising profit."
+  },
+  {
+    "id": "cpm-calculator",
+    "name": "CPM Calculator",
+    "category": "Business",
+    "description": "Calculate cost per thousand impressions for ad campaigns."
+  },
+  {
+    "id": "cpc-calculator",
+    "name": "CPC Calculator",
+    "category": "Business",
+    "description": "Calculate average cost per click and clicks per budget unit."
+  },
+  {
+    "id": "nps-calculator",
+    "name": "NPS Calculator",
+    "category": "Business",
+    "description": "Calculate Net Promoter Score from promoter, passive and detractor counts."
+  },
+  {
+    "id": "coupon-code-generator",
+    "name": "Coupon Code Generator",
+    "category": "Business",
+    "description": "Generate random discount or promo codes in bulk."
+  },
+  {
+    "id": "order-number-generator",
+    "name": "Order Number Generator",
+    "category": "Business",
+    "description": "Create sequential order numbers with a prefix, year and zero padding."
+  },
+  {
+    "id": "sku-generator",
+    "name": "SKU Generator",
+    "category": "Business",
+    "description": "Generate tidy stock keeping unit codes from product names."
+  },
+  {
+    "id": "invoice-number-generator",
+    "name": "Invoice Number Generator",
+    "category": "Business",
+    "description": "Generate a sequential list of invoice numbers by prefix and year."
+  },
+  {
+    "id": "whatsapp-link-generator",
+    "name": "WhatsApp Link Generator",
+    "category": "Business",
+    "description": "Turn a phone number and message into a click-to-chat WhatsApp link."
   }
 ]

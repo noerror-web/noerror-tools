@@ -69,7 +69,8 @@
       { key: 'value', label: 'Value', type: 'number', value: 1 },
       { key: 'cat', label: 'Category', type: 'select', options: [['length', 'Length'], ['mass', 'Mass'], ['volume', 'Volume'], ['speed', 'Speed'], ['temp', 'Temperature'], ['data', 'Data']], value: 'length' },
       { key: 'from', label: 'From', type: 'select', options: [] },
-      { key: 'to', label: 'To', type: 'select', options: [] }],
+      { key: 'to', label: 'To', type: 'select', options: [] },
+      { key: 'precision', label: 'Decimal places', type: 'number', value: 4, min: 0, max: 10, step: 1 }],
     run(v, out, form) {
       const UNITS = {
         length: {m: 1, km: 1000, cm: .01, mm: .001, mi: 1609.344, yd: .9144, ft: .3048, in: .0254, nmi: 1852},
@@ -90,12 +91,22 @@
       const from = sel('from').value, to = sel('to').value;
       const x = parseFloat(v.value);
       if (!isFinite(x)) { out.innerHTML = ''; return; }
+      const p = Math.max(0, Math.min(10, parseInt(v.precision, 10) || 0));
+      const fmt = n => n.toLocaleString(undefined, {maximumFractionDigits: p, minimumFractionDigits: 0});
       let r;
       if (cat === 'temp') {
         const c = from === '°C' ? x : from === '°F' ? (x - 32) * 5 / 9 : x - 273.15;
         r = to === '°C' ? c : to === '°F' ? c * 9 / 5 + 32 : c + 273.15;
       } else r = x * UN[from] / UN[to];
-      out.innerHTML = NT.kv([[x.toLocaleString() + ' ' + from, r.toLocaleString(undefined, {maximumFractionDigits: 8}) + ' ' + to]]);
+      out.innerHTML = NT.kv([[fmt(x) + ' ' + from, fmt(r) + ' ' + to]]) +
+        '<div style="margin-top:10px"><button type="button" class="ghost" data-swap>Swap units</button></div>';
+      out.querySelector('[data-swap]').addEventListener('click', () => {
+        const f = sel('from'), t = sel('to');
+        const tmp = f.value;
+        f.value = t.value;
+        t.value = tmp;
+        form.dispatchEvent(new Event('input', {bubbles: true}));
+      });
     }});
 
   T.push({ id: 'time-zone', live: true, fields: [
