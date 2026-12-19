@@ -5,6 +5,9 @@
 .wrangler
 node_modules
 harness.html
+_bgtest.html
+_bgtest2.html
+_bgcheck
 scripts
 README.md
 package.json

@@ -12,6 +12,55 @@
   const toBlob = (canvas, fmt, q) => new Promise(res => canvas.toBlob(res, 'image/' + fmt, q));
   const show = (out, canvas) => { canvas.className = 'imgout'; canvas.style.maxWidth = '100%'; out.appendChild(canvas); };
 
+  let aiSession = null;
+  async function aiCutout(bmp, w, h) {
+    if (!aiSession) {
+      aiSession = (async () => {
+        const base = document.baseURI;
+        const ort = await import(new URL('vendor/ort/ort.wasm.min.mjs', base).href);
+        ort.env.wasm.wasmPaths = new URL('vendor/ort/', base).href;
+        ort.env.wasm.numThreads = 1;
+        const session = await ort.InferenceSession.create(new URL('vendor/models/u2netp.onnx', base).href, {executionProviders: ['wasm']});
+        return {ort, session};
+      })().catch(e => { aiSession = null; throw e; });
+    }
+    const {ort, session} = await aiSession;
+    const S = 320;
+    const sc = document.createElement('canvas');
+    sc.width = S; sc.height = S;
+    const sctx = sc.getContext('2d', {willReadFrequently: true});
+    sctx.drawImage(bmp, 0, 0, S, S);
+    const sd = sctx.getImageData(0, 0, S, S).data;
+    const mean = [0.485, 0.456, 0.406], std = [0.229, 0.224, 0.225];
+    const input = new Float32Array(3 * S * S);
+    for (let i = 0; i < S * S; i++) {
+      for (let ch = 0; ch < 3; ch++) input[ch * S * S + i] = (sd[i * 4 + ch] / 255 - mean[ch]) / std[ch];
+    }
+    const feeds = {[session.inputNames[0]]: new ort.Tensor('float32', input, [1, 3, S, S])};
+    const res = await session.run(feeds);
+    const raw = res[session.outputNames[0]].data;
+    let mn = Infinity, mx = -Infinity;
+    for (let i = 0; i < raw.length; i++) { const x = raw[i]; if (x < mn) mn = x; if (x > mx) mx = x; }
+    const span = mx - mn || 1;
+    const mc = document.createElement('canvas');
+    mc.width = S; mc.height = S;
+    const mctx = mc.getContext('2d');
+    const mimg = mctx.createImageData(S, S);
+    for (let i = 0; i < S * S; i++) {
+      const a = Math.max(0, Math.min(1, (raw[i] - mn) / span));
+      mimg.data[i * 4] = mimg.data[i * 4 + 1] = mimg.data[i * 4 + 2] = 255;
+      mimg.data[i * 4 + 3] = Math.round(a * 255);
+    }
+    mctx.putImageData(mimg, 0, 0);
+    const fc = document.createElement('canvas');
+    fc.width = w; fc.height = h;
+    const fctx = fc.getContext('2d', {willReadFrequently: true});
+    fctx.imageSmoothingEnabled = true;
+    fctx.imageSmoothingQuality = 'high';
+    fctx.drawImage(mc, 0, 0, w, h);
+    return fctx.getImageData(0, 0, w, h).data;
+  }
+
   T.push({ id: 'resize-image', fields: [
       { key: 'file', label: 'Image', type: 'file', accept: 'image/*' },
       { key: 'w', label: 'Width (px)', type: 'number', placeholder: 'e.g. 800' },
@@ -641,15 +690,17 @@
   T.push({ id: 'background-remover',
     name: 'Background Remover',
     category: 'Images',
-    description: 'Remove the background from a photo, logo or product shot and download a transparent PNG. Works offline in your browser; best on plain or solid backgrounds.',
+    description: 'Remove the background from a photo, product shot or logo and download a transparent PNG. An on-device AI model handles photos, with a colour-key mode for plain backgrounds — nothing is uploaded.',
     fields: [
       { key: 'file', label: 'Image', type: 'file', accept: 'image/*' },
-      { key: 'auto', label: 'Auto-detect background colour', type: 'checkbox', value: true },
-      { key: 'color', label: 'Background colour (if manual)', type: 'color', value: '#ffffff' },
-      { key: 'tolerance', label: 'Tolerance (0–160)', type: 'number', value: 32, min: 0, max: 160, help: 'Higher removes more background; too high can eat into the subject.' },
-      { key: 'feather', label: 'Edge softness (px)', type: 'number', value: 1, min: 0, max: 4 }],
+      { key: 'mode', label: 'Method', type: 'select', value: 'ai',
+        options: [['ai', 'AI cut-out — photos, people, products (recommended)'], ['colour', 'Colour key — plain, solid backgrounds']] },
+      { key: 'auto', label: 'Colour key: auto-detect background colour', type: 'checkbox', value: true },
+      { key: 'color', label: 'Colour key: background colour (if manual)', type: 'color', value: '#ffffff' },
+      { key: 'tolerance', label: 'Colour key: tolerance (0–160)', type: 'number', value: 32, min: 0, max: 160, help: 'Only used in Colour key mode. Higher removes more background; too high can eat into the subject.' },
+      { key: 'feather', label: 'Colour key: edge softness (px)', type: 'number', value: 1, min: 0, max: 4 }],
     button: 'Remove background',
-    note: 'The background is flood-filled from the image edges, so enclosed areas of the subject stay intact. Works best on plain, solid or smooth backgrounds.',
+    note: 'AI mode runs a small segmentation model in your browser — the first run downloads about 20 MB and takes a few seconds. Colour key mode flood-fills from the image edges and works best on plain, solid backgrounds.',
     run: async (v, out) => {
       const f = v.file[0];
       if (!f) throw new Error('Choose an image.');
@@ -664,114 +715,135 @@
       ctx.drawImage(bmp, 0, 0, w, h);
       const img = ctx.getImageData(0, 0, w, h);
       const d = img.data;
-      const tol = Math.max(0, Math.min(160, +v.tolerance || 0));
-      const feather = Math.max(0, Math.min(4, Math.round(+v.feather || 0)));
-      const refs = [];
-      if (v.auto) {
-        const step = Math.max(1, Math.round(Math.min(w, h) / 120));
-        const samples = [];
-        for (let x = 0; x < w; x += step) samples.push(x, (h - 1) * w + x);
-        for (let y = 0; y < h; y += step) samples.push(y * w, y * w + w - 1);
-        const clusters = [];
-        for (const p of samples) {
-          const i = p * 4;
-          if (d[i + 3] < 16) continue;
-          const r = d[i], g = d[i + 1], b = d[i + 2];
-          let best = null, bd = 1e9;
-          for (const cl of clusters) {
-            const dist = Math.hypot(r - cl.r, g - cl.g, b - cl.b);
-            if (dist < bd) { bd = dist; best = cl; }
-          }
-          if (best && bd < 28) {
-            best.n++;
-            best.r += (r - best.r) / best.n;
-            best.g += (g - best.g) / best.n;
-            best.b += (b - best.b) / best.n;
-          } else clusters.push({r, g, b, n: 1});
-        }
-        clusters.sort((a, b) => b.n - a.n);
-        let covered = 0;
-        for (const cl of clusters.slice(0, 5)) {
-          if (refs.length && cl.n < samples.length * 0.03) break;
-          refs.push([Math.round(cl.r), Math.round(cl.g), Math.round(cl.b)]);
-          covered += cl.n;
-          if (covered > samples.length * 0.75) break;
-        }
-      } else {
-        const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(v.color || '#ffffff');
-        refs.push(m ? [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)] : [255, 255, 255]);
-      }
-      if (!refs.length) throw new Error('Could not detect a background colour — untick auto and pick one manually.');
-      const distToBg = p => {
-        const i = p * 4;
-        if (d[i + 3] < 8) return 0;
-        const r = d[i], g = d[i + 1], b = d[i + 2];
-        let min = 1e9;
-        for (const cl of refs) {
-          const dist = Math.hypot(r - cl[0], g - cl[1], b - cl[2]);
-          if (dist < min) min = dist;
-        }
-        return min;
-      };
       const n = w * h;
-      const bg = new Uint8Array(n);
-      const stack = new Int32Array(n);
-      let sp = 0;
-      const seed = p => {
-        if (bg[p] || distToBg(p) > tol) return;
-        bg[p] = 1;
-        stack[sp++] = p;
-      };
-      for (let x = 0; x < w; x++) { seed(x); seed((h - 1) * w + x); }
-      for (let y = 0; y < h; y++) { seed(y * w); seed(y * w + w - 1); }
-      while (sp) {
-        const p = stack[--sp];
-        const x = p % w, y = (p / w) | 0;
-        if (x > 0) seed(p - 1);
-        if (x < w - 1) seed(p + 1);
-        if (y > 0) seed(p - w);
-        if (y < h - 1) seed(p + w);
+      let removed = 0, method = 'Colour key', warning = '', detected = '';
+      let usedAi = false;
+      if ((v.mode || 'ai') === 'ai') {
+        try {
+          const mask = await aiCutout(bmp, w, h);
+          for (let p = 0; p < n; p++) {
+            const keep = mask[p * 4 + 3] / 255;
+            if (keep < 0.5) removed++;
+            d[p * 4 + 3] = Math.round(d[p * 4 + 3] * keep);
+          }
+          method = 'AI cut-out (on-device segmentation)';
+          usedAi = true;
+        } catch (e) {
+          warning = 'The AI model could not load, so the colour-key method was used instead. (' + (e && e.message ? e.message : e) + ')';
+        }
       }
-      let removed = 0;
-      for (let p = 0; p < n; p++) {
-        if (bg[p]) { d[p * 4 + 3] = 0; removed++; }
-      }
-      if (feather > 0 && removed && removed < n) {
-        const band = new Uint8Array(n);
-        const queue = new Int32Array(n);
-        let qh = 0, qt = 0;
-        for (let p = 0; p < n; p++) if (bg[p]) queue[qt++] = p;
-        while (qh < qt) {
-          const p = queue[qh++];
-          const depth = bg[p] ? 0 : band[p];
-          if (depth >= feather) continue;
+      if (!usedAi) {
+        const tol = Math.max(0, Math.min(160, +v.tolerance || 0));
+        const feather = Math.max(0, Math.min(4, Math.round(+v.feather || 0)));
+        const refs = [];
+        if (v.auto) {
+          const step = Math.max(1, Math.round(Math.min(w, h) / 120));
+          const samples = [];
+          for (let x = 0; x < w; x += step) samples.push(x, (h - 1) * w + x);
+          for (let y = 0; y < h; y += step) samples.push(y * w, y * w + w - 1);
+          const clusters = [];
+          for (const p of samples) {
+            const i = p * 4;
+            if (d[i + 3] < 16) continue;
+            const r = d[i], g = d[i + 1], b = d[i + 2];
+            let best = null, bd = 1e9;
+            for (const cl of clusters) {
+              const dist = Math.hypot(r - cl.r, g - cl.g, b - cl.b);
+              if (dist < bd) { bd = dist; best = cl; }
+            }
+            if (best && bd < 28) {
+              best.n++;
+              best.r += (r - best.r) / best.n;
+              best.g += (g - best.g) / best.n;
+              best.b += (b - best.b) / best.n;
+            } else clusters.push({r, g, b, n: 1});
+          }
+          clusters.sort((a, b) => b.n - a.n);
+          let covered = 0;
+          for (const cl of clusters.slice(0, 5)) {
+            if (refs.length && cl.n < samples.length * 0.03) break;
+            refs.push([Math.round(cl.r), Math.round(cl.g), Math.round(cl.b)]);
+            covered += cl.n;
+            if (covered > samples.length * 0.75) break;
+          }
+        } else {
+          const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(v.color || '#ffffff');
+          refs.push(m ? [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)] : [255, 255, 255]);
+        }
+        if (!refs.length) throw new Error('Could not detect a background colour — untick auto and pick one manually.');
+        const distToBg = p => {
+          const i = p * 4;
+          if (d[i + 3] < 8) return 0;
+          const r = d[i], g = d[i + 1], b = d[i + 2];
+          let min = 1e9;
+          for (const cl of refs) {
+            const dist = Math.hypot(r - cl[0], g - cl[1], b - cl[2]);
+            if (dist < min) min = dist;
+          }
+          return min;
+        };
+        const bg = new Uint8Array(n);
+        const stack = new Int32Array(n);
+        let sp = 0;
+        const seed = p => {
+          if (bg[p] || distToBg(p) > tol) return;
+          bg[p] = 1;
+          stack[sp++] = p;
+        };
+        for (let x = 0; x < w; x++) { seed(x); seed((h - 1) * w + x); }
+        for (let y = 0; y < h; y++) { seed(y * w); seed(y * w + w - 1); }
+        while (sp) {
+          const p = stack[--sp];
           const x = p % w, y = (p / w) | 0;
-          const visit = np => {
-            if (bg[np] || band[np]) return;
-            band[np] = depth + 1;
-            queue[qt++] = np;
-          };
-          if (x > 0) visit(p - 1);
-          if (x < w - 1) visit(p + 1);
-          if (y > 0) visit(p - w);
-          if (y < h - 1) visit(p + w);
+          if (x > 0) seed(p - 1);
+          if (x < w - 1) seed(p + 1);
+          if (y > 0) seed(p - w);
+          if (y < h - 1) seed(p + w);
         }
-        const lo = tol * 0.75, hi = tol + 24;
         for (let p = 0; p < n; p++) {
-          if (!band[p]) continue;
-          const dist = distToBg(p);
-          const a = Math.max(0, Math.min(1, (dist - lo) / Math.max(1, hi - lo)));
-          d[p * 4 + 3] = Math.round(d[p * 4 + 3] * a);
+          if (bg[p]) { d[p * 4 + 3] = 0; removed++; }
         }
+        if (feather > 0 && removed && removed < n) {
+          const band = new Uint8Array(n);
+          const queue = new Int32Array(n);
+          let qh = 0, qt = 0;
+          for (let p = 0; p < n; p++) if (bg[p]) queue[qt++] = p;
+          while (qh < qt) {
+            const p = queue[qh++];
+            const depth = bg[p] ? 0 : band[p];
+            if (depth >= feather) continue;
+            const x = p % w, y = (p / w) | 0;
+            const visit = np => {
+              if (bg[np] || band[np]) return;
+              band[np] = depth + 1;
+              queue[qt++] = np;
+            };
+            if (x > 0) visit(p - 1);
+            if (x < w - 1) visit(p + 1);
+            if (y > 0) visit(p - w);
+            if (y < h - 1) visit(p + w);
+          }
+          const lo = tol * 0.75, hi = tol + 24;
+          for (let p = 0; p < n; p++) {
+            if (!band[p]) continue;
+            const dist = distToBg(p);
+            const a = Math.max(0, Math.min(1, (dist - lo) / Math.max(1, hi - lo)));
+            d[p * 4 + 3] = Math.round(d[p * 4 + 3] * a);
+          }
+        }
+        detected = refs.map(cl => 'rgb(' + cl.join(',') + ')').join(' ');
       }
       ctx.putImageData(img, 0, 0);
-      out.innerHTML = NT.kv([
+      const rows = [
         ['Output', w + ' × ' + h + ' px' + (scale < 1 ? ' (scaled from ' + bmp.width + ' × ' + bmp.height + ')' : '')],
-        ['Background removed', (removed / n * 100).toFixed(1) + '% of pixels'],
-        ['Detected colour' + (v.auto ? 's' : ''), refs.map(cl => 'rgb(' + cl.join(',') + ')').join(' ')]]);
+        ['Method', method],
+        ['Background removed', (removed / n * 100).toFixed(1) + '% of pixels']];
+      if (detected) rows.push(['Detected colour' + (v.auto ? 's' : ''), detected]);
+      out.innerHTML = NT.kv(rows);
       show(out, c);
-      if (!removed) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: 'No background pixels matched — raise the tolerance or pick the background colour manually.'}));
-      else if (removed > n * 0.98) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: 'Almost the whole image was removed — lower the tolerance for a cleaner cut.'}));
+      if (warning) out.appendChild(Object.assign(document.createElement('p'), {className: 'help', textContent: warning}));
+      if (!removed) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: usedAi ? 'No clear subject was found — try Colour key mode.' : 'No background pixels matched — raise the tolerance or pick the background colour manually.'}));
+      else if (removed > n * 0.98) out.appendChild(Object.assign(document.createElement('p'), {className: 'err', textContent: usedAi ? 'Almost the whole image was removed — try Colour key mode or a clearer photo.' : 'Almost the whole image was removed — lower the tolerance for a cleaner cut.'}));
       out.appendChild(btn('Download transparent PNG (' + w + '×' + h + ')', async () => {
         const blob = await toBlob(c, 'png');
         NT.download(f.name.replace(/\.\w+$/, '') + '-no-bg.png', blob, 'image/png');

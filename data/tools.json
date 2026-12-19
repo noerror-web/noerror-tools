@@ -525,7 +525,7 @@
     "id": "background-remover",
     "name": "Background Remover",
     "category": "Images",
-    "description": "Remove the background from a photo, logo or product shot and download a transparent PNG. Works offline in your browser; best on plain or solid backgrounds."
+    "description": "Remove the background from a photo, product shot or logo and download a transparent PNG. An on-device AI model handles photos, with a colour-key mode for plain backgrounds — nothing is uploaded."
   },
   {
     "id": "merge-pdf",
