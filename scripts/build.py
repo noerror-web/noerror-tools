@@ -7,6 +7,7 @@ import sys
 root = pathlib.Path(__file__).resolve().parent.parent
 
 subprocess.run(["node", "scripts/sync-catalog.mjs"], cwd=root, check=True)
+subprocess.run(["node", "scripts/check-search.mjs"], cwd=root, check=True)
 
 modules = sorted((root / "js").glob("*.js"))
 for module in modules:

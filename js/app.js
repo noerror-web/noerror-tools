@@ -392,9 +392,7 @@ window.NT = (function () {
   function renderList(view) {
     const q = document.getElementById('q').value.trim().toLowerCase();
     const active = view.dataset.cat || 'All';
-    const tools = (NT.TOOLS || []).filter(t =>
-      (active === 'All' || t.category === active) &&
-      (!q || (t.name + ' ' + t.description + ' ' + t.category).toLowerCase().includes(q)));
+    const tools = NTSearch.searchTools(NT.TOOLS || [], q, active);
     const cats = ['All', ...new Set((NT.TOOLS || []).map(t => t.category))];
     const counts = {}; (NT.TOOLS || []).forEach(t => counts[t.category] = (counts[t.category] || 0) + 1);
     const showQuick = active === 'All' && !q;

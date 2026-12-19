@@ -1,7 +1,7 @@
 {
   "name": "noerror-tools",
   "version": "2.0.0",
-  "description": "516 working browser utilities for documents, images, text, code, media, data, design, business, safety and everyday maths. Everything runs on the device.",
+  "description": "517 working browser utilities for documents, images, text, code, media, data, design, business, safety and everyday maths. Everything runs on the device.",
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 3000 --bind 0.0.0.0",

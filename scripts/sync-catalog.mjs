@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MODULES = [
+  'js/search.js',
   'js/app.js',
   'js/tools-kit.js',
   'js/tools-text.js', 'js/tools-everyday.js', 'js/tools-safety.js', 'js/tools-data.js',

@@ -86,6 +86,7 @@ collage-maker,Collage Maker,Images,Arrange photos into a tidy grid.
 screenshot-frame,Screenshot Frame,Images,Drop screenshots on a gradient with soft shadows.
 passport-photo,Passport Photo,Images,Crop to official sizes with a print sheet.
 meme-editor,Meme Editor,Images,Caption images with the classic top-and-bottom text.
+background-remover,Background Remover,Images,"Remove the background from a photo, logo or product shot and download a transparent PNG. Works offline in your browser; best on plain or solid backgrounds."
 merge-pdf,Merge PDF,Documents,"Combine several PDFs into one, in the order you choose."
 split-pdf,Split PDF,Documents,Pull selected pages or ranges out of a PDF.
 compress-pdf,Compress PDF,Documents,Shrink PDFs while keeping text sharp.

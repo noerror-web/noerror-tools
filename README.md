@@ -2,7 +2,7 @@
 
 **Live site:** [https://noerror-tools.mominurislam.workers.dev/](https://noerror-tools.mominurislam.workers.dev/)
 
-**516 working utilities** across 10 categories — documents, images, text, code, media, data, design, business, safety and everyday maths — all in the browser, with no uploads and no accounts. Every file you open stays on your device.
+**517 working utilities** across 10 categories — documents, images, text, code, media, data, design, business, safety and everyday maths — all in the browser, with no uploads and no accounts. Every file you open stays on your device.
 
 The home page opens with a task-first dashboard: live percentage, unit-conversion (with swap and precision controls) and date-difference (with working-days count) cards above the searchable catalog.
 
@@ -15,7 +15,7 @@ The home page opens with a task-first dashboard: live percentage, unit-conversio
 | Design | 46 | palettes, contrast checker, gradients, shadows, glassmorphism, SVG generators, CSS layout |
 | Business | 45 | invoice, receipt, quote, PO, vCard, signatures, profit, ROI, CAGR, payroll, coupons |
 | Safety | 32 | TOTP 2FA, HMAC/PBKDF2, secure tokens, Luhn/IBAN/ISBN checks, phishing checks, masking |
-| Images | 18 | resize, crop, compress, watermark, palette, collage, favicon, meme |
+| Images | 19 | resize, crop, compress, watermark, background remover, palette, collage, favicon, meme |
 | Documents | 15 | merge, split, watermark, number pages, PDF→text, images→PDF, Word→PDF |
 | Media | 10 | video→GIF, GIF maker, audio trim → WAV, video resize/compress, subtitle shift |
 

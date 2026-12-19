@@ -522,6 +522,12 @@
     "description": "Caption images with the classic top-and-bottom text."
   },
   {
+    "id": "background-remover",
+    "name": "Background Remover",
+    "category": "Images",
+    "description": "Remove the background from a photo, logo or product shot and download a transparent PNG. Works offline in your browser; best on plain or solid backgrounds."
+  },
+  {
     "id": "merge-pdf",
     "name": "Merge PDF",
     "category": "Documents",
